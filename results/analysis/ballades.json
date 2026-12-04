@@ -1,0 +1,5954 @@
+{
+ "op23": {
+  "work_id": "op23",
+  "title": "Ballade No. 1 in G minor, Op. 23",
+  "parser": "converter21",
+  "n_bars": 264,
+  "first_bar": 1,
+  "last_bar": 264,
+  "meter_changes": [
+   [
+    0,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    207,
+    "2/2"
+   ]
+  ],
+  "key_signature_changes": [
+   [
+    0,
+    "*k[b-e-]"
+   ]
+  ],
+  "texts": [
+   [
+    0,
+    "LARGO."
+   ],
+   [
+    1,
+    "pesante."
+   ],
+   [
+    8,
+    "Moderato."
+   ],
+   [
+    28,
+    "P"
+   ],
+   [
+    31,
+    "ritenuto."
+   ],
+   [
+    32,
+    "P"
+   ],
+   [
+    40,
+    "agitato."
+   ],
+   [
+    45,
+    "sempre piu mosso."
+   ],
+   [
+    51,
+    "loco."
+   ],
+   [
+    57,
+    "P"
+   ],
+   [
+    57,
+    "loco."
+   ],
+   [
+    61,
+    "loco."
+   ],
+   [
+    63,
+    "P"
+   ],
+   [
+    63,
+    "calando"
+   ],
+   [
+    64,
+    "smorz."
+   ],
+   [
+    66,
+    "ritenuto."
+   ],
+   [
+    67,
+    "sotto voce."
+   ],
+   [
+    67,
+    "Meno mosso."
+   ],
+   [
+    82,
+    "sempre"
+   ],
+   [
+    90,
+    "sempre"
+   ],
+   [
+    91,
+    "dim"
+   ],
+   [
+    92,
+    "rallentando"
+   ],
+   [
+    94,
+    "a Tempo."
+   ],
+   [
+    95,
+    "mg."
+   ],
+   [
+    96,
+    "mg."
+   ],
+   [
+    98,
+    "P"
+   ],
+   [
+    99,
+    "mg."
+   ],
+   [
+    100,
+    "mg."
+   ],
+   [
+    102,
+    "cres_"
+   ],
+   [
+    106,
+    "P"
+   ],
+   [
+    110,
+    "P"
+   ],
+   [
+    118,
+    "loco."
+   ],
+   [
+    121,
+    "P"
+   ],
+   [
+    124,
+    "P"
+   ],
+   [
+    125,
+    "P"
+   ],
+   [
+    126,
+    "piu animato."
+   ],
+   [
+    128,
+    "cresc_"
+   ],
+   [
+    130,
+    "P"
+   ],
+   [
+    134,
+    "P"
+   ],
+   [
+    135,
+    "P"
+   ],
+   [
+    137,
+    "loco."
+   ],
+   [
+    138,
+    "P"
+   ],
+   [
+    150,
+    "cres_"
+   ],
+   [
+    158,
+    "leggieramente."
+   ],
+   [
+    163,
+    "loco."
+   ],
+   [
+    166,
+    "P"
+   ],
+   [
+    167,
+    "P"
+   ],
+   [
+    177,
+    "P"
+   ],
+   [
+    180,
+    "con forza."
+   ],
+   [
+    181,
+    "ten."
+   ],
+   [
+    182,
+    "ten."
+   ],
+   [
+    184,
+    "sempre forte."
+   ],
+   [
+    191,
+    "P"
+   ],
+   [
+    191,
+    "ritenuto."
+   ],
+   [
+    192,
+    "dim"
+   ],
+   [
+    192,
+    "rallen"
+   ],
+   [
+    194,
+    "meno mosso."
+   ],
+   [
+    194,
+    "sotto voce."
+   ],
+   [
+    203,
+    "cres_"
+   ],
+   [
+    206,
+    "P"
+   ],
+   [
+    206,
+    "appasionato."
+   ],
+   [
+    206,
+    "il piu forte possible."
+   ],
+   [
+    207,
+    "loco."
+   ],
+   [
+    207,
+    "P"
+   ],
+   [
+    207,
+    "poco ritenuto."
+   ],
+   [
+    207,
+    "Presto con fuoco."
+   ],
+   [
+    207,
+    "P"
+   ],
+   [
+    209,
+    "loco."
+   ],
+   [
+    213,
+    "loco."
+   ],
+   [
+    230,
+    "cres_"
+   ],
+   [
+    238,
+    "loco."
+   ],
+   [
+    239,
+    "P"
+   ],
+   [
+    244,
+    "cres_"
+   ],
+   [
+    246,
+    "P"
+   ],
+   [
+    247,
+    "loco."
+   ],
+   [
+    248,
+    "P"
+   ],
+   [
+    252,
+    "ritenuto."
+   ],
+   [
+    253,
+    "accel&colon;"
+   ],
+   [
+    253,
+    "P"
+   ],
+   [
+    256,
+    "loco."
+   ],
+   [
+    256,
+    "ritenuto."
+   ],
+   [
+    256,
+    "P"
+   ],
+   [
+    257,
+    "accelerando."
+   ],
+   [
+    258,
+    "poco ritenuto accele-ran-do."
+   ],
+   [
+    260,
+    "loco."
+   ],
+   [
+    264,
+    "loco."
+   ],
+   [
+    264,
+    "Fin."
+   ]
+  ],
+  "key_areas": [
+   {
+    "key": "G minor",
+    "from_bar": 5,
+    "to_bar": 33,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      9
+     ],
+     [
+      "sustained",
+      6
+     ]
+    ],
+    "notes_per_bar": 17.7
+   },
+   {
+    "key": "G minor",
+    "from_bar": 40,
+    "to_bar": 43,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      4
+     ]
+    ],
+    "notes_per_bar": 22.5
+   },
+   {
+    "key": "G minor",
+    "from_bar": 45,
+    "to_bar": 61,
+    "lh_figuration": [
+     [
+      "mixed",
+      11
+     ],
+     [
+      "wide broken chords",
+      3
+     ]
+    ],
+    "notes_per_bar": 20.9
+   },
+   {
+    "key": "F major",
+    "from_bar": 64,
+    "to_bar": 67,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      3
+     ],
+     [
+      "mixed",
+      1
+     ]
+    ],
+    "notes_per_bar": 10.2
+   },
+   {
+    "key": "Eb major",
+    "from_bar": 70,
+    "to_bar": 74,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      4
+     ],
+     [
+      "broken chords / arpeggio",
+      1
+     ]
+    ],
+    "notes_per_bar": 10.2
+   },
+   {
+    "key": "Eb major",
+    "from_bar": 79,
+    "to_bar": 89,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      11
+     ]
+    ],
+    "notes_per_bar": 14.3
+   },
+   {
+    "key": "A minor",
+    "from_bar": 94,
+    "to_bar": 104,
+    "lh_figuration": [
+     [
+      "mixed",
+      5
+     ],
+     [
+      "running line",
+      3
+     ]
+    ],
+    "notes_per_bar": 20.5
+   },
+   {
+    "key": "A major",
+    "from_bar": 107,
+    "to_bar": 110,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      4
+     ]
+    ],
+    "notes_per_bar": 23.2
+   },
+   {
+    "key": "E major",
+    "from_bar": 115,
+    "to_bar": 119,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      5
+     ]
+    ],
+    "notes_per_bar": 22.8
+   },
+   {
+    "key": "Eb major",
+    "from_bar": 135,
+    "to_bar": 148,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      7
+     ],
+     [
+      "mixed",
+      4
+     ]
+    ],
+    "notes_per_bar": 21.5
+   },
+   {
+    "key": "F# minor",
+    "from_bar": 152,
+    "to_bar": 157,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      3
+     ],
+     [
+      "octaves",
+      2
+     ]
+    ],
+    "notes_per_bar": 26.7
+   },
+   {
+    "key": "Eb major",
+    "from_bar": 160,
+    "to_bar": 188,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      22
+     ],
+     [
+      "block chords",
+      3
+     ]
+    ],
+    "notes_per_bar": 20.3
+   },
+   {
+    "key": "G minor",
+    "from_bar": 189,
+    "to_bar": 216,
+    "lh_figuration": [
+     [
+      "mixed",
+      14
+     ],
+     [
+      "block chords",
+      4
+     ]
+    ],
+    "notes_per_bar": 21.5
+   },
+   {
+    "key": "C minor",
+    "from_bar": 217,
+    "to_bar": 221,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      3
+     ],
+     [
+      "mixed",
+      1
+     ]
+    ],
+    "notes_per_bar": 20.8
+   },
+   {
+    "key": "G minor",
+    "from_bar": 230,
+    "to_bar": 264,
+    "lh_figuration": [
+     [
+      "mixed",
+      8
+     ],
+     [
+      "sustained",
+      8
+     ]
+    ],
+    "notes_per_bar": 19.2
+   }
+  ],
+  "windows": [
+   {
+    "bars": "1-4",
+    "notes_per_bar": 13.5,
+    "rh_top": 84,
+    "lh_low": 36,
+    "max_dyn": 5,
+    "key": "C minor"
+   },
+   {
+    "bars": "5-8",
+    "notes_per_bar": 7.8,
+    "rh_top": 77,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "9-12",
+    "notes_per_bar": 17.0,
+    "rh_top": 74,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "13-16",
+    "notes_per_bar": 17.0,
+    "rh_top": 79,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "17-20",
+    "notes_per_bar": 17.0,
+    "rh_top": 74,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "21-24",
+    "notes_per_bar": 19.0,
+    "rh_top": 79,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "25-28",
+    "notes_per_bar": 18.5,
+    "rh_top": 75,
+    "lh_low": 40,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "29-32",
+    "notes_per_bar": 18.8,
+    "rh_top": 72,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "33-36",
+    "notes_per_bar": 27.0,
+    "rh_top": 91,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "Bb major"
+   },
+   {
+    "bars": "37-40",
+    "notes_per_bar": 22.8,
+    "rh_top": 82,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "41-44",
+    "notes_per_bar": 22.0,
+    "rh_top": 82,
+    "lh_low": 31,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "45-48",
+    "notes_per_bar": 23.0,
+    "rh_top": 91,
+    "lh_low": 43,
+    "max_dyn": 5,
+    "key": "G minor"
+   },
+   {
+    "bars": "49-52",
+    "notes_per_bar": 24.8,
+    "rh_top": 84,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "53-56",
+    "notes_per_bar": 20.8,
+    "rh_top": 86,
+    "lh_low": 31,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "57-60",
+    "notes_per_bar": 16.8,
+    "rh_top": 86,
+    "lh_low": 30,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "61-64",
+    "notes_per_bar": 16.5,
+    "rh_top": 86,
+    "lh_low": 29,
+    "max_dyn": -1,
+    "key": "Bb major"
+   },
+   {
+    "bars": "65-68",
+    "notes_per_bar": 8.5,
+    "rh_top": 89,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "69-72",
+    "notes_per_bar": 10.2,
+    "rh_top": 82,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "73-76",
+    "notes_per_bar": 11.8,
+    "rh_top": 80,
+    "lh_low": 46,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "77-80",
+    "notes_per_bar": 10.0,
+    "rh_top": 82,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "81-84",
+    "notes_per_bar": 14.5,
+    "rh_top": 79,
+    "lh_low": 39,
+    "max_dyn": 1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "85-88",
+    "notes_per_bar": 15.2,
+    "rh_top": 82,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "89-92",
+    "notes_per_bar": 15.5,
+    "rh_top": 86,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "D minor"
+   },
+   {
+    "bars": "93-96",
+    "notes_per_bar": 16.8,
+    "rh_top": 89,
+    "lh_low": 40,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "97-100",
+    "notes_per_bar": 19.5,
+    "rh_top": 78,
+    "lh_low": 40,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "101-104",
+    "notes_per_bar": 24.8,
+    "rh_top": 80,
+    "lh_low": 40,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "105-108",
+    "notes_per_bar": 25.5,
+    "rh_top": 93,
+    "lh_low": 28,
+    "max_dyn": 6,
+    "key": "A major"
+   },
+   {
+    "bars": "109-112",
+    "notes_per_bar": 27.8,
+    "rh_top": 90,
+    "lh_low": 33,
+    "max_dyn": -1,
+    "key": "A major"
+   },
+   {
+    "bars": "113-116",
+    "notes_per_bar": 27.2,
+    "rh_top": 93,
+    "lh_low": 28,
+    "max_dyn": -1,
+    "key": "A major"
+   },
+   {
+    "bars": "117-120",
+    "notes_per_bar": 21.8,
+    "rh_top": 90,
+    "lh_low": 28,
+    "max_dyn": -1,
+    "key": "E major"
+   },
+   {
+    "bars": "121-124",
+    "notes_per_bar": 26.2,
+    "rh_top": 95,
+    "lh_low": 28,
+    "max_dyn": 7,
+    "key": "E major"
+   },
+   {
+    "bars": "125-128",
+    "notes_per_bar": 15.8,
+    "rh_top": 63,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "Eb minor"
+   },
+   {
+    "bars": "129-132",
+    "notes_per_bar": 16.8,
+    "rh_top": 86,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "Bb major"
+   },
+   {
+    "bars": "133-136",
+    "notes_per_bar": 17.0,
+    "rh_top": 89,
+    "lh_low": 68,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "137-140",
+    "notes_per_bar": 19.5,
+    "rh_top": 91,
+    "lh_low": 45,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "141-144",
+    "notes_per_bar": 23.0,
+    "rh_top": 91,
+    "lh_low": 44,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "145-148",
+    "notes_per_bar": 24.0,
+    "rh_top": 77,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "149-152",
+    "notes_per_bar": 24.8,
+    "rh_top": 79,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "C minor"
+   },
+   {
+    "bars": "153-156",
+    "notes_per_bar": 26.8,
+    "rh_top": 93,
+    "lh_low": 36,
+    "max_dyn": 6,
+    "key": "F# minor"
+   },
+   {
+    "bars": "157-160",
+    "notes_per_bar": 22.2,
+    "rh_top": 93,
+    "lh_low": 34,
+    "max_dyn": 2,
+    "key": "G minor"
+   },
+   {
+    "bars": "161-164",
+    "notes_per_bar": 15.5,
+    "rh_top": 94,
+    "lh_low": 47,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "165-168",
+    "notes_per_bar": 18.0,
+    "rh_top": 75,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "169-172",
+    "notes_per_bar": 24.2,
+    "rh_top": 92,
+    "lh_low": 46,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "173-176",
+    "notes_per_bar": 22.8,
+    "rh_top": 87,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "177-180",
+    "notes_per_bar": 21.0,
+    "rh_top": 94,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "181-184",
+    "notes_per_bar": 19.5,
+    "rh_top": 74,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "185-188",
+    "notes_per_bar": 20.8,
+    "rh_top": 94,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "189-192",
+    "notes_per_bar": 18.0,
+    "rh_top": 82,
+    "lh_low": 31,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "193-196",
+    "notes_per_bar": 15.0,
+    "rh_top": 84,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "197-200",
+    "notes_per_bar": 19.0,
+    "rh_top": 76,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "201-204",
+    "notes_per_bar": 23.8,
+    "rh_top": 78,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "205-208",
+    "notes_per_bar": 32.0,
+    "rh_top": 87,
+    "lh_low": 26,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "209-212",
+    "notes_per_bar": 21.8,
+    "rh_top": 86,
+    "lh_low": 43,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "213-216",
+    "notes_per_bar": 21.0,
+    "rh_top": 92,
+    "lh_low": 45,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "217-220",
+    "notes_per_bar": 21.2,
+    "rh_top": 92,
+    "lh_low": 43,
+    "max_dyn": -1,
+    "key": "C minor"
+   },
+   {
+    "bars": "221-224",
+    "notes_per_bar": 21.2,
+    "rh_top": 92,
+    "lh_low": 42,
+    "max_dyn": -1,
+    "key": "C minor"
+   },
+   {
+    "bars": "225-228",
+    "notes_per_bar": 21.0,
+    "rh_top": 92,
+    "lh_low": 35,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "229-232",
+    "notes_per_bar": 24.0,
+    "rh_top": 90,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "233-236",
+    "notes_per_bar": 24.8,
+    "rh_top": 84,
+    "lh_low": 46,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "237-240",
+    "notes_per_bar": 17.5,
+    "rh_top": 86,
+    "lh_low": 30,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "241-244",
+    "notes_per_bar": 17.0,
+    "rh_top": 84,
+    "lh_low": 26,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "245-248",
+    "notes_per_bar": 19.5,
+    "rh_top": 89,
+    "lh_low": 50,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "249-252",
+    "notes_per_bar": 19.0,
+    "rh_top": 79,
+    "lh_low": 31,
+    "max_dyn": 2,
+    "key": "G minor"
+   },
+   {
+    "bars": "253-256",
+    "notes_per_bar": 22.2,
+    "rh_top": 82,
+    "lh_low": 31,
+    "max_dyn": 5,
+    "key": "G minor"
+   },
+   {
+    "bars": "257-260",
+    "notes_per_bar": 19.5,
+    "rh_top": 91,
+    "lh_low": 31,
+    "max_dyn": 7,
+    "key": "G minor"
+   },
+   {
+    "bars": "261-264",
+    "notes_per_bar": 9.5,
+    "rh_top": 85,
+    "lh_low": 31,
+    "max_dyn": -1,
+    "key": "G minor"
+   }
+  ],
+  "climax_windows": [
+   {
+    "bars": "105-108",
+    "notes_per_bar": 25.5,
+    "rh_top": 93,
+    "lh_low": 28,
+    "max_dyn": 6,
+    "key": "A major"
+   },
+   {
+    "bars": "121-124",
+    "notes_per_bar": 26.2,
+    "rh_top": 95,
+    "lh_low": 28,
+    "max_dyn": 7,
+    "key": "E major"
+   },
+   {
+    "bars": "153-156",
+    "notes_per_bar": 26.8,
+    "rh_top": 93,
+    "lh_low": 36,
+    "max_dyn": 6,
+    "key": "F# minor"
+   },
+   {
+    "bars": "257-260",
+    "notes_per_bar": 19.5,
+    "rh_top": 91,
+    "lh_low": 31,
+    "max_dyn": 7,
+    "key": "G minor"
+   }
+  ],
+  "themes": {
+   "T1 (G minor waltz-song)": {
+    "incipit_bars": [
+     8,
+     11
+    ],
+    "occurrences": [
+     {
+      "bar": 2,
+      "beat": 3,
+      "exact": 0.0,
+      "transposed": 0.67,
+      "contour": 1.0,
+      "shift_semitones": 5,
+      "local_key": "C minor",
+      "notes_per_bar": 14.0,
+      "meter": "4/4"
+     },
+     {
+      "bar": 9,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": -3,
+      "local_key": "G minor",
+      "notes_per_bar": 17.0,
+      "meter": "6/4"
+     },
+     {
+      "bar": 17,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": -3,
+      "local_key": "G minor",
+      "notes_per_bar": 17.0,
+      "meter": "6/4"
+     },
+     {
+      "bar": 23,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 1.0,
+      "shift_semitones": -3,
+      "local_key": "G minor",
+      "notes_per_bar": 18.0,
+      "meter": "6/4"
+     },
+     {
+      "bar": 29,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.33,
+      "contour": 1.0,
+      "shift_semitones": -1,
+      "local_key": "G minor",
+      "notes_per_bar": 18.8,
+      "meter": "6/4"
+     },
+     {
+      "bar": 37,
+      "beat": 1,
+      "exact": 0.12,
+      "transposed": 0.67,
+      "contour": 0.67,
+      "shift_semitones": 5,
+      "local_key": "G minor",
+      "notes_per_bar": 22.8,
+      "meter": "6/4"
+     },
+     {
+      "bar": 47,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 1.0,
+      "shift_semitones": 8,
+      "local_key": "G minor",
+      "notes_per_bar": 23.8,
+      "meter": "6/4"
+     },
+     {
+      "bar": 56,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 1.0,
+      "shift_semitones": 4,
+      "local_key": "G minor",
+      "notes_per_bar": 16.8,
+      "meter": "6/4"
+     },
+     {
+      "bar": 88,
+      "beat": 0,
+      "exact": 0.12,
+      "transposed": 0.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "Eb major",
+      "notes_per_bar": 15.2,
+      "meter": "6/4"
+     },
+     {
+      "bar": 95,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": -1,
+      "local_key": "A minor",
+      "notes_per_bar": 17.5,
+      "meter": "6/4"
+     },
+     {
+      "bar": 119,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 1.0,
+      "shift_semitones": 10,
+      "local_key": "E major",
+      "notes_per_bar": 25.0,
+      "meter": "6/4"
+     },
+     {
+      "bar": 140,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.33,
+      "contour": 1.0,
+      "shift_semitones": 8,
+      "local_key": "Eb major",
+      "notes_per_bar": 23.0,
+      "meter": "6/4"
+     },
+     {
+      "bar": 148,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.33,
+      "contour": 1.0,
+      "shift_semitones": 2,
+      "local_key": "Eb major",
+      "notes_per_bar": 23.2,
+      "meter": "6/4"
+     },
+     {
+      "bar": 154,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 1.0,
+      "shift_semitones": 8,
+      "local_key": "F# minor",
+      "notes_per_bar": 26.0,
+      "meter": "6/4"
+     },
+     {
+      "bar": 161,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.33,
+      "contour": 1.0,
+      "shift_semitones": 17,
+      "local_key": "Eb major",
+      "notes_per_bar": 15.5,
+      "meter": "6/4"
+     },
+     {
+      "bar": 179,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 1.0,
+      "shift_semitones": 5,
+      "local_key": "Eb major",
+      "notes_per_bar": 21.0,
+      "meter": "6/4"
+     },
+     {
+      "bar": 195,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": -3,
+      "local_key": "G minor",
+      "notes_per_bar": 17.5,
+      "meter": "6/4"
+     },
+     {
+      "bar": 206,
+      "beat": 1,
+      "exact": 0.12,
+      "transposed": 0.0,
+      "contour": 1.0,
+      "shift_semitones": 11,
+      "local_key": "G minor",
+      "notes_per_bar": 31.5,
+      "meter": "6/4"
+     },
+     {
+      "bar": 215,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.33,
+      "contour": 1.0,
+      "shift_semitones": 3,
+      "local_key": "G minor",
+      "notes_per_bar": 20.8,
+      "meter": "2/2"
+     },
+     {
+      "bar": 222,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.67,
+      "contour": 1.0,
+      "shift_semitones": -10,
+      "local_key": "G minor",
+      "notes_per_bar": 21.8,
+      "meter": "2/2"
+     },
+     {
+      "bar": 233,
+      "beat": 1,
+      "exact": 0.12,
+      "transposed": 0.33,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "G minor",
+      "notes_per_bar": 24.8,
+      "meter": "2/2"
+     },
+     {
+      "bar": 245,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 1.0,
+      "shift_semitones": 9,
+      "local_key": "G minor",
+      "notes_per_bar": 19.5,
+      "meter": "2/2"
+     },
+     {
+      "bar": 258,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.33,
+      "contour": 1.0,
+      "shift_semitones": 4,
+      "local_key": "G minor",
+      "notes_per_bar": 21.5,
+      "meter": "2/2"
+     }
+    ]
+   },
+   "T2 (Eb major cantabile)": {
+    "incipit_bars": [
+     68,
+     71
+    ],
+    "occurrences": [
+     {
+      "bar": 5,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.67,
+      "contour": 1.0,
+      "shift_semitones": 10,
+      "local_key": "G minor",
+      "notes_per_bar": 7.8,
+      "meter": "4/4"
+     },
+     {
+      "bar": 34,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.14,
+      "contour": 0.86,
+      "shift_semitones": 8,
+      "local_key": "Bb major",
+      "notes_per_bar": 19.8,
+      "meter": "6/4"
+     },
+     {
+      "bar": 68,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "Bb major",
+      "notes_per_bar": 10.2,
+      "meter": "6/4"
+     },
+     {
+      "bar": 76,
+      "beat": 0,
+      "exact": 0.88,
+      "transposed": 0.71,
+      "contour": 0.71,
+      "shift_semitones": 0,
+      "local_key": "Eb major",
+      "notes_per_bar": 10.2,
+      "meter": "6/4"
+     },
+     {
+      "bar": 121,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.14,
+      "contour": 0.86,
+      "shift_semitones": 17,
+      "local_key": "E major",
+      "notes_per_bar": 26.2,
+      "meter": "6/4"
+     },
+     {
+      "bar": 132,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.14,
+      "contour": 0.86,
+      "shift_semitones": 9,
+      "local_key": "F minor",
+      "notes_per_bar": 17.2,
+      "meter": "6/4"
+     },
+     {
+      "bar": 140,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": 13,
+      "local_key": "Eb major",
+      "notes_per_bar": 23.0,
+      "meter": "6/4"
+     },
+     {
+      "bar": 168,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.29,
+      "contour": 0.86,
+      "shift_semitones": 7,
+      "local_key": "Eb major",
+      "notes_per_bar": 23.0,
+      "meter": "6/4"
+     },
+     {
+      "bar": 179,
+      "beat": 0,
+      "exact": 0.12,
+      "transposed": 0.5,
+      "contour": 1.0,
+      "shift_semitones": 10,
+      "local_key": "Eb major",
+      "notes_per_bar": 21.0,
+      "meter": "6/4"
+     },
+     {
+      "bar": 222,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": -5,
+      "local_key": "G minor",
+      "notes_per_bar": 21.8,
+      "meter": "2/2"
+     }
+    ]
+   }
+  },
+  "dynamic_peaks": [
+   [
+    106,
+    "ff"
+   ],
+   [
+    124,
+    "fff"
+   ],
+   [
+    154,
+    "ff"
+   ],
+   [
+    257,
+    "ff"
+   ],
+   [
+    258,
+    "fff"
+   ]
+  ],
+  "range": [
+   26,
+   95
+  ]
+ },
+ "op38": {
+  "work_id": "op38",
+  "title": "Ballade No. 2 in F major, Op. 38",
+  "parser": "converter21",
+  "n_bars": 204,
+  "first_bar": 0,
+  "last_bar": 203,
+  "meter_changes": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "key_signature_changes": [
+   [
+    0,
+    "*k[b-]"
+   ],
+   [
+    167,
+    "*k[]"
+   ]
+  ],
+  "texts": [
+   [
+    0,
+    "Andantino."
+   ],
+   [
+    0,
+    "sotto voce."
+   ],
+   [
+    18,
+    "P"
+   ],
+   [
+    43,
+    "smorzando. _"
+   ],
+   [
+    45,
+    "P"
+   ],
+   [
+    46,
+    "Presto con fuoco."
+   ],
+   [
+    46,
+    "loco."
+   ],
+   [
+    46,
+    "P"
+   ],
+   [
+    48,
+    "loco."
+   ],
+   [
+    51,
+    "loco."
+   ],
+   [
+    54,
+    "loco."
+   ],
+   [
+    56,
+    "loco."
+   ],
+   [
+    59,
+    "loco."
+   ],
+   [
+    62,
+    "cre-scen-do."
+   ],
+   [
+    70,
+    "loco."
+   ],
+   [
+    70,
+    "dimin. _"
+   ],
+   [
+    78,
+    "rallentando."
+   ],
+   [
+    82,
+    "Tempo primo."
+   ],
+   [
+    92,
+    "P"
+   ],
+   [
+    94,
+    "P"
+   ],
+   [
+    106,
+    "cresc. _"
+   ],
+   [
+    107,
+    "stretto più mosso."
+   ],
+   [
+    108,
+    "cresc. _"
+   ],
+   [
+    110,
+    "loco."
+   ],
+   [
+    114,
+    "ritenuto."
+   ],
+   [
+    115,
+    "Tempo primo."
+   ],
+   [
+    116,
+    "P"
+   ],
+   [
+    119,
+    "ritenuto."
+   ],
+   [
+    122,
+    "P"
+   ],
+   [
+    132,
+    "stretto più mosso."
+   ],
+   [
+    133,
+    "cresc. _"
+   ],
+   [
+    139,
+    "accell."
+   ],
+   [
+    140,
+    "Presto con fuoco"
+   ],
+   [
+    140,
+    "loco."
+   ],
+   [
+    142,
+    "loco."
+   ],
+   [
+    145,
+    "loco."
+   ],
+   [
+    148,
+    "loco."
+   ],
+   [
+    150,
+    "loco."
+   ],
+   [
+    153,
+    "loco."
+   ],
+   [
+    154,
+    "cresc. _"
+   ],
+   [
+    156,
+    "sempre forte"
+   ],
+   [
+    156,
+    "marcato."
+   ],
+   [
+    164,
+    "P"
+   ],
+   [
+    165,
+    "P"
+   ],
+   [
+    167,
+    "P"
+   ],
+   [
+    167,
+    "Agitato."
+   ],
+   [
+    176,
+    "loco."
+   ],
+   [
+    184,
+    "cresc. _"
+   ],
+   [
+    188,
+    "loco."
+   ],
+   [
+    189,
+    "loco."
+   ],
+   [
+    194,
+    "cresc. _"
+   ],
+   [
+    196,
+    "loco."
+   ],
+   [
+    196,
+    "Tempo Primo."
+   ],
+   [
+    202,
+    "P"
+   ],
+   [
+    203,
+    "P"
+   ],
+   [
+    203,
+    "FINE."
+   ]
+  ],
+  "key_areas": [
+   {
+    "key": "F major",
+    "from_bar": 0,
+    "to_bar": 17,
+    "lh_figuration": [
+     [
+      "mixed",
+      16
+     ],
+     [
+      "melodic bass line",
+      1
+     ]
+    ],
+    "notes_per_bar": 15.4
+   },
+   {
+    "key": "C major",
+    "from_bar": 18,
+    "to_bar": 24,
+    "lh_figuration": [
+     [
+      "mixed",
+      7
+     ]
+    ],
+    "notes_per_bar": 17.3
+   },
+   {
+    "key": "F major",
+    "from_bar": 25,
+    "to_bar": 32,
+    "lh_figuration": [
+     [
+      "mixed",
+      7
+     ],
+     [
+      "running line",
+      1
+     ]
+    ],
+    "notes_per_bar": 15.8
+   },
+   {
+    "key": "A minor",
+    "from_bar": 33,
+    "to_bar": 38,
+    "lh_figuration": [
+     [
+      "mixed",
+      4
+     ],
+     [
+      "running line",
+      1
+     ]
+    ],
+    "notes_per_bar": 16.0
+   },
+   {
+    "key": "F major",
+    "from_bar": 39,
+    "to_bar": 46,
+    "lh_figuration": [
+     [
+      "broken chords / arpeggio",
+      3
+     ],
+     [
+      "mixed",
+      2
+     ]
+    ],
+    "notes_per_bar": 16.6
+   },
+   {
+    "key": "A minor",
+    "from_bar": 47,
+    "to_bar": 52,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      2
+     ],
+     [
+      "bass+chords (oom-pah)",
+      2
+     ]
+    ],
+    "notes_per_bar": 25.7
+   },
+   {
+    "key": "G minor",
+    "from_bar": 53,
+    "to_bar": 59,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      3
+     ],
+     [
+      "octaves",
+      2
+     ]
+    ],
+    "notes_per_bar": 26.0
+   },
+   {
+    "key": "Ab minor",
+    "from_bar": 68,
+    "to_bar": 79,
+    "lh_figuration": [
+     [
+      "broken chords / arpeggio",
+      8
+     ],
+     [
+      "wide broken chords",
+      2
+     ]
+    ],
+    "notes_per_bar": 17.0
+   },
+   {
+    "key": "F major",
+    "from_bar": 81,
+    "to_bar": 87,
+    "lh_figuration": [
+     [
+      "mixed",
+      6
+     ],
+     [
+      "bass+chords (oom-pah)",
+      1
+     ]
+    ],
+    "notes_per_bar": 13.9
+   },
+   {
+    "key": "A minor",
+    "from_bar": 88,
+    "to_bar": 93,
+    "lh_figuration": [
+     [
+      "mixed",
+      3
+     ],
+     [
+      "running line",
+      1
+     ]
+    ],
+    "notes_per_bar": 16.0
+   },
+   {
+    "key": "Eb minor",
+    "from_bar": 96,
+    "to_bar": 99,
+    "lh_figuration": [
+     [
+      "broken chords / arpeggio",
+      3
+     ],
+     [
+      "running line",
+      1
+     ]
+    ],
+    "notes_per_bar": 10.5
+   },
+   {
+    "key": "B major",
+    "from_bar": 103,
+    "to_bar": 107,
+    "lh_figuration": [
+     [
+      "broken chords / arpeggio",
+      4
+     ],
+     [
+      "mixed",
+      1
+     ]
+    ],
+    "notes_per_bar": 12.4
+   },
+   {
+    "key": "E minor",
+    "from_bar": 115,
+    "to_bar": 119,
+    "lh_figuration": [
+     [
+      "melodic bass line",
+      2
+     ],
+     [
+      "broken chords / arpeggio",
+      1
+     ]
+    ],
+    "notes_per_bar": 8.8
+   },
+   {
+    "key": "C major",
+    "from_bar": 120,
+    "to_bar": 124,
+    "lh_figuration": [
+     [
+      "broken chords / arpeggio",
+      3
+     ],
+     [
+      "running line",
+      1
+     ]
+    ],
+    "notes_per_bar": 10.0
+   },
+   {
+    "key": "F major",
+    "from_bar": 125,
+    "to_bar": 128,
+    "lh_figuration": [
+     [
+      "running line",
+      3
+     ],
+     [
+      "broken chords / arpeggio",
+      1
+     ]
+    ],
+    "notes_per_bar": 9.2
+   },
+   {
+    "key": "G minor",
+    "from_bar": 130,
+    "to_bar": 137,
+    "lh_figuration": [
+     [
+      "octaves",
+      4
+     ],
+     [
+      "broken chords / arpeggio",
+      2
+     ]
+    ],
+    "notes_per_bar": 22.2
+   },
+   {
+    "key": "D minor",
+    "from_bar": 138,
+    "to_bar": 144,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      3
+     ],
+     [
+      "octaves",
+      2
+     ]
+    ],
+    "notes_per_bar": 24.4
+   },
+   {
+    "key": "A minor",
+    "from_bar": 145,
+    "to_bar": 179,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      21
+     ],
+     [
+      "octaves",
+      7
+     ]
+    ],
+    "notes_per_bar": 27.5
+   },
+   {
+    "key": "A minor",
+    "from_bar": 188,
+    "to_bar": 203,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      8
+     ],
+     [
+      "sustained",
+      4
+     ]
+    ],
+    "notes_per_bar": 22.4
+   }
+  ],
+  "windows": [
+   {
+    "bars": "0-3",
+    "notes_per_bar": 11.5,
+    "rh_top": 77,
+    "lh_low": 53,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "4-7",
+    "notes_per_bar": 16.0,
+    "rh_top": 72,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "8-11",
+    "notes_per_bar": 18.0,
+    "rh_top": 77,
+    "lh_low": 48,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "12-15",
+    "notes_per_bar": 16.0,
+    "rh_top": 72,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "16-19",
+    "notes_per_bar": 17.2,
+    "rh_top": 76,
+    "lh_low": 40,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "20-23",
+    "notes_per_bar": 16.5,
+    "rh_top": 77,
+    "lh_low": 43,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "24-27",
+    "notes_per_bar": 15.5,
+    "rh_top": 77,
+    "lh_low": 48,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "28-31",
+    "notes_per_bar": 16.0,
+    "rh_top": 72,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "32-35",
+    "notes_per_bar": 16.2,
+    "rh_top": 74,
+    "lh_low": 48,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "36-39",
+    "notes_per_bar": 15.0,
+    "rh_top": 72,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "40-43",
+    "notes_per_bar": 17.0,
+    "rh_top": 70,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "44-47",
+    "notes_per_bar": 20.2,
+    "rh_top": 83,
+    "lh_low": 33,
+    "max_dyn": 6,
+    "key": "F major"
+   },
+   {
+    "bars": "48-51",
+    "notes_per_bar": 25.8,
+    "rh_top": 88,
+    "lh_low": 33,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "52-55",
+    "notes_per_bar": 25.5,
+    "rh_top": 81,
+    "lh_low": 31,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "56-59",
+    "notes_per_bar": 25.8,
+    "rh_top": 86,
+    "lh_low": 31,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "60-63",
+    "notes_per_bar": 24.0,
+    "rh_top": 74,
+    "lh_low": 28,
+    "max_dyn": -1,
+    "key": "D minor"
+   },
+   {
+    "bars": "64-67",
+    "notes_per_bar": 24.8,
+    "rh_top": 87,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "68-71",
+    "notes_per_bar": 19.2,
+    "rh_top": 87,
+    "lh_low": 38,
+    "max_dyn": 6,
+    "key": "Ab minor"
+   },
+   {
+    "bars": "72-75",
+    "notes_per_bar": 16.8,
+    "rh_top": 80,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "Ab minor"
+   },
+   {
+    "bars": "76-79",
+    "notes_per_bar": 15.0,
+    "rh_top": 71,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "Ab minor"
+   },
+   {
+    "bars": "80-83",
+    "notes_per_bar": 13.5,
+    "rh_top": 77,
+    "lh_low": 41,
+    "max_dyn": 1,
+    "key": "F major"
+   },
+   {
+    "bars": "84-87",
+    "notes_per_bar": 14.0,
+    "rh_top": 72,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "88-91",
+    "notes_per_bar": 16.0,
+    "rh_top": 74,
+    "lh_low": 42,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "92-95",
+    "notes_per_bar": 14.8,
+    "rh_top": 72,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "96-99",
+    "notes_per_bar": 10.5,
+    "rh_top": 70,
+    "lh_low": 44,
+    "max_dyn": -1,
+    "key": "Eb minor"
+   },
+   {
+    "bars": "100-103",
+    "notes_per_bar": 9.2,
+    "rh_top": 71,
+    "lh_low": 44,
+    "max_dyn": -1,
+    "key": "F# major"
+   },
+   {
+    "bars": "104-107",
+    "notes_per_bar": 13.8,
+    "rh_top": 81,
+    "lh_low": 49,
+    "max_dyn": -1,
+    "key": "B major"
+   },
+   {
+    "bars": "108-111",
+    "notes_per_bar": 25.8,
+    "rh_top": 91,
+    "lh_low": 34,
+    "max_dyn": 6,
+    "key": "Eb major"
+   },
+   {
+    "bars": "112-115",
+    "notes_per_bar": 16.5,
+    "rh_top": 86,
+    "lh_low": 27,
+    "max_dyn": -1,
+    "key": "Eb minor"
+   },
+   {
+    "bars": "116-119",
+    "notes_per_bar": 9.0,
+    "rh_top": 71,
+    "lh_low": 40,
+    "max_dyn": -1,
+    "key": "E minor"
+   },
+   {
+    "bars": "120-123",
+    "notes_per_bar": 9.8,
+    "rh_top": 69,
+    "lh_low": 31,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "124-127",
+    "notes_per_bar": 10.2,
+    "rh_top": 70,
+    "lh_low": 43,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "128-131",
+    "notes_per_bar": 10.8,
+    "rh_top": 74,
+    "lh_low": 48,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "132-135",
+    "notes_per_bar": 26.5,
+    "rh_top": 93,
+    "lh_low": 30,
+    "max_dyn": 6,
+    "key": "G minor"
+   },
+   {
+    "bars": "136-139",
+    "notes_per_bar": 22.5,
+    "rh_top": 86,
+    "lh_low": 31,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "140-143",
+    "notes_per_bar": 25.5,
+    "rh_top": 88,
+    "lh_low": 33,
+    "max_dyn": -1,
+    "key": "D minor"
+   },
+   {
+    "bars": "144-147",
+    "notes_per_bar": 24.5,
+    "rh_top": 86,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "148-151",
+    "notes_per_bar": 25.5,
+    "rh_top": 86,
+    "lh_low": 33,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "152-155",
+    "notes_per_bar": 22.0,
+    "rh_top": 88,
+    "lh_low": 29,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "156-159",
+    "notes_per_bar": 31.0,
+    "rh_top": 66,
+    "lh_low": 28,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "160-163",
+    "notes_per_bar": 30.5,
+    "rh_top": 69,
+    "lh_low": 28,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "164-167",
+    "notes_per_bar": 14.5,
+    "rh_top": 69,
+    "lh_low": 35,
+    "max_dyn": 6,
+    "key": "A minor"
+   },
+   {
+    "bars": "168-171",
+    "notes_per_bar": 33.0,
+    "rh_top": 79,
+    "lh_low": 29,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "172-175",
+    "notes_per_bar": 33.0,
+    "rh_top": 83,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "176-179",
+    "notes_per_bar": 33.2,
+    "rh_top": 87,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "180-183",
+    "notes_per_bar": 32.8,
+    "rh_top": 75,
+    "lh_low": 26,
+    "max_dyn": -1,
+    "key": "D minor"
+   },
+   {
+    "bars": "184-187",
+    "notes_per_bar": 38.5,
+    "rh_top": 87,
+    "lh_low": 29,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "188-191",
+    "notes_per_bar": 35.0,
+    "rh_top": 86,
+    "lh_low": 28,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "192-195",
+    "notes_per_bar": 35.5,
+    "rh_top": 88,
+    "lh_low": 33,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "196-199",
+    "notes_per_bar": 13.5,
+    "rh_top": 87,
+    "lh_low": 50,
+    "max_dyn": 1,
+    "key": "A minor"
+   },
+   {
+    "bars": "200-203",
+    "notes_per_bar": 5.8,
+    "rh_top": 76,
+    "lh_low": 28,
+    "max_dyn": -1,
+    "key": "A minor"
+   }
+  ],
+  "climax_windows": [],
+  "themes": {
+   "T1 (F major siciliano)": {
+    "incipit_bars": [
+     2,
+     5
+    ],
+    "occurrences": [
+     {
+      "bar": 2,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "F major",
+      "notes_per_bar": 15.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 10,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "F major",
+      "notes_per_bar": 17.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 26,
+      "beat": 0,
+      "exact": 0.88,
+      "transposed": 0.86,
+      "contour": 0.86,
+      "shift_semitones": -3,
+      "local_key": "F major",
+      "notes_per_bar": 15.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 46,
+      "beat": 1,
+      "exact": 0.25,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": 0,
+      "local_key": "F major",
+      "notes_per_bar": 25.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 52,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.14,
+      "contour": 0.86,
+      "shift_semitones": -6,
+      "local_key": "A minor",
+      "notes_per_bar": 25.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 82,
+      "beat": 0,
+      "exact": 0.88,
+      "transposed": 0.86,
+      "contour": 0.86,
+      "shift_semitones": -15,
+      "local_key": "F major",
+      "notes_per_bar": 14.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 106,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.29,
+      "contour": 0.86,
+      "shift_semitones": 3,
+      "local_key": "B major",
+      "notes_per_bar": 23.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 140,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": 2,
+      "local_key": "D minor",
+      "notes_per_bar": 25.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 148,
+      "beat": 1,
+      "exact": 0.25,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": 0,
+      "local_key": "A minor",
+      "notes_per_bar": 25.5,
+      "meter": "6/8"
+     }
+    ]
+   },
+   "T2 (A minor Presto con fuoco)": {
+    "incipit_bars": [
+     47,
+     50
+    ],
+    "occurrences": [
+     {
+      "bar": 2,
+      "beat": 1,
+      "exact": 0.12,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": 16,
+      "local_key": "F major",
+      "notes_per_bar": 15.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 10,
+      "beat": 1,
+      "exact": 0.12,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": 16,
+      "local_key": "F major",
+      "notes_per_bar": 17.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 26,
+      "beat": 1,
+      "exact": 0.12,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": 16,
+      "local_key": "F major",
+      "notes_per_bar": 15.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 47,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "A minor",
+      "notes_per_bar": 26.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 55,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": -2,
+      "local_key": "G minor",
+      "notes_per_bar": 26.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 82,
+      "beat": 1,
+      "exact": 0.12,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": 16,
+      "local_key": "F major",
+      "notes_per_bar": 14.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 141,
+      "beat": 0,
+      "exact": 0.12,
+      "transposed": 0.43,
+      "contour": 1.0,
+      "shift_semitones": -1,
+      "local_key": "D minor",
+      "notes_per_bar": 26.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 149,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "A minor",
+      "notes_per_bar": 26.5,
+      "meter": "6/8"
+     }
+    ]
+   }
+  },
+  "dynamic_peaks": [
+   [
+    46,
+    "ff"
+   ],
+   [
+    68,
+    "ff"
+   ],
+   [
+    110,
+    "ff"
+   ],
+   [
+    135,
+    "ff"
+   ],
+   [
+    164,
+    "ff"
+   ]
+  ],
+  "range": [
+   26,
+   93
+  ]
+ },
+ "op47": {
+  "work_id": "op47",
+  "title": "Ballade No. 3 in A-flat major, Op. 47",
+  "parser": "converter21",
+  "n_bars": 240,
+  "first_bar": 1,
+  "last_bar": 240,
+  "meter_changes": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "key_signature_changes": [
+   [
+    0,
+    "*k[b-e-a-d-]"
+   ],
+   [
+    155,
+    "*k[f#c#g#d#]"
+   ],
+   [
+    192,
+    "*k[b-e-a-d-]"
+   ]
+  ],
+  "texts": [
+   [
+    0,
+    "Allegretto."
+   ],
+   [
+    1,
+    "mezza voce."
+   ],
+   [
+    8,
+    "P"
+   ],
+   [
+    14,
+    "P"
+   ],
+   [
+    19,
+    "ten."
+   ],
+   [
+    22,
+    "P"
+   ],
+   [
+    23,
+    "ten."
+   ],
+   [
+    23,
+    "P"
+   ],
+   [
+    25,
+    "cresc. _"
+   ],
+   [
+    25,
+    "P"
+   ],
+   [
+    27,
+    "P"
+   ],
+   [
+    29,
+    "dim _"
+   ],
+   [
+    31,
+    "loco."
+   ],
+   [
+    32,
+    "loco."
+   ],
+   [
+    33,
+    "loco"
+   ],
+   [
+    35,
+    "loco"
+   ],
+   [
+    41,
+    "cresc. _"
+   ],
+   [
+    41,
+    "legato."
+   ],
+   [
+    43,
+    "P"
+   ],
+   [
+    52,
+    "mezza voce."
+   ],
+   [
+    52,
+    "P"
+   ],
+   [
+    54,
+    "P"
+   ],
+   [
+    55,
+    "P"
+   ],
+   [
+    56,
+    "P"
+   ],
+   [
+    57,
+    "P"
+   ],
+   [
+    60,
+    "P"
+   ],
+   [
+    61,
+    "P"
+   ],
+   [
+    63,
+    "cresc. _"
+   ],
+   [
+    72,
+    "ten."
+   ],
+   [
+    73,
+    "P"
+   ],
+   [
+    77,
+    "cresc. _"
+   ],
+   [
+    81,
+    "P"
+   ],
+   [
+    93,
+    "dim _"
+   ],
+   [
+    95,
+    "cresc _"
+   ],
+   [
+    103,
+    "P"
+   ],
+   [
+    104,
+    "P"
+   ],
+   [
+    105,
+    "P"
+   ],
+   [
+    106,
+    "P"
+   ],
+   [
+    107,
+    "P"
+   ],
+   [
+    108,
+    "P"
+   ],
+   [
+    110,
+    "P"
+   ],
+   [
+    111,
+    "P"
+   ],
+   [
+    112,
+    "P"
+   ],
+   [
+    114,
+    "dim _"
+   ],
+   [
+    119,
+    "loco."
+   ],
+   [
+    124,
+    "leggiero."
+   ],
+   [
+    127,
+    "P"
+   ],
+   [
+    132,
+    "dim. _"
+   ],
+   [
+    132,
+    "P"
+   ],
+   [
+    133,
+    "loco."
+   ],
+   [
+    134,
+    "cresc. _"
+   ],
+   [
+    136,
+    "sostenuto."
+   ],
+   [
+    139,
+    "cresc."
+   ],
+   [
+    140,
+    "loco."
+   ],
+   [
+    140,
+    "ten."
+   ],
+   [
+    143,
+    "P"
+   ],
+   [
+    144,
+    "P"
+   ],
+   [
+    145,
+    "P"
+   ],
+   [
+    146,
+    "P"
+   ],
+   [
+    147,
+    "P"
+   ],
+   [
+    148,
+    "P"
+   ],
+   [
+    149,
+    "P"
+   ],
+   [
+    150,
+    "P"
+   ],
+   [
+    151,
+    "P"
+   ],
+   [
+    152,
+    "P"
+   ],
+   [
+    154,
+    "P"
+   ],
+   [
+    155,
+    "mezza voce."
+   ],
+   [
+    155,
+    "legato."
+   ],
+   [
+    160,
+    "P"
+   ],
+   [
+    162,
+    "P"
+   ],
+   [
+    163,
+    "P"
+   ],
+   [
+    164,
+    "cresc. _"
+   ],
+   [
+    172,
+    "P"
+   ],
+   [
+    174,
+    "loco."
+   ],
+   [
+    177,
+    "P"
+   ],
+   [
+    180,
+    "loco."
+   ],
+   [
+    182,
+    "P"
+   ],
+   [
+    183,
+    "P"
+   ],
+   [
+    184,
+    "P"
+   ],
+   [
+    185,
+    "P"
+   ],
+   [
+    186,
+    "smorz_"
+   ],
+   [
+    188,
+    "sotto voce."
+   ],
+   [
+    190,
+    "P"
+   ],
+   [
+    191,
+    "P"
+   ],
+   [
+    192,
+    "P"
+   ],
+   [
+    194,
+    "P"
+   ],
+   [
+    198,
+    "P"
+   ],
+   [
+    199,
+    "P"
+   ],
+   [
+    200,
+    "P"
+   ],
+   [
+    203,
+    "cresc. _"
+   ],
+   [
+    206,
+    "P"
+   ],
+   [
+    208,
+    "P"
+   ],
+   [
+    215,
+    "loco."
+   ],
+   [
+    215,
+    "P"
+   ],
+   [
+    222,
+    "loco."
+   ],
+   [
+    226,
+    "stretto_"
+   ],
+   [
+    226,
+    "cresc. _"
+   ],
+   [
+    228,
+    "P"
+   ],
+   [
+    230,
+    "più mosso."
+   ],
+   [
+    234,
+    "P"
+   ],
+   [
+    236,
+    "loco."
+   ]
+  ],
+  "key_areas": [
+   {
+    "key": "Ab major",
+    "from_bar": 1,
+    "to_bar": 21,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      15
+     ],
+     [
+      "melodic bass line",
+      4
+     ]
+    ],
+    "notes_per_bar": 15.7
+   },
+   {
+    "key": "C# major",
+    "from_bar": 22,
+    "to_bar": 25,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      4
+     ]
+    ],
+    "notes_per_bar": 22.0
+   },
+   {
+    "key": "C major",
+    "from_bar": 30,
+    "to_bar": 34,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      3
+     ],
+     [
+      "bass+chords (oom-pah)",
+      1
+     ]
+    ],
+    "notes_per_bar": 19.4
+   },
+   {
+    "key": "Ab major",
+    "from_bar": 37,
+    "to_bar": 53,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      4
+     ],
+     [
+      "bass+chords (oom-pah)",
+      4
+     ]
+    ],
+    "notes_per_bar": 11.9
+   },
+   {
+    "key": "C major",
+    "from_bar": 55,
+    "to_bar": 62,
+    "lh_figuration": [
+     [
+      "mixed",
+      6
+     ],
+     [
+      "bass+chords (oom-pah)",
+      2
+     ]
+    ],
+    "notes_per_bar": 15.9
+   },
+   {
+    "key": "F minor",
+    "from_bar": 63,
+    "to_bar": 68,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      5
+     ],
+     [
+      "mixed",
+      1
+     ]
+    ],
+    "notes_per_bar": 15.8
+   },
+   {
+    "key": "C minor",
+    "from_bar": 69,
+    "to_bar": 75,
+    "lh_figuration": [
+     [
+      "mixed",
+      3
+     ],
+     [
+      "bass+chords (oom-pah)",
+      3
+     ]
+    ],
+    "notes_per_bar": 16.9
+   },
+   {
+    "key": "F minor",
+    "from_bar": 76,
+    "to_bar": 84,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      7
+     ],
+     [
+      "mixed",
+      2
+     ]
+    ],
+    "notes_per_bar": 20.8
+   },
+   {
+    "key": "F minor",
+    "from_bar": 88,
+    "to_bar": 101,
+    "lh_figuration": [
+     [
+      "mixed",
+      3
+     ],
+     [
+      "sustained",
+      3
+     ]
+    ],
+    "notes_per_bar": 15.7
+   },
+   {
+    "key": "C major",
+    "from_bar": 104,
+    "to_bar": 115,
+    "lh_figuration": [
+     [
+      "mixed",
+      6
+     ],
+     [
+      "bass+chords (oom-pah)",
+      5
+     ]
+    ],
+    "notes_per_bar": 14.1
+   },
+   {
+    "key": "Eb major",
+    "from_bar": 120,
+    "to_bar": 123,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      2
+     ],
+     [
+      "wide broken chords",
+      1
+     ]
+    ],
+    "notes_per_bar": 15.2
+   },
+   {
+    "key": "Ab major",
+    "from_bar": 124,
+    "to_bar": 127,
+    "lh_figuration": [
+     [
+      "mixed",
+      2
+     ],
+     [
+      "bass+chords (oom-pah)",
+      1
+     ]
+    ],
+    "notes_per_bar": 19.0
+   },
+   {
+    "key": "C# major",
+    "from_bar": 128,
+    "to_bar": 144,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      7
+     ],
+     [
+      "mixed",
+      4
+     ]
+    ],
+    "notes_per_bar": 18.5
+   },
+   {
+    "key": "Ab major",
+    "from_bar": 145,
+    "to_bar": 153,
+    "lh_figuration": [
+     [
+      "mixed",
+      5
+     ],
+     [
+      "bass+chords (oom-pah)",
+      4
+     ]
+    ],
+    "notes_per_bar": 15.4
+   },
+   {
+    "key": "C# minor",
+    "from_bar": 154,
+    "to_bar": 176,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      10
+     ],
+     [
+      "broken chords / arpeggio",
+      8
+     ]
+    ],
+    "notes_per_bar": 23.7
+   },
+   {
+    "key": "B major",
+    "from_bar": 180,
+    "to_bar": 184,
+    "lh_figuration": [
+     [
+      "broken chords / arpeggio",
+      3
+     ],
+     [
+      "bass+chords (oom-pah)",
+      2
+     ]
+    ],
+    "notes_per_bar": 21.6
+   },
+   {
+    "key": "F minor",
+    "from_bar": 192,
+    "to_bar": 197,
+    "lh_figuration": [
+     [
+      "broken chords / arpeggio",
+      3
+     ],
+     [
+      "wide broken chords",
+      3
+     ]
+    ],
+    "notes_per_bar": 19.3
+   },
+   {
+    "key": "G minor",
+    "from_bar": 200,
+    "to_bar": 203,
+    "lh_figuration": [
+     [
+      "broken chords / arpeggio",
+      3
+     ],
+     [
+      "running line",
+      1
+     ]
+    ],
+    "notes_per_bar": 24.0
+   },
+   {
+    "key": "Ab major",
+    "from_bar": 210,
+    "to_bar": 220,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      8
+     ],
+     [
+      "wide broken chords",
+      2
+     ]
+    ],
+    "notes_per_bar": 28.5
+   },
+   {
+    "key": "Ab major",
+    "from_bar": 226,
+    "to_bar": 240,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      6
+     ],
+     [
+      "mixed",
+      3
+     ]
+    ],
+    "notes_per_bar": 19.1
+   }
+  ],
+  "windows": [
+   {
+    "bars": "1-4",
+    "notes_per_bar": 11.5,
+    "rh_top": 77,
+    "lh_low": 51,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "5-8",
+    "notes_per_bar": 13.2,
+    "rh_top": 72,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "9-12",
+    "notes_per_bar": 13.5,
+    "rh_top": 92,
+    "lh_low": 27,
+    "max_dyn": 5,
+    "key": "Ab major"
+   },
+   {
+    "bars": "13-16",
+    "notes_per_bar": 18.5,
+    "rh_top": 92,
+    "lh_low": 27,
+    "max_dyn": 5,
+    "key": "Ab major"
+   },
+   {
+    "bars": "17-20",
+    "notes_per_bar": 19.0,
+    "rh_top": 77,
+    "lh_low": 27,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "21-24",
+    "notes_per_bar": 24.5,
+    "rh_top": 92,
+    "lh_low": 27,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "25-28",
+    "notes_per_bar": 16.8,
+    "rh_top": 94,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Eb minor"
+   },
+   {
+    "bars": "29-32",
+    "notes_per_bar": 17.5,
+    "rh_top": 96,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "33-36",
+    "notes_per_bar": 17.0,
+    "rh_top": 89,
+    "lh_low": 24,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "37-40",
+    "notes_per_bar": 12.0,
+    "rh_top": 77,
+    "lh_low": 27,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "41-44",
+    "notes_per_bar": 15.5,
+    "rh_top": 72,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "45-48",
+    "notes_per_bar": 15.5,
+    "rh_top": 89,
+    "lh_low": 27,
+    "max_dyn": 1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "49-52",
+    "notes_per_bar": 6.8,
+    "rh_top": 92,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "53-56",
+    "notes_per_bar": 11.5,
+    "rh_top": 84,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "57-60",
+    "notes_per_bar": 15.5,
+    "rh_top": 81,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "61-64",
+    "notes_per_bar": 16.0,
+    "rh_top": 72,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "65-68",
+    "notes_per_bar": 17.0,
+    "rh_top": 77,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "69-72",
+    "notes_per_bar": 17.2,
+    "rh_top": 77,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "C minor"
+   },
+   {
+    "bars": "73-76",
+    "notes_per_bar": 17.2,
+    "rh_top": 79,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C minor"
+   },
+   {
+    "bars": "77-80",
+    "notes_per_bar": 16.8,
+    "rh_top": 84,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "81-84",
+    "notes_per_bar": 25.0,
+    "rh_top": 89,
+    "lh_low": 29,
+    "max_dyn": 6,
+    "key": "F minor"
+   },
+   {
+    "bars": "85-88",
+    "notes_per_bar": 25.0,
+    "rh_top": 89,
+    "lh_low": 29,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "89-92",
+    "notes_per_bar": 14.2,
+    "rh_top": 70,
+    "lh_low": 31,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "93-96",
+    "notes_per_bar": 14.0,
+    "rh_top": 68,
+    "lh_low": 31,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "97-100",
+    "notes_per_bar": 21.0,
+    "rh_top": 80,
+    "lh_low": 40,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "101-104",
+    "notes_per_bar": 9.8,
+    "rh_top": 84,
+    "lh_low": 48,
+    "max_dyn": -1,
+    "key": "C minor"
+   },
+   {
+    "bars": "105-108",
+    "notes_per_bar": 15.0,
+    "rh_top": 81,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "109-112",
+    "notes_per_bar": 14.8,
+    "rh_top": 81,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "113-116",
+    "notes_per_bar": 15.0,
+    "rh_top": 84,
+    "lh_low": 44,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "117-120",
+    "notes_per_bar": 15.0,
+    "rh_top": 89,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "121-124",
+    "notes_per_bar": 16.8,
+    "rh_top": 91,
+    "lh_low": 27,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "125-128",
+    "notes_per_bar": 19.0,
+    "rh_top": 84,
+    "lh_low": 43,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "129-132",
+    "notes_per_bar": 19.5,
+    "rh_top": 91,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "133-136",
+    "notes_per_bar": 17.2,
+    "rh_top": 84,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "137-140",
+    "notes_per_bar": 22.8,
+    "rh_top": 84,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "141-144",
+    "notes_per_bar": 14.0,
+    "rh_top": 80,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "145-148",
+    "notes_per_bar": 14.8,
+    "rh_top": 77,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "149-152",
+    "notes_per_bar": 15.0,
+    "rh_top": 77,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "153-156",
+    "notes_per_bar": 16.0,
+    "rh_top": 73,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C# minor"
+   },
+   {
+    "bars": "157-160",
+    "notes_per_bar": 24.2,
+    "rh_top": 73,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "C# minor"
+   },
+   {
+    "bars": "161-164",
+    "notes_per_bar": 23.8,
+    "rh_top": 92,
+    "lh_low": 44,
+    "max_dyn": -1,
+    "key": "C# minor"
+   },
+   {
+    "bars": "165-168",
+    "notes_per_bar": 21.2,
+    "rh_top": 92,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "C# minor"
+   },
+   {
+    "bars": "169-172",
+    "notes_per_bar": 24.0,
+    "rh_top": 92,
+    "lh_low": 32,
+    "max_dyn": 6,
+    "key": "C# minor"
+   },
+   {
+    "bars": "173-176",
+    "notes_per_bar": 31.8,
+    "rh_top": 92,
+    "lh_low": 35,
+    "max_dyn": -1,
+    "key": "C# minor"
+   },
+   {
+    "bars": "177-180",
+    "notes_per_bar": 30.5,
+    "rh_top": 90,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "E major"
+   },
+   {
+    "bars": "181-184",
+    "notes_per_bar": 19.5,
+    "rh_top": 87,
+    "lh_low": 34,
+    "max_dyn": 2,
+    "key": "B major"
+   },
+   {
+    "bars": "185-188",
+    "notes_per_bar": 20.0,
+    "rh_top": 66,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "E minor"
+   },
+   {
+    "bars": "189-192",
+    "notes_per_bar": 19.0,
+    "rh_top": 73,
+    "lh_low": 35,
+    "max_dyn": -1,
+    "key": "E minor"
+   },
+   {
+    "bars": "193-196",
+    "notes_per_bar": 19.8,
+    "rh_top": 67,
+    "lh_low": 35,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "197-200",
+    "notes_per_bar": 19.5,
+    "rh_top": 74,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "201-204",
+    "notes_per_bar": 25.0,
+    "rh_top": 75,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "205-208",
+    "notes_per_bar": 26.5,
+    "rh_top": 78,
+    "lh_low": 27,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "209-212",
+    "notes_per_bar": 31.5,
+    "rh_top": 89,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "213-216",
+    "notes_per_bar": 28.0,
+    "rh_top": 89,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "217-220",
+    "notes_per_bar": 25.8,
+    "rh_top": 89,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "221-224",
+    "notes_per_bar": 31.5,
+    "rh_top": 91,
+    "lh_low": 35,
+    "max_dyn": -1,
+    "key": "E major"
+   },
+   {
+    "bars": "225-228",
+    "notes_per_bar": 38.2,
+    "rh_top": 84,
+    "lh_low": 27,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "229-232",
+    "notes_per_bar": 20.8,
+    "rh_top": 84,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "233-236",
+    "notes_per_bar": 11.8,
+    "rh_top": 89,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "237-240",
+    "notes_per_bar": 9.2,
+    "rh_top": 80,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   }
+  ],
+  "climax_windows": [
+   {
+    "bars": "81-84",
+    "notes_per_bar": 25.0,
+    "rh_top": 89,
+    "lh_low": 29,
+    "max_dyn": 6,
+    "key": "F minor"
+   }
+  ],
+  "themes": {
+   "T1 (Ab major dialogue)": {
+    "incipit_bars": [
+     1,
+     4
+    ],
+    "occurrences": [
+     {
+      "bar": 1,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "Ab major",
+      "notes_per_bar": 11.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 37,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "Ab major",
+      "notes_per_bar": 12.0,
+      "meter": "6/8"
+     },
+     {
+      "bar": 45,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 12,
+      "local_key": "Ab major",
+      "notes_per_bar": 15.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 60,
+      "beat": 1,
+      "exact": 0.25,
+      "transposed": 0.71,
+      "contour": 0.71,
+      "shift_semitones": 4,
+      "local_key": "C major",
+      "notes_per_bar": 15.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 102,
+      "beat": 0,
+      "exact": 0.25,
+      "transposed": 0.71,
+      "contour": 0.71,
+      "shift_semitones": 9,
+      "local_key": "C minor",
+      "notes_per_bar": 11.0,
+      "meter": "6/8"
+     },
+     {
+      "bar": 111,
+      "beat": 1,
+      "exact": 0.25,
+      "transposed": 0.71,
+      "contour": 0.71,
+      "shift_semitones": 4,
+      "local_key": "C major",
+      "notes_per_bar": 15.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 151,
+      "beat": 1,
+      "exact": 0.12,
+      "transposed": 0.71,
+      "contour": 0.71,
+      "shift_semitones": 0,
+      "local_key": "Ab major",
+      "notes_per_bar": 15.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 162,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.71,
+      "contour": 0.86,
+      "shift_semitones": 8,
+      "local_key": "C# minor",
+      "notes_per_bar": 22.5,
+      "meter": "6/8"
+     }
+    ]
+   },
+   "T2 (F major dance)": {
+    "incipit_bars": [
+     54,
+     57
+    ],
+    "occurrences": [
+     {
+      "bar": 39,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.57,
+      "contour": 0.86,
+      "shift_semitones": 3,
+      "local_key": "Ab major",
+      "notes_per_bar": 12.0,
+      "meter": "6/8"
+     },
+     {
+      "bar": 54,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "F minor",
+      "notes_per_bar": 14.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 63,
+      "beat": 1,
+      "exact": 0.5,
+      "transposed": 0.6,
+      "contour": 0.8,
+      "shift_semitones": 0,
+      "local_key": "F minor",
+      "notes_per_bar": 15.0,
+      "meter": "6/8"
+     },
+     {
+      "bar": 70,
+      "beat": 0,
+      "exact": 0.62,
+      "transposed": 0.33,
+      "contour": 0.33,
+      "shift_semitones": 0,
+      "local_key": "C minor",
+      "notes_per_bar": 17.0,
+      "meter": "6/8"
+     },
+     {
+      "bar": 80,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.8,
+      "contour": 1.0,
+      "shift_semitones": 12,
+      "local_key": "F minor",
+      "notes_per_bar": 20.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 105,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "C major",
+      "notes_per_bar": 15.0,
+      "meter": "6/8"
+     },
+     {
+      "bar": 111,
+      "beat": 0,
+      "exact": 0.12,
+      "transposed": 0.71,
+      "contour": 0.71,
+      "shift_semitones": -5,
+      "local_key": "C major",
+      "notes_per_bar": 15.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 145,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": -4,
+      "local_key": "Ab major",
+      "notes_per_bar": 14.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 151,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.71,
+      "contour": 0.71,
+      "shift_semitones": -9,
+      "local_key": "Ab major",
+      "notes_per_bar": 15.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 169,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.71,
+      "contour": 0.71,
+      "shift_semitones": 8,
+      "local_key": "C# minor",
+      "notes_per_bar": 24.0,
+      "meter": "6/8"
+     },
+     {
+      "bar": 192,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.6,
+      "contour": 0.8,
+      "shift_semitones": -12,
+      "local_key": "F minor",
+      "notes_per_bar": 19.2,
+      "meter": "6/8"
+     }
+    ]
+   }
+  },
+  "dynamic_peaks": [
+   [
+    81,
+    "ff"
+   ],
+   [
+    172,
+    "ff"
+   ]
+  ],
+  "range": [
+   24,
+   96
+  ]
+ },
+ "op52": {
+  "work_id": "op52",
+  "title": "Ballade No. 4 in F minor, Op. 52",
+  "parser": "converter21",
+  "n_bars": 239,
+  "first_bar": 1,
+  "last_bar": 239,
+  "meter_changes": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "key_signature_changes": [
+   [
+    0,
+    "*k[b-e-a-d-]"
+   ]
+  ],
+  "texts": [
+   [
+    0,
+    "Andante con moto."
+   ],
+   [
+    4,
+    "P"
+   ],
+   [
+    6,
+    "ritenuto."
+   ],
+   [
+    6,
+    "P"
+   ],
+   [
+    7,
+    "P"
+   ],
+   [
+    8,
+    "m.v."
+   ],
+   [
+    8,
+    "P"
+   ],
+   [
+    9,
+    "P"
+   ],
+   [
+    10,
+    "P"
+   ],
+   [
+    11,
+    "P"
+   ],
+   [
+    12,
+    "P"
+   ],
+   [
+    13,
+    "P"
+   ],
+   [
+    14,
+    "P"
+   ],
+   [
+    15,
+    "P"
+   ],
+   [
+    16,
+    "P"
+   ],
+   [
+    17,
+    "P"
+   ],
+   [
+    18,
+    "P"
+   ],
+   [
+    19,
+    "P"
+   ],
+   [
+    20,
+    "P"
+   ],
+   [
+    21,
+    "P"
+   ],
+   [
+    22,
+    "P"
+   ],
+   [
+    23,
+    "P"
+   ],
+   [
+    24,
+    "P"
+   ],
+   [
+    26,
+    "P"
+   ],
+   [
+    27,
+    "P"
+   ],
+   [
+    28,
+    "P"
+   ],
+   [
+    29,
+    "P"
+   ],
+   [
+    30,
+    "P"
+   ],
+   [
+    31,
+    "P"
+   ],
+   [
+    32,
+    "P"
+   ],
+   [
+    33,
+    "P"
+   ],
+   [
+    34,
+    "P"
+   ],
+   [
+    35,
+    "P"
+   ],
+   [
+    36,
+    "P"
+   ],
+   [
+    37,
+    "P"
+   ],
+   [
+    37,
+    "legato."
+   ],
+   [
+    46,
+    "m. v."
+   ],
+   [
+    47,
+    "P"
+   ],
+   [
+    48,
+    "P"
+   ],
+   [
+    49,
+    "P"
+   ],
+   [
+    50,
+    "P"
+   ],
+   [
+    51,
+    "P"
+   ],
+   [
+    52,
+    "P"
+   ],
+   [
+    56,
+    "ten."
+   ],
+   [
+    56,
+    "P"
+   ],
+   [
+    58,
+    "cres _"
+   ],
+   [
+    63,
+    "cresc _"
+   ],
+   [
+    63,
+    "P"
+   ],
+   [
+    64,
+    "P"
+   ],
+   [
+    66,
+    "P"
+   ],
+   [
+    68,
+    "P"
+   ],
+   [
+    70,
+    "ritenuto."
+   ],
+   [
+    74,
+    "dim. _"
+   ],
+   [
+    74,
+    "accel."
+   ],
+   [
+    76,
+    "leggiero."
+   ],
+   [
+    77,
+    "loco."
+   ],
+   [
+    78,
+    "rite-nuto"
+   ],
+   [
+    80,
+    "in tempo."
+   ],
+   [
+    84,
+    "dol."
+   ],
+   [
+    92,
+    "P"
+   ],
+   [
+    95,
+    "P"
+   ],
+   [
+    97,
+    "ritardando."
+   ],
+   [
+    99,
+    "a tempo."
+   ],
+   [
+    100,
+    "cresc _"
+   ],
+   [
+    104,
+    "cres _"
+   ],
+   [
+    106,
+    "loco."
+   ],
+   [
+    107,
+    "ritenuto."
+   ],
+   [
+    108,
+    "P"
+   ],
+   [
+    109,
+    "P"
+   ],
+   [
+    111,
+    "P"
+   ],
+   [
+    112,
+    "legg."
+   ],
+   [
+    112,
+    "ten."
+   ],
+   [
+    114,
+    "ten."
+   ],
+   [
+    118,
+    "loco."
+   ],
+   [
+    123,
+    "cresc _"
+   ],
+   [
+    123,
+    "P"
+   ],
+   [
+    125,
+    "ten."
+   ],
+   [
+    127,
+    "P"
+   ],
+   [
+    132,
+    "P"
+   ],
+   [
+    134,
+    "P"
+   ],
+   [
+    134,
+    "dolciss."
+   ],
+   [
+    134,
+    "P"
+   ],
+   [
+    134,
+    "loco."
+   ],
+   [
+    134,
+    "P"
+   ],
+   [
+    134,
+    "rallent."
+   ],
+   [
+    134,
+    "P"
+   ],
+   [
+    135,
+    "a tempo."
+   ],
+   [
+    135,
+    "legato."
+   ],
+   [
+    140,
+    "P"
+   ],
+   [
+    145,
+    "P"
+   ],
+   [
+    147,
+    "P"
+   ],
+   [
+    148,
+    "P"
+   ],
+   [
+    149,
+    "P"
+   ],
+   [
+    150,
+    "P"
+   ],
+   [
+    152,
+    "P"
+   ],
+   [
+    153,
+    "P"
+   ],
+   [
+    154,
+    "P"
+   ],
+   [
+    155,
+    "P"
+   ],
+   [
+    160,
+    "P"
+   ],
+   [
+    163,
+    "accel."
+   ],
+   [
+    164,
+    "loco."
+   ],
+   [
+    168,
+    "P"
+   ],
+   [
+    169,
+    "leggiero."
+   ],
+   [
+    169,
+    "in tempo."
+   ],
+   [
+    170,
+    "P"
+   ],
+   [
+    172,
+    "P"
+   ],
+   [
+    173,
+    "dol."
+   ],
+   [
+    180,
+    "P"
+   ],
+   [
+    184,
+    "P"
+   ],
+   [
+    187,
+    "cresc _"
+   ],
+   [
+    191,
+    "cresc. _"
+   ],
+   [
+    191,
+    "P"
+   ],
+   [
+    192,
+    "P"
+   ],
+   [
+    193,
+    "P"
+   ],
+   [
+    194,
+    "P"
+   ],
+   [
+    195,
+    "P"
+   ],
+   [
+    197,
+    "P"
+   ],
+   [
+    198,
+    "stretto"
+   ],
+   [
+    218,
+    "marc."
+   ],
+   [
+    224,
+    "loco."
+   ],
+   [
+    226,
+    "loco."
+   ],
+   [
+    227,
+    "accel. sin al Fine."
+   ],
+   [
+    227,
+    "cres _"
+   ],
+   [
+    232,
+    "loco."
+   ],
+   [
+    234,
+    "loco."
+   ],
+   [
+    239,
+    "FINE."
+   ]
+  ],
+  "key_areas": [
+   {
+    "key": "C major",
+    "from_bar": 1,
+    "to_bar": 8,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      5
+     ],
+     [
+      "melodic bass line",
+      1
+     ]
+    ],
+    "notes_per_bar": 30.2
+   },
+   {
+    "key": "Ab major",
+    "from_bar": 11,
+    "to_bar": 14,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      3
+     ],
+     [
+      "mixed",
+      1
+     ]
+    ],
+    "notes_per_bar": 18.8
+   },
+   {
+    "key": "Bb minor",
+    "from_bar": 17,
+    "to_bar": 22,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      6
+     ]
+    ],
+    "notes_per_bar": 20.0
+   },
+   {
+    "key": "Ab major",
+    "from_bar": 23,
+    "to_bar": 29,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      5
+     ],
+     [
+      "mixed",
+      2
+     ]
+    ],
+    "notes_per_bar": 19.6
+   },
+   {
+    "key": "Bb minor",
+    "from_bar": 31,
+    "to_bar": 36,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      6
+     ]
+    ],
+    "notes_per_bar": 20.7
+   },
+   {
+    "key": "F# major",
+    "from_bar": 37,
+    "to_bar": 40,
+    "lh_figuration": [
+     [
+      "octaves",
+      2
+     ],
+     [
+      "mixed",
+      1
+     ]
+    ],
+    "notes_per_bar": 17.5
+   },
+   {
+    "key": "E major",
+    "from_bar": 42,
+    "to_bar": 46,
+    "lh_figuration": [
+     [
+      "octaves",
+      3
+     ],
+     [
+      "bass+chords (oom-pah)",
+      2
+     ]
+    ],
+    "notes_per_bar": 19.6
+   },
+   {
+    "key": "Bb minor",
+    "from_bar": 51,
+    "to_bar": 56,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      2
+     ],
+     [
+      "wide broken chords",
+      1
+     ]
+    ],
+    "notes_per_bar": 20.7
+   },
+   {
+    "key": "Ab major",
+    "from_bar": 58,
+    "to_bar": 65,
+    "lh_figuration": [
+     [
+      "mixed",
+      4
+     ],
+     [
+      "bass+chords (oom-pah)",
+      2
+     ]
+    ],
+    "notes_per_bar": 41.2
+   },
+   {
+    "key": "Bb minor",
+    "from_bar": 66,
+    "to_bar": 75,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      4
+     ],
+     [
+      "bass+chords (oom-pah)",
+      3
+     ]
+    ],
+    "notes_per_bar": 38.5
+   },
+   {
+    "key": "Bb major",
+    "from_bar": 76,
+    "to_bar": 86,
+    "lh_figuration": [
+     [
+      "mixed",
+      3
+     ],
+     [
+      "running line",
+      2
+     ]
+    ],
+    "notes_per_bar": 16.8
+   },
+   {
+    "key": "Eb major",
+    "from_bar": 95,
+    "to_bar": 99,
+    "lh_figuration": [
+     [
+      "mixed",
+      2
+     ],
+     [
+      "bass+chords (oom-pah)",
+      2
+     ]
+    ],
+    "notes_per_bar": 18.0
+   },
+   {
+    "key": "A minor",
+    "from_bar": 104,
+    "to_bar": 107,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      3
+     ],
+     [
+      "melodic bass line",
+      1
+     ]
+    ],
+    "notes_per_bar": 22.8
+   },
+   {
+    "key": "Ab major",
+    "from_bar": 112,
+    "to_bar": 120,
+    "lh_figuration": [
+     [
+      "mixed",
+      3
+     ],
+     [
+      "wide broken chords",
+      2
+     ]
+    ],
+    "notes_per_bar": 24.7
+   },
+   {
+    "key": "C# minor",
+    "from_bar": 126,
+    "to_bar": 129,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      3
+     ],
+     [
+      "mixed",
+      1
+     ]
+    ],
+    "notes_per_bar": 32.2
+   },
+   {
+    "key": "A major",
+    "from_bar": 130,
+    "to_bar": 135,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      4
+     ],
+     [
+      "broken chords / arpeggio",
+      1
+     ]
+    ],
+    "notes_per_bar": 29.2
+   },
+   {
+    "key": "Bb minor",
+    "from_bar": 145,
+    "to_bar": 151,
+    "lh_figuration": [
+     [
+      "bass+chords (oom-pah)",
+      6
+     ],
+     [
+      "mixed",
+      1
+     ]
+    ],
+    "notes_per_bar": 19.6
+   },
+   {
+    "key": "Ab major",
+    "from_bar": 152,
+    "to_bar": 159,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      8
+     ]
+    ],
+    "notes_per_bar": 24.9
+   },
+   {
+    "key": "Bb minor",
+    "from_bar": 160,
+    "to_bar": 167,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      5
+     ],
+     [
+      "broken chords / arpeggio",
+      1
+     ]
+    ],
+    "notes_per_bar": 26.8
+   },
+   {
+    "key": "C# major",
+    "from_bar": 168,
+    "to_bar": 172,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      4
+     ],
+     [
+      "rest",
+      1
+     ]
+    ],
+    "notes_per_bar": 24.4
+   },
+   {
+    "key": "C# major",
+    "from_bar": 176,
+    "to_bar": 194,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      19
+     ]
+    ],
+    "notes_per_bar": 32.7
+   },
+   {
+    "key": "F minor",
+    "from_bar": 195,
+    "to_bar": 200,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      2
+     ],
+     [
+      "mixed",
+      2
+     ]
+    ],
+    "notes_per_bar": 33.7
+   },
+   {
+    "key": "C major",
+    "from_bar": 201,
+    "to_bar": 210,
+    "lh_figuration": [
+     [
+      "sustained",
+      8
+     ],
+     [
+      "wide broken chords",
+      1
+     ]
+    ],
+    "notes_per_bar": 7.8
+   },
+   {
+    "key": "F minor",
+    "from_bar": 211,
+    "to_bar": 222,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      9
+     ],
+     [
+      "broken chords / arpeggio",
+      3
+     ]
+    ],
+    "notes_per_bar": 43.4
+   },
+   {
+    "key": "F minor",
+    "from_bar": 224,
+    "to_bar": 239,
+    "lh_figuration": [
+     [
+      "wide broken chords",
+      8
+     ],
+     [
+      "mixed",
+      2
+     ]
+    ],
+    "notes_per_bar": 31.0
+   }
+  ],
+  "windows": [
+   {
+    "bars": "1-4",
+    "notes_per_bar": 33.8,
+    "rh_top": 79,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "5-8",
+    "notes_per_bar": 26.8,
+    "rh_top": 77,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "9-12",
+    "notes_per_bar": 19.0,
+    "rh_top": 77,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "13-16",
+    "notes_per_bar": 20.0,
+    "rh_top": 80,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "17-20",
+    "notes_per_bar": 20.8,
+    "rh_top": 77,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "21-24",
+    "notes_per_bar": 20.0,
+    "rh_top": 77,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "25-28",
+    "notes_per_bar": 17.5,
+    "rh_top": 80,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "29-32",
+    "notes_per_bar": 21.5,
+    "rh_top": 80,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "33-36",
+    "notes_per_bar": 20.8,
+    "rh_top": 77,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "37-40",
+    "notes_per_bar": 17.5,
+    "rh_top": 78,
+    "lh_low": 30,
+    "max_dyn": 1,
+    "key": "F# major"
+   },
+   {
+    "bars": "41-44",
+    "notes_per_bar": 18.8,
+    "rh_top": 78,
+    "lh_low": 30,
+    "max_dyn": -1,
+    "key": "E major"
+   },
+   {
+    "bars": "45-48",
+    "notes_per_bar": 20.5,
+    "rh_top": 83,
+    "lh_low": 28,
+    "max_dyn": -1,
+    "key": "E major"
+   },
+   {
+    "bars": "49-52",
+    "notes_per_bar": 23.0,
+    "rh_top": 84,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "53-56",
+    "notes_per_bar": 17.2,
+    "rh_top": 78,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "57-60",
+    "notes_per_bar": 34.5,
+    "rh_top": 77,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "61-64",
+    "notes_per_bar": 42.5,
+    "rh_top": 80,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "65-68",
+    "notes_per_bar": 39.8,
+    "rh_top": 78,
+    "lh_low": 30,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "69-72",
+    "notes_per_bar": 40.2,
+    "rh_top": 90,
+    "lh_low": 27,
+    "max_dyn": 6,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "73-76",
+    "notes_per_bar": 29.0,
+    "rh_top": 90,
+    "lh_low": 29,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "77-80",
+    "notes_per_bar": 17.0,
+    "rh_top": 86,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "Bb major"
+   },
+   {
+    "bars": "81-84",
+    "notes_per_bar": 15.8,
+    "rh_top": 74,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "Bb major"
+   },
+   {
+    "bars": "85-88",
+    "notes_per_bar": 21.0,
+    "rh_top": 79,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "Bb major"
+   },
+   {
+    "bars": "89-92",
+    "notes_per_bar": 15.8,
+    "rh_top": 75,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "Bb major"
+   },
+   {
+    "bars": "93-96",
+    "notes_per_bar": 21.0,
+    "rh_top": 79,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "Bb major"
+   },
+   {
+    "bars": "97-100",
+    "notes_per_bar": 16.2,
+    "rh_top": 75,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "Eb major"
+   },
+   {
+    "bars": "101-104",
+    "notes_per_bar": 22.5,
+    "rh_top": 93,
+    "lh_low": 38,
+    "max_dyn": -1,
+    "key": "G minor"
+   },
+   {
+    "bars": "105-108",
+    "notes_per_bar": 22.0,
+    "rh_top": 95,
+    "lh_low": 33,
+    "max_dyn": -1,
+    "key": "A minor"
+   },
+   {
+    "bars": "109-112",
+    "notes_per_bar": 27.2,
+    "rh_top": 82,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "F major"
+   },
+   {
+    "bars": "113-116",
+    "notes_per_bar": 26.8,
+    "rh_top": 78,
+    "lh_low": 39,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "117-120",
+    "notes_per_bar": 21.8,
+    "rh_top": 89,
+    "lh_low": 39,
+    "max_dyn": 5,
+    "key": "Ab major"
+   },
+   {
+    "bars": "121-124",
+    "notes_per_bar": 30.0,
+    "rh_top": 76,
+    "lh_low": 27,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "125-128",
+    "notes_per_bar": 30.2,
+    "rh_top": 80,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "C# minor"
+   },
+   {
+    "bars": "129-132",
+    "notes_per_bar": 38.0,
+    "rh_top": 76,
+    "lh_low": 33,
+    "max_dyn": -1,
+    "key": "A major"
+   },
+   {
+    "bars": "133-136",
+    "notes_per_bar": 18.8,
+    "rh_top": 74,
+    "lh_low": 40,
+    "max_dyn": 2,
+    "key": "A major"
+   },
+   {
+    "bars": "137-140",
+    "notes_per_bar": 15.8,
+    "rh_top": 77,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "141-144",
+    "notes_per_bar": 17.2,
+    "rh_top": 80,
+    "lh_low": 44,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "145-148",
+    "notes_per_bar": 19.2,
+    "rh_top": 78,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "149-152",
+    "notes_per_bar": 20.5,
+    "rh_top": 77,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "153-156",
+    "notes_per_bar": 23.0,
+    "rh_top": 84,
+    "lh_low": 32,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "157-160",
+    "notes_per_bar": 26.2,
+    "rh_top": 90,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "Ab major"
+   },
+   {
+    "bars": "161-164",
+    "notes_per_bar": 28.8,
+    "rh_top": 89,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "165-168",
+    "notes_per_bar": 24.2,
+    "rh_top": 81,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "169-172",
+    "notes_per_bar": 26.0,
+    "rh_top": 82,
+    "lh_low": 37,
+    "max_dyn": 2,
+    "key": "C# major"
+   },
+   {
+    "bars": "173-176",
+    "notes_per_bar": 30.8,
+    "rh_top": 80,
+    "lh_low": 30,
+    "max_dyn": -1,
+    "key": "F# major"
+   },
+   {
+    "bars": "177-180",
+    "notes_per_bar": 30.2,
+    "rh_top": 94,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "181-184",
+    "notes_per_bar": 32.8,
+    "rh_top": 85,
+    "lh_low": 35,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "185-188",
+    "notes_per_bar": 32.5,
+    "rh_top": 84,
+    "lh_low": 34,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "189-192",
+    "notes_per_bar": 33.5,
+    "rh_top": 89,
+    "lh_low": 37,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "193-196",
+    "notes_per_bar": 35.2,
+    "rh_top": 92,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C# major"
+   },
+   {
+    "bars": "197-200",
+    "notes_per_bar": 32.8,
+    "rh_top": 92,
+    "lh_low": 27,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "201-204",
+    "notes_per_bar": 11.2,
+    "rh_top": 84,
+    "lh_low": 24,
+    "max_dyn": 1,
+    "key": "C major"
+   },
+   {
+    "bars": "205-208",
+    "notes_per_bar": 5.8,
+    "rh_top": 76,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "C major"
+   },
+   {
+    "bars": "209-212",
+    "notes_per_bar": 24.0,
+    "rh_top": 73,
+    "lh_low": 29,
+    "max_dyn": 5,
+    "key": "C major"
+   },
+   {
+    "bars": "213-216",
+    "notes_per_bar": 49.5,
+    "rh_top": 87,
+    "lh_low": 41,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "217-220",
+    "notes_per_bar": 42.5,
+    "rh_top": 91,
+    "lh_low": 36,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "221-224",
+    "notes_per_bar": 40.5,
+    "rh_top": 87,
+    "lh_low": 24,
+    "max_dyn": 6,
+    "key": "F minor"
+   },
+   {
+    "bars": "225-228",
+    "notes_per_bar": 38.0,
+    "rh_top": 87,
+    "lh_low": 29,
+    "max_dyn": 2,
+    "key": "F minor"
+   },
+   {
+    "bars": "229-232",
+    "notes_per_bar": 32.0,
+    "rh_top": 92,
+    "lh_low": 41,
+    "max_dyn": 6,
+    "key": "F minor"
+   },
+   {
+    "bars": "233-236",
+    "notes_per_bar": 34.5,
+    "rh_top": 85,
+    "lh_low": 29,
+    "max_dyn": -1,
+    "key": "F minor"
+   },
+   {
+    "bars": "237-239",
+    "notes_per_bar": 8.7,
+    "rh_top": 85,
+    "lh_low": 29,
+    "max_dyn": -1,
+    "key": "F minor"
+   }
+  ],
+  "climax_windows": [
+   {
+    "bars": "69-72",
+    "notes_per_bar": 40.2,
+    "rh_top": 90,
+    "lh_low": 27,
+    "max_dyn": 6,
+    "key": "Bb minor"
+   },
+   {
+    "bars": "221-224",
+    "notes_per_bar": 40.5,
+    "rh_top": 87,
+    "lh_low": 24,
+    "max_dyn": 6,
+    "key": "F minor"
+   }
+  ],
+  "themes": {
+   "Intro (C major bell motif)": {
+    "incipit_bars": [
+     1,
+     4
+    ],
+    "occurrences": [
+     {
+      "bar": 1,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "C major",
+      "notes_per_bar": 33.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 35,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.67,
+      "contour": 0.67,
+      "shift_semitones": -4,
+      "local_key": "Bb minor",
+      "notes_per_bar": 18.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 43,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.57,
+      "contour": 0.86,
+      "shift_semitones": -3,
+      "local_key": "E major",
+      "notes_per_bar": 19.2,
+      "meter": "6/8"
+     },
+     {
+      "bar": 55,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.6,
+      "contour": 0.6,
+      "shift_semitones": -1,
+      "local_key": "Bb minor",
+      "notes_per_bar": 17.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 128,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.71,
+      "contour": 0.71,
+      "shift_semitones": -3,
+      "local_key": "C# minor",
+      "notes_per_bar": 35.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 203,
+      "beat": 0,
+      "exact": 0.5,
+      "transposed": 0.71,
+      "contour": 0.71,
+      "shift_semitones": 5,
+      "local_key": "C major",
+      "notes_per_bar": 6.8,
+      "meter": "6/8"
+     }
+    ]
+   },
+   "T1 (F minor waltz-lament)": {
+    "incipit_bars": [
+     8,
+     11
+    ],
+    "occurrences": [
+     {
+      "bar": 8,
+      "beat": 0,
+      "exact": 0.88,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "C major",
+      "notes_per_bar": 18.0,
+      "meter": "6/8"
+     },
+     {
+      "bar": 18,
+      "beat": 0,
+      "exact": 0.62,
+      "transposed": 0.6,
+      "contour": 1.0,
+      "shift_semitones": 5,
+      "local_key": "Bb minor",
+      "notes_per_bar": 20.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 32,
+      "beat": 1,
+      "exact": 0.5,
+      "transposed": 0.4,
+      "contour": 1.0,
+      "shift_semitones": 5,
+      "local_key": "Bb minor",
+      "notes_per_bar": 21.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 53,
+      "beat": 1,
+      "exact": 0.12,
+      "transposed": 0.4,
+      "contour": 1.0,
+      "shift_semitones": 3,
+      "local_key": "Bb minor",
+      "notes_per_bar": 17.2,
+      "meter": "6/8"
+     },
+     {
+      "bar": 68,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.4,
+      "contour": 1.0,
+      "shift_semitones": 4,
+      "local_key": "Bb minor",
+      "notes_per_bar": 42.2,
+      "meter": "6/8"
+     },
+     {
+      "bar": 81,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.6,
+      "contour": 0.8,
+      "shift_semitones": -10,
+      "local_key": "Bb major",
+      "notes_per_bar": 15.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 105,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.6,
+      "contour": 1.0,
+      "shift_semitones": 8,
+      "local_key": "A minor",
+      "notes_per_bar": 22.0,
+      "meter": "6/8"
+     }
+    ]
+   },
+   "T2 (Bb major chorale)": {
+    "incipit_bars": [
+     84,
+     87
+    ],
+    "occurrences": [
+     {
+      "bar": 60,
+      "beat": 0,
+      "exact": 0.12,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": 10,
+      "local_key": "Ab major",
+      "notes_per_bar": 42.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 84,
+      "beat": 0,
+      "exact": 1.0,
+      "transposed": 1.0,
+      "contour": 1.0,
+      "shift_semitones": 0,
+      "local_key": "Bb major",
+      "notes_per_bar": 20.8,
+      "meter": "6/8"
+     },
+     {
+      "bar": 92,
+      "beat": 0,
+      "exact": 0.88,
+      "transposed": 0.86,
+      "contour": 1.0,
+      "shift_semitones": 3,
+      "local_key": "Bb major",
+      "notes_per_bar": 19.2,
+      "meter": "6/8"
+     },
+     {
+      "bar": 108,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.14,
+      "contour": 0.86,
+      "shift_semitones": 19,
+      "local_key": "F major",
+      "notes_per_bar": 26.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 154,
+      "beat": 1,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 1.0,
+      "shift_semitones": 12,
+      "local_key": "Ab major",
+      "notes_per_bar": 23.2,
+      "meter": "6/8"
+     },
+     {
+      "bar": 177,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.86,
+      "contour": 1.0,
+      "shift_semitones": 8,
+      "local_key": "C# major",
+      "notes_per_bar": 30.2,
+      "meter": "6/8"
+     },
+     {
+      "bar": 214,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.14,
+      "contour": 1.0,
+      "shift_semitones": 6,
+      "local_key": "F minor",
+      "notes_per_bar": 53.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 223,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.14,
+      "contour": 0.86,
+      "shift_semitones": 3,
+      "local_key": "Bb minor",
+      "notes_per_bar": 47.5,
+      "meter": "6/8"
+     },
+     {
+      "bar": 235,
+      "beat": 0,
+      "exact": 0.0,
+      "transposed": 0.0,
+      "contour": 0.86,
+      "shift_semitones": 3,
+      "local_key": "F minor",
+      "notes_per_bar": 23.0,
+      "meter": "6/8"
+     }
+    ]
+   }
+  },
+  "dynamic_peaks": [
+   [
+    71,
+    "ff"
+   ],
+   [
+    223,
+    "ff"
+   ],
+   [
+    231,
+    "ff"
+   ]
+  ],
+  "range": [
+   24,
+   95
+  ]
+ }
+}

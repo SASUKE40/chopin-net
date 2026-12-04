@@ -1,0 +1,239 @@
+work_id,genre,title,solo_piano,primary_source,primary_path,primary_format,n_encodings,sources,committed_copy
+b1,polonaise,Polonaise g minor,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/PolGm-1-CY.krn,krn,1,nifc,scores/nifc/b1.krn
+b108,nocturne,Nocturne in C Minor (posth.) - Urtext Edition - Chopin - c.1837,False,pdmx,data/raw/pdmx/mxl/10/44/QmStSVYCyZFTckUT8tHmZesbCpVmjNToG9ouCMoT6fJhWd.mxl,mxl,5,pdmx,
+b130-1,etude,"Trois Nouvelles Etudes, No. 1 F Minor",True,mutopia,data/raw/mutopia/B130/TroisNouvellesEtudes_Chopin_n1/TroisNouvellesEtudes_Chopin_n1.mid,mid,2,mutopia,scores/mutopia/b130-1.mid
+b133,waltz,Waltz in E-flat major B.133 Posthumous - Frédéric Chopin,True,pdmx,data/raw/pdmx/mxl/15/36/QmXp4fxJiRP6dU5uYHgZd5FourTmjd4yPjkg6o5Zp5kR9s.mxl,mxl,1,pdmx,
+b134,mazurka,BI134,True,dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI134.mscx,mscx,1,dcml,
+b14,variations,VARIATIONS sur un Air national allemand pour le Pianoforte,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/VGNA-1-HAc.krn,krn,1,nifc,scores/nifc/b14.krn
+b140,mazurka,BI140,True,dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI140.mscx,mscx,1,dcml,
+b144,other,Chopin Fugue in A minor; B.144,True,pdmx,data/raw/pdmx/mxl/5/4/Qmf5D3f34C7Lj8mvguAp8c2CNeW7jNBrt3rLbE2Fsy3oUN.mxl,mxl,1,pdmx,scores/pdmx/b144.mxl
+b150,waltz,Waltz A Minor (W/Live Recording) Opus Posth. B. 150 - F.F. Chopin,False,pdmx,data/raw/pdmx/mxl/3/29/QmdKexEC1RtbrJmgpxrcWmFau7mp4q3EqCBHfB7KRVfNH9.mxl,mxl,7,pdmx,scores/pdmx/b150.mxl
+b16-1,mazurka,BI16-1,True,dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI16-1.mscx,mscx,1,dcml,
+b16-2,mazurka,BI16-2,True,dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI16-2.mscx,mscx,1,dcml,
+b46,waltz,Waltz No. 17 in E flat major B.46 - Frédéric Chopin - 1829-1830,True,pdmx,data/raw/pdmx/mxl/1/23/Qmbh8CprrpkFTWxkFaQPoHgnxbArKmzZm8Nf132svHijeR.mxl,mxl,2,pdmx,
+b56,waltz,Valse,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/WaltzEm-1b-SCH.krn,krn,2,nifc;pdmx,scores/nifc/b56.krn
+b6,polonaise,Polonaise g sharp minor,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/PolGsharpm-1-K.krn,krn,1,nifc,scores/nifc/b6.krn
+b70,other,Grand Duo Concertant,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/GDC-1-Sm.krn,krn,2,nifc,scores/nifc/b70.krn
+b71,mazurka,BI71,True,dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI71.mscx,mscx,1,dcml,
+b73,mazurka,BI73,True,dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI73.mscx,mscx,1,dcml,
+b84,other,Chopin: Cantabile in B-flat major,False,pdmx,data/raw/pdmx/mxl/15/46/QmXuaSpKjt2d9DGbnQ9wX6jnKJVcL2fAXkuKPM89ErM5Zf.mxl,mxl,1,pdmx,
+b85,mazurka,BI85,True,dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI85.mscx,mscx,1,dcml,
+mazurka-50,mazurka,Mazurka 50 in A Minor,True,sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka-50.krn,krn,1,sapp_mazurkas,
+mazurka-51,mazurka,Mazurka 51 in A Minor,True,sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka-51.krn,krn,1,sapp_mazurkas,
+mazurka-52,mazurka,Mazurka 52 in C Major,True,sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka-52.krn,krn,1,sapp_mazurkas,
+op1,rondo,Rondo c-moll,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/001-1-Sm.krn,krn,3,nifc,scores/nifc/op1.krn
+op10-1,nocturne,"Etude in C major op.  10, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_1-6-1b-KI-001.krn,krn,7,asap;macmarg;mutopia;nifc;pdmx,scores/nifc/op10-1.krn
+op10-10,etude,"Etude in A-flat major op.  10, no. 10",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_7-12-1-KI-010.krn,krn,5,asap;macmarg;nifc;pdmx,scores/nifc/op10-10.krn
+op10-11,etude,"Etude in C minor op.  10, no. 12",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-011.krn,krn,4,nifc;pdmx,scores/nifc/op10-11.krn
+op10-12,etude,"Etude in C minor op.  10, no. 12",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-012.krn,krn,8,asap;macmarg;mutopia;nifc;pdmx,scores/nifc/op10-12.krn
+op10-2,nocturne,"Etude in A minor op.  10, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_1-6-1b-KI-002.krn,krn,7,asap;macmarg;mutopia;nifc;pdmx,scores/nifc/op10-2.krn
+op10-3,etude,"Etude in E major op.  10, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-003.krn,krn,7,asap;macmarg;nifc;pdmx,scores/nifc/op10-3.krn
+op10-4,etude,"Etude in C-sharp minor op.  10, no. 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-004.krn,krn,6,asap;macmarg;nifc;pdmx,scores/nifc/op10-4.krn
+op10-5,etude,"Etude in G-flat major op.  10, no. 5",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-005.krn,krn,8,asap;macmarg;mutopia;nifc;pdmx,scores/nifc/op10-5.krn
+op10-6,etude,"Etude in E-flat minor op.  10, no. 6",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-006.krn,krn,3,nifc;pdmx,scores/nifc/op10-6.krn
+op10-7,etude,"Etude in C major op.  10, no. 7",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-007.krn,krn,4,asap;macmarg;nifc,scores/nifc/op10-7.krn
+op10-8,etude,"Etude in F major op.  10, no. 8",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-008.krn,krn,5,asap;macmarg;nifc;pdmx,scores/nifc/op10-8.krn
+op10-9,etude,"Etude in F minor op.  10, no. 9",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-009.krn,krn,4,mutopia;nifc,scores/nifc/op10-9.krn
+op11-mvt1,concerto,Concerto in E minor op. 11,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/011-1a-Sm-001.krn,krn,6,nifc;pdmx,scores/nifc/op11-mvt1.krn
+op11-mvt2,concerto,Concerto in E minor op.  11,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/011-1ax-KI-002.krn,krn,2,nifc,scores/nifc/op11-mvt2.krn
+op11-mvt3,rondo,Concerto in E minor op.  11,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/011-1ax-KI-003.krn,krn,2,nifc,scores/nifc/op11-mvt3.krn
+op12,variations,Variations,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/012-1-Sm-001.krn,krn,2,nifc,scores/nifc/op12.krn
+op13,polonaise,Fantazja na tematy polskie in A major op.  13,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/013-1a-KI.krn,krn,2,nifc,scores/nifc/op13.krn
+op14,krakowiak,Rondo a la Krakowiak in F major op.  14,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/014-1-KI.krn,krn,2,nifc,scores/nifc/op14.krn
+op15-1,nocturne,"Nocturne in F major op. 15, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/015-1a-BH-001.krn,krn,3,nifc;pdmx,scores/nifc/op15-1.krn
+op15-2,nocturne,"Nocturne in F-sharp major op. 15, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/015-1a-BH-002.krn,krn,2,nifc,scores/nifc/op15-2.krn
+op15-3,nocturne,"Nocturne in G minor op.  15, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/015-1b-Sm-003.krn,krn,2,nifc,scores/nifc/op15-3.krn
+op16,rondo,Rondo in E-flat major op. 16,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/016-1-PL.krn,krn,2,nifc,scores/nifc/op16.krn
+op17-1,mazurka,"Mazurka in B-flat major op.  17, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1a-Sm-001.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op17-1.krn
+op17-2,mazurka,"Mazurka in E minor op.  17, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1a-Sm-002.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op17-2.krn
+op17-3,mazurka,"Mazurka in A-flat major op.  17, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1-BH-003.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op17-3.krn
+op17-4,mazurka,"Mazurka in A minor op.  17, no. 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1a-Sm-004.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op17-4.krn
+op18,waltz,Concerto in E-flat major op. 18,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/018-1a-Sm-001.krn,krn,4,nifc;pdmx,scores/nifc/op18.krn
+op19,bolero,Bolero in A minor op. 19,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/019-1a-PR.krn,krn,2,nifc,scores/nifc/op19.krn
+op2,variations,"""La ci darem la mano""",False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/002-1-Hat.krn,krn,2,nifc,scores/nifc/op2.krn
+op20,scherzo,Scherzo in B minor op. 20,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/020-1a-Sm.krn,krn,4,asap;macmarg;nifc,scores/nifc/op20.krn
+op21-mvt1,concerto,Concerto in F minor op.  21,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/021-1a-BH-001.krn,krn,2,nifc,scores/nifc/op21-mvt1.krn
+op21-mvt2,concerto,Concerto in F minor op. 21,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/021-1a-Sm-002.krn,krn,3,nifc;pdmx,scores/nifc/op21-mvt2.krn
+op21-mvt3,concerto,Concerto in F minor op.  21,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/021-1a-BH-003.krn,krn,2,nifc,scores/nifc/op21-mvt3.krn
+op22,polonaise,Polonaise in E-flat major op. 22,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/022-1a-BH.krn,krn,3,nifc;pdmx,scores/nifc/op22.krn
+op23,ballade,Ballade in G minor op.  23,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/023-1a-Sm.krn,krn,16,asap;macmarg;mutopia;nifc;pdmx,scores/nifc/op23.krn
+op24-1,mazurka,"Mazurka in G minor op.  24, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1d-W-001.krn,krn,5,dcml;nifc;sapp_mazurkas,scores/nifc/op24-1.krn
+op24-2,mazurka,"Mazurka in C major op. 24, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1-Sm-002.krn,krn,5,dcml;nifc;sapp_mazurkas,scores/nifc/op24-2.krn
+op24-3,mazurka,"Mazurka in A-flat major op.  24, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1d-W-003.krn,krn,5,dcml;nifc;sapp_mazurkas,scores/nifc/op24-3.krn
+op24-4,mazurka,"Mazurka in B-flat minor op. 24, no. 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1-Sm-004.krn,krn,5,dcml;nifc;sapp_mazurkas,scores/nifc/op24-4.krn
+op25-1,etude,"Etude in A-flat major op. 25, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_1-6-1d-BH-001.krn,krn,8,asap;macmarg;mutopia;nifc;pdmx,scores/nifc/op25-1.krn
+op25-10,etude,"Etude in B minor op.  25, no. 10",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_7-12-1a-BH-010.krn,krn,4,asap;macmarg;nifc,scores/nifc/op25-10.krn
+op25-11,etude,"Etude in A minor op. 25, no. 11",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-011.krn,krn,6,asap;macmarg;nifc;pdmx,scores/nifc/op25-11.krn
+op25-12,etude,"Etude in C minor op. 25, no. 12",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-012.krn,krn,6,asap;macmarg;nifc;pdmx,scores/nifc/op25-12.krn
+op25-2,etude,"Etude in F minor op. 25, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-002.krn,krn,8,asap;macmarg;mutopia;nifc;pdmx,scores/nifc/op25-2.krn
+op25-3,etude,"Etude in F major op. 25, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-003.krn,krn,3,nifc;pdmx,scores/nifc/op25-3.krn
+op25-4,etude,"Etude in A minor op. 25, no. 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_1-6-1d-BH-004.krn,krn,5,asap;macmarg;nifc;pdmx,scores/nifc/op25-4.krn
+op25-5,etude,"Etude in E minor op. 25, no. 5",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-005.krn,krn,6,asap;macmarg;nifc;pdmx,scores/nifc/op25-5.krn
+op25-6,etude,"Etude in G-sharp minor op. 25, no. 6",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-006.krn,krn,2,nifc,scores/nifc/op25-6.krn
+op25-7,etude,"Etude in C-sharp minor op. 25, no. 7",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-007.krn,krn,2,nifc,scores/nifc/op25-7.krn
+op25-8,etude,"Etude in D-flat major op.  25, no. 8",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_7-12-1a-BH-008.krn,krn,5,asap;macmarg;nifc;pdmx,scores/nifc/op25-8.krn
+op25-9,etude,"Etude in G-flat major op. 25, no. 9",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-009.krn,krn,2,nifc,scores/nifc/op25-9.krn
+op26-1,polonaise,"Polonaise in C-sharp minor op. 26, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/026-1-BH-001.krn,krn,3,nifc;pdmx,scores/nifc/op26-1.krn
+op26-2,polonaise,"Polonaise in E-flat minor op. 26, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/026-1-BH-002.krn,krn,2,nifc,scores/nifc/op26-2.krn
+op27-1,nocturne,"Nocturne in C-sharp minor op. 27, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/027-1e-W-001.krn,krn,3,nifc,scores/nifc/op27-1.krn
+op27-2,nocturne,"Nocturne in D-flat major op.  27, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/027-1-Sm-002.krn,krn,7,mutopia;nifc;pdmx,scores/nifc/op27-2.krn
+op28-1,prelude,Preludium No. 1,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-001.krn,krn,6,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-1.krn
+op28-10,prelude,"Prelude in C-sharp minor op.  28, no. 10",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-010.krn,krn,5,mutopia;nifc;sapp_preludes,scores/nifc/op28-10.krn
+op28-11,prelude,"Prelude in B major op. 28, no. 11",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-011.krn,krn,6,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-11.krn
+op28-12,prelude,"Prelude in G-sharp minor op. 28, no. 12",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-012.krn,krn,5,mutopia;nifc;sapp_preludes,scores/nifc/op28-12.krn
+op28-13,prelude,"Prelude in F-sharp major op.  28, no. 13",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-013.krn,krn,5,mutopia;nifc;sapp_preludes,scores/nifc/op28-13.krn
+op28-14,prelude,"Prelude in E-flat minor op.  28, no. 14",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-014.krn,krn,5,mutopia;nifc;sapp_preludes,scores/nifc/op28-14.krn
+op28-15,prelude,"Prelude in D-flat major op.  28, no. 15",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-015.krn,krn,6,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-15.krn
+op28-16,prelude,"Prelude in B-flat minor op.  28, no. 16",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-016.krn,krn,7,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-16.krn
+op28-17,prelude,"Prelude in A-flat major op.  28, no. 17",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-017.krn,krn,5,mutopia;nifc;sapp_preludes,scores/nifc/op28-17.krn
+op28-18,prelude,"Prelude in F minor op. 28, no. 18",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-018.krn,krn,6,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-18.krn
+op28-19,prelude,"Prelude in E-flat major op. 28, no. 19",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-019.krn,krn,6,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-19.krn
+op28-2,prelude,"Prelude in A minor op.  28, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-002.krn,krn,5,mutopia;nifc;sapp_preludes,scores/nifc/op28-2.krn
+op28-20,prelude,"Prelude in C minor op.  28, no. 20",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-020.krn,krn,8,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-20.krn
+op28-21,prelude,"Prelude in B-flat major op. 28, no. 21",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-021.krn,krn,6,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-21.krn
+op28-22,prelude,"Prelude in G minor op.  28, no. 22",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-022.krn,krn,6,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-22.krn
+op28-23,prelude,"Prelude in F major op. 28, no. 23",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-023.krn,krn,6,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-23.krn
+op28-24,prelude,"Prelude in D minor op. 28, no. 24",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-024.krn,krn,7,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-24.krn
+op28-3,prelude,"Prelude in G major op.  28, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-003.krn,krn,7,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-3.krn
+op28-4,prelude,"Prelude in E minor op.  28, no. 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-004.krn,krn,19,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-4.krn
+op28-5,prelude,"Prelude in D major op. 28, no. 5",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-005.krn,krn,5,mutopia;nifc;sapp_preludes,scores/nifc/op28-5.krn
+op28-6,prelude,"Prelude in B minor op. 28, no. 6",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-006.krn,krn,5,mutopia;nifc;sapp_preludes,scores/nifc/op28-6.krn
+op28-7,prelude,"Prelude in A major op.  28, no. 7",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-007.krn,krn,7,mutopia;nifc;pdmx;sapp_preludes,scores/nifc/op28-7.krn
+op28-8,prelude,"Prelude in F-sharp minor op.  28, no. 8",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-008.krn,krn,5,mutopia;nifc;sapp_preludes,scores/nifc/op28-8.krn
+op28-9,prelude,,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-009.krn,krn,5,mutopia;nifc;sapp_preludes,scores/nifc/op28-9.krn
+op29,impromptu,IMPROMPTU,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/029-1e-W.krn,krn,3,nifc,scores/nifc/op29.krn
+op3,polonaise,Polonaise in C major op.  3,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/003-1-Sm-piano.krn,krn,4,nifc;pdmx,scores/nifc/op3.krn
+op30-1,mazurka,"Mazurka in C minor op.  30, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-Sm-001.krn,krn,5,dcml;nifc;pdmx;sapp_mazurkas,scores/nifc/op30-1.krn
+op30-2,mazurka,"Mazurka in B minor op.  30, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-BH-002.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op30-2.krn
+op30-3,mazurka,"Mazurka in D-flat major op.  30, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-BH-003.krn,krn,5,dcml;nifc;pdmx;sapp_mazurkas,scores/nifc/op30-3.krn
+op30-4,mazurka,"Mazurka in C-sharp minor op.  30, no. 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-Sm-004.krn,krn,5,dcml;nifc;pdmx;sapp_mazurkas,scores/nifc/op30-4.krn
+op31,scherzo,Scherzo in B-flat minor op.  31,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/031-1-Sm.krn,krn,5,asap;macmarg;nifc;pdmx,scores/nifc/op31.krn
+op32-1,nocturne,9me NOCTURNE,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/032-1-W-001.krn,krn,2,nifc,scores/nifc/op32-1.krn
+op32-2,nocturne,"Nocturne in A-flat major op. 32, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/032-1-Sm-002.krn,krn,2,nifc,scores/nifc/op32-2.krn
+op33-1,mazurka,"Mazurka in G-sharp minor op.  33, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1-BH-001.krn,krn,6,dcml;mutopia;nifc;sapp_mazurkas,scores/nifc/op33-1.krn
+op33-2,mazurka,"Mazurka in D major op.  33, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1-BH-002.krn,krn,5,dcml;nifc;pdmx;sapp_mazurkas,scores/nifc/op33-2.krn
+op33-3,mazurka,"Mazurka in D major op.  33, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1a-Sm-003.krn,krn,5,dcml;nifc;pdmx;sapp_mazurkas,scores/nifc/op33-3.krn
+op33-4,mazurka,"Mazurka in B minor op.  33, no. 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1-BH-004.krn,krn,5,dcml;nifc;pdmx;sapp_mazurkas,scores/nifc/op33-4.krn
+op34-1,waltz,"Waltz in A-flat major op. 34, no 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/034_1-1-BH.krn,krn,2,nifc,scores/nifc/op34-1.krn
+op34-2,waltz,"Waltz in A minor op. 34, no 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/034_2-1-Sm-002.krn,krn,2,nifc,scores/nifc/op34-2.krn
+op34-3,waltz,"Waltz in F major op. 34, no 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/034_3-1-BH-003.krn,krn,3,nifc;pdmx,scores/nifc/op34-3.krn
+op35-mvt1,sonata,Sonata in B-flat minor op.  35,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1b-BH-001.krn,krn,3,macmarg;nifc,scores/nifc/op35-mvt1.krn
+op35-mvt2,scherzo,Sonata in B-flat minor op.  35,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1b-BH-002.krn,krn,6,asap;macmarg;nifc;pdmx,scores/nifc/op35-mvt2.krn
+op35-mvt3,sonata,Sonata in B-flat minor op.  35,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1a-TR-003.krn,krn,4,asap;macmarg;nifc,scores/nifc/op35-mvt3.krn
+op35-mvt4,sonata,Sonata in B-flat minor op.  35,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1b-BH-004.krn,krn,4,asap;macmarg;nifc,scores/nifc/op35-mvt4.krn
+op36,impromptu,Impromptu,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/036-1a-TR-001.krn,krn,2,nifc,scores/nifc/op36.krn
+op37-1,nocturne,"Nocturne in G minor op.  37, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/037-1-BH-001.krn,krn,2,nifc,scores/nifc/op37-1.krn
+op37-2,nocturne,"Nocturne in G major op.  37, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/037-1-BH-002.krn,krn,2,nifc,scores/nifc/op37-2.krn
+op38,ballade,Ballade in F major op.  38,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/038-1-BH.krn,krn,5,asap;macmarg;nifc;pdmx,scores/nifc/op38.krn
+op39,scherzo,Scherzo in C-sharp minor op.  39,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/039-1-BH.krn,krn,4,asap;nifc;pdmx,scores/nifc/op39.krn
+op4-mvt1,sonata,SONATA.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1a-COC-001.krn,krn,2,nifc,scores/nifc/op4-mvt1.krn
+op4-mvt2,sonata,Sonata in C minor op.  4,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1-HAc-002.krn,krn,2,nifc,scores/nifc/op4-mvt2.krn
+op4-mvt3,sonata,Sonata in C minor op.  4,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1-HAc-003.krn,krn,2,nifc,scores/nifc/op4-mvt3.krn
+op4-mvt4,sonata,Sonata in C minor op. 4,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1a-COC-004.krn,krn,2,nifc,scores/nifc/op4-mvt4.krn
+op40-1,polonaise,Polonaise No. 1,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/040-1a-BH-001.krn,krn,2,nifc,scores/nifc/op40-1.krn
+op40-2,polonaise,"Polonaise in C minor op. 40, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/040-1a-BH-002.krn,krn,2,nifc,scores/nifc/op40-2.krn
+op41-1,mazurka,"Mazurka in C-sharp minor op.  41, no. 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1-BH-001.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op41-1.krn
+op41-2,mazurka,"Mazurka in B major op. 41, no 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1a-TR-002.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op41-2.krn
+op41-3,mazurka,"Mazurka in A-flat major op. 41, no 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1a-TR-003.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op41-3.krn
+op41-4,mazurka,"Mazurka in C-sharp minor op. 41, no 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1a-TR-004.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op41-4.krn
+op42,waltz,Waltz in A-flat major op.  42,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/042-1-P.krn,krn,2,nifc,scores/nifc/op42.krn
+op43,tarantella,Tarantella in A-flat major op.  43,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/043-1-SCHU.krn,krn,3,nifc;pdmx,scores/nifc/op43.krn
+op44,polonaise,Polonaise in F-sharp minor op.  44,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/044-1-ME.krn,krn,2,nifc,scores/nifc/op44.krn
+op45,prelude,Prelude in C-sharp minor op.  45,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/045-2-Sm.krn,krn,5,mutopia;nifc;pdmx,scores/nifc/op45.krn
+op46,allegro,Allegro De Concert,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/046-1-BH.krn,krn,3,nifc,scores/nifc/op46.krn
+op47,ballade,Ballade in A-flat major op.  47,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/047-1-BH.krn,krn,5,asap;macmarg;nifc;pdmx,scores/nifc/op47.krn
+op48-1,nocturne,"Nocturne in C minor op.  48, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/048-1-BH-001.krn,krn,5,nifc;pdmx,scores/nifc/op48-1.krn
+op48-2,nocturne,"Nocturne in F-sharp minor op.  48, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/048-1-BH-002.krn,krn,4,nifc;pdmx,scores/nifc/op48-2.krn
+op49,fantasy,Fantaisie,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/049-1-BH.krn,krn,2,nifc,scores/nifc/op49.krn
+op5,rondo,RONDO.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/005-1-SC.krn,krn,2,nifc,scores/nifc/op5.krn
+op50-1,mazurka,"Mazurka in G major op.  50, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/050-1-ME-001.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op50-1.krn
+op50-2,mazurka,"Mazurka in A-flat major op. 50, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/050-1a-Sm-002.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op50-2.krn
+op50-3,mazurka,"Mazurka in C-sharp minor op. 50, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/050-1a-Sm-003.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op50-3.krn
+op51,impromptu,Impromptu in G-flat major op.  51,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/051-1-HO.krn,krn,2,nifc,scores/nifc/op51.krn
+op52,ballade,Ballade in F minor op.  52,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/052-1-BH.krn,krn,8,asap;macmarg;mutopia;nifc;pdmx,scores/nifc/op52.krn
+op53,polonaise,POLONAISE.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/053-1-Sm.krn,krn,7,asap;macmarg;nifc;pdmx,scores/nifc/op53.krn
+op54,scherzo,Scherzo in E major op.  54,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/054-1-BH.krn,krn,3,nifc;pdmx,scores/nifc/op54.krn
+op55-1,nocturne,"Nocturne in F minor op.  55, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/055-1a-Sm-001.krn,krn,3,nifc;pdmx,scores/nifc/op55-1.krn
+op55-2,nocturne,"Nocturne in E-flat major op. 55, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/055-1-BH-002.krn,krn,3,nifc;pdmx,scores/nifc/op55-2.krn
+op56-1,mazurka,"Mazurka in B major op. 56, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/056-1-BH-001.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op56-1.krn
+op56-2,mazurka,"Mazurka in C major op.  56, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/056-1a-Sm-002.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op56-2.krn
+op56-3,mazurka,"Mazurka in C minor op. 56, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/056-1-BH-003.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op56-3.krn
+op57,berceuse,Berceuse in D-flat major op. 57,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/057-2-BH.krn,krn,6,asap;macmarg;nifc;pdmx,scores/nifc/op57.krn
+op58-mvt1,sonata,Sonata in B minor op. 58,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1a-MEIj-001.krn,krn,3,macmarg;nifc,scores/nifc/op58-mvt1.krn
+op58-mvt2,sonata,Sonata in B minor op. 58,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1a-MEIj-002.krn,krn,4,asap;macmarg;nifc,scores/nifc/op58-mvt2.krn
+op58-mvt3,sonata,Sonata in B minor op. 58,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1-BH-003.krn,krn,6,asap;macmarg;nifc;pdmx,scores/nifc/op58-mvt3.krn
+op58-mvt4,sonata,Sonata in B minor op. 58,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1-BH-004.krn,krn,4,asap;macmarg;nifc,scores/nifc/op58-mvt4.krn
+op59-1,mazurka,"Mazurka in A minor op.  59, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/059-1-BR-001.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op59-1.krn
+op59-2,mazurka,"Mazurka in A-flat major op.  59, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/059-1-BR-002.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op59-2.krn
+op59-3,mazurka,"Mazurka in C minor op.  56, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/059-1-BR-003.krn,krn,5,dcml;nifc;pdmx;sapp_mazurkas,scores/nifc/op59-3.krn
+op6-1,mazurka,"Mazurka in F-sharp minor op. 6, no 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1b-Sm-001.krn,krn,6,dcml;mutopia;nifc;sapp_mazurkas,scores/nifc/op6-1.krn
+op6-2,mazurka,"Mazurka in C-sharp minor op. 6, no 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1b-Sm-002.krn,krn,5,dcml;music21;nifc;sapp_mazurkas,scores/nifc/op6-2.krn
+op6-3,mazurka,"Mazurka in E major op. 6, no 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1b-Sm-003.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op6-3.krn
+op6-4,mazurka,"Mazurka in E-flat minor op.  6, no. 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1-KI-004.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op6-4.krn
+op6-5,mazurka,"Mazurka in C major op. 6, no 5",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1b-Sm-005.krn,krn,1,nifc,scores/nifc/op6-5.krn
+op60,barcarolle,Barcarolle in F-sharp major op.  60,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/060-1-BR-001.krn,krn,3,asap;nifc,scores/nifc/op60.krn
+op61,polonaise,Polonaise-Fantaisie in A-flat major op.  61,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/061-1-BH.krn,krn,3,nifc;pdmx,scores/nifc/op61.krn
+op62-1,nocturne,"Nocturne in B major op. 62, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/062-1-BR-001.krn,krn,2,nifc,scores/nifc/op62-1.krn
+op62-2,nocturne,"Nocturne in E major op. 62, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/062-1-BR-002.krn,krn,2,nifc,scores/nifc/op62-2.krn
+op63-1,mazurka,TROIS MAZURKAS.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/063-1-BR-001.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op63-1.krn
+op63-2,mazurka,No. 2.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/063-1-BR-002.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op63-2.krn
+op63-3,mazurka,No. 3.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/063-1-BR-003.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op63-3.krn
+op64-1,waltz,"Waltz in D-flat major op. 64, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/064-1a-BH-001.krn,krn,9,mutopia;nifc;pdmx,scores/nifc/op64-1.krn
+op64-2,waltz,"Waltz in C-sharp minor op. 64, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/064_2-1-BR-002.krn,krn,5,nifc;pdmx,scores/nifc/op64-2.krn
+op64-3,waltz,"Waltz in A-flat major op. 64, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/064_3-1a-BR-003.krn,krn,3,nifc;pdmx,scores/nifc/op64-3.krn
+op65-mvt1,sonata,Sonata in G minor op.  65,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BR-001.krn,krn,2,nifc,scores/nifc/op65-mvt1.krn
+op65-mvt2,sonata,Sonata g-minor,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-002.krn,krn,2,nifc,scores/nifc/op65-mvt2.krn
+op65-mvt3,sonata,Sonata in G minor op.  65,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BR-003.krn,krn,2,nifc,scores/nifc/op65-mvt3.krn
+op65-mvt4,sonata,Sonata in G minor op.  65,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BR-004.krn,krn,2,nifc,scores/nifc/op65-mvt4.krn
+op66,impromptu,Fantaisie-Impromptu in C-sharp minor op.  66,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/066-1-Sam.krn,krn,9,mutopia;nifc;pdmx,scores/nifc/op66.krn
+op67-1,mazurka,"Mazurka in G major op. 67, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1b-GE-001.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op67-1.krn
+op67-2,mazurka,"Mazurka in G minor op. 67, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1b-GE-002.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op67-2.krn
+op67-3,mazurka,Mazurka No. 3.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1-Sam-003.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op67-3.krn
+op67-4,mazurka,Mazurka No. 4.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1-Sam-004.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op67-4.krn
+op68-1,mazurka,Mazurka No. 5.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-Sam-001.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op68-1.krn
+op68-2,mazurka,"Mazurka in A minor op. 68, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-MEIf-002.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op68-2.krn
+op68-3,mazurka,Mazurka N.º 7.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-Sam-003.krn,krn,4,dcml;nifc;sapp_mazurkas,scores/nifc/op68-3.krn
+op68-4,mazurka,Mazurka N.º 8.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-Sam-004.krn,krn,5,dcml;nifc;pdmx;sapp_mazurkas,scores/nifc/op68-4.krn
+op69-1,waltz,"Waltz in A-flat major op. 69, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/069-1-MEIf-001.krn,krn,2,nifc,scores/nifc/op69-1.krn
+op69-2,waltz,"Waltz in B minor op. 69, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/069-1-MEIf-002.krn,krn,9,mutopia;nifc;pdmx,scores/nifc/op69-2.krn
+op7-1,mazurka,"Mazurka in B-flat major op.  7, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-Sm-001.krn,krn,5,dcml;nifc;sapp_mazurkas,scores/nifc/op7-1.krn
+op7-2,mazurka,"Mazurka in A minor op.  7, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-KI-002.krn,krn,6,dcml;nifc;pdmx;sapp_mazurkas,scores/nifc/op7-2.krn
+op7-3,mazurka,"Mazurka in F minor op.  7, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-Sm-003.krn,krn,5,dcml;nifc;sapp_mazurkas,scores/nifc/op7-3.krn
+op7-4,mazurka,"Mazurka in A-flat major op.  7, no. 4",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-KI-004.krn,krn,5,dcml;nifc;sapp_mazurkas,scores/nifc/op7-4.krn
+op7-5,mazurka,"Mazurka in C major op.  7, no. 5",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-KI-005.krn,krn,3,dcml;nifc;sapp_mazurkas,scores/nifc/op7-5.krn
+op70-1,waltz,,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/070-1-Sam-001.krn,krn,2,nifc,scores/nifc/op70-1.krn
+op70-2,waltz,"Waltz in F minor op. 70, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/070-1-MEIf-002.krn,krn,2,nifc,scores/nifc/op70-2.krn
+op70-3,waltz,,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/070-1-Sam-003.krn,krn,2,nifc,scores/nifc/op70-3.krn
+op71,polonaise,"Polonaise in D minor 71, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/071_1-1-MEIf.krn,krn,1,nifc,scores/nifc/op71.krn
+op72-1,nocturne,Nocturne.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072-1-MEIf-001-nocturne.krn,krn,6,mutopia;nifc;pdmx,scores/nifc/op72-1.krn
+op72-2,march,Marche funèbre.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072-1-MEIf-002-marche-funebre.krn,krn,7,nifc;pdmx,scores/nifc/op72-2.krn
+op72-3-1,ecossaise,Écossaise No. 1.,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072sep-1e-Sam-001-ecossaise.krn,krn,2,nifc,scores/nifc/op72-3-1.krn
+op72-3-2,ecossaise,Écossaises No 2,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072-1-MEIf-004-ecossaise.krn,krn,2,nifc,scores/nifc/op72-3-2.krn
+op72-3-3,ecossaise,Éccosaise No. 3,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072-1-MEIf-005.krn,krn,2,nifc,scores/nifc/op72-3-3.krn
+op73,rondo,RONDO | POUR DEUX PIANOS,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/073-1x-Sam-piano-primo.krn,krn,1,nifc,scores/nifc/op73.krn
+op74,song,Åyczenie - Mädchens Wunsch - Frédéric Chopin,False,pdmx,data/raw/pdmx/mxl/17/34/QmZN6HQ3WbTGAz9sf14BjeBbMxyX1Br9cAAVzRJ8XHZi79.mxl,mxl,2,pdmx,scores/pdmx/op74.mxl
+op74-1,song,MÄDCHEN'S WUNSCH,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-001.krn,krn,4,nifc;openscore,scores/nifc/op74-1.krn
+op74-10,song,Wojak,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-010.krn,krn,3,nifc,scores/nifc/op74-10.krn
+op74-11,song,Zwei Leichen,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-011.krn,krn,3,nifc,scores/nifc/op74-11.krn
+op74-12,song,Meine Freuden,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-012.krn,krn,3,nifc,scores/nifc/op74-12.krn
+op74-13,song,No. 13. Melancholy. (Melancholie.),False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-013.krn,krn,3,nifc,scores/nifc/op74-13.krn
+op74-14,song,"L'anneau in E-flat major op.  74, no. 14",False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-014.krn,krn,3,nifc,scores/nifc/op74-14.krn
+op74-15,song,No. 15. The Return Home. (Die Heimkehr.),False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-015.krn,krn,3,nifc,scores/nifc/op74-15.krn
+op74-16,song,"Chanson lithuanienne in F major op.  74, no. 16",False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-016.krn,krn,3,nifc,scores/nifc/op74-16.krn
+op74-2,song,Spring in G minor Op. 74 No. 2,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-002.krn,krn,4,nifc;openscore,scores/nifc/op74-2.krn
+op74-3,song,Troubled Waters in F-sharp minor Op. 74 No. 3,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-003.krn,krn,3,nifc,scores/nifc/op74-3.krn
+op74-4,song,DRINKING SONG.,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-004.krn,krn,3,nifc,scores/nifc/op74-4.krn
+op74-5,song,Was ein junges mädchen liebt.,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-005.krn,krn,3,nifc,scores/nifc/op74-5.krn
+op74-6,song,MIR AUS DEN AUGEN,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-006.krn,krn,3,nifc,scores/nifc/op74-6.krn
+op74-7,song,Poseł,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-007.krn,krn,3,nifc,scores/nifc/op74-7.krn
+op74-8,song,MEIN GELIEBTER,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-008.krn,krn,3,nifc,scores/nifc/op74-8.krn
+op74-9,song,Eine Melodie,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-009.krn,krn,3,nifc,scores/nifc/op74-9.krn
+op8-mvt1,trio,Trio in G minor op.  8,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-001.krn,krn,5,nifc,scores/nifc/op8-mvt1.krn
+op8-mvt2,trio,Trio in G minor op.  8,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-002.krn,krn,5,nifc,scores/nifc/op8-mvt2.krn
+op8-mvt3,trio,Trio in G minor op.  8,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-003.krn,krn,5,nifc,scores/nifc/op8-mvt3.krn
+op8-mvt4,trio,Trio in G minor op.  8,False,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-004-piano.krn,krn,5,nifc,scores/nifc/op8-mvt4.krn
+op9-1,nocturne,"Nocturne in B-flat minor op.  9, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009-1-KI-001.krn,krn,6,mutopia;nifc;pdmx,scores/nifc/op9-1.krn
+op9-2,nocturne,"Nocturne in E-flat major op.  9, no. 2",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009-1-KI-002.krn,krn,13,mutopia;nifc;pdmx,scores/nifc/op9-2.krn
+op9-3,nocturne,"Nocturne in B major op.  9, no. 3",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009-1-KI-003.krn,krn,4,mutopia;nifc,scores/nifc/op9-3.krn
+wn-009_1et2,nocturne,"Nocturne in B-flat minor op.  9, no. 1",True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009_1et2-1a-W-001.krn,krn,2,nifc,scores/nifc/wn-009_1et2.krn
+wn-meg,mazurka,Mazurka in A minor ChomTurC 105,True,nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/MEG-1a-BB.krn,krn,2,nifc,scores/nifc/wn-meg.krn

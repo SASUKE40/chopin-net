@@ -1,0 +1,1057 @@
+source,path,format,title,work_id,genre,key,license,redistributable,solo_piano,part,edition,size,rating
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/001-1-BRZ.krn,krn,Rondo in C minor op.  1,op1,rondo,C minor,CC BY 4.0,True,True,,001-1-BRZ,2947,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/001-1-Sm.krn,krn,Rondo c-moll,op1,rondo,,CC BY 4.0,True,True,,001-1-Sm,2962,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/001-1a-HO.krn,krn,Rondo in C minor op.  1,op1,rondo,C minor,CC BY 4.0,True,True,,001-1a-HO,2954,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/002-1-Hat.krn,krn,"""La ci darem la mano""",op2,variations,,CC BY 4.0,True,False,,002-1-Hat,5348,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/002-1a-Sm.krn,krn,«La ci darem la mano»,op2,variations,,CC BY 4.0,True,False,,002-1a-Sm,5341,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/003-1-Sm-piano.krn,krn,Polonaise in C major op.  3,op3,polonaise,C major,CC BY 4.0,True,False,,003-1-Sm-piano,3059,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/003-1-Sm-violoncello.krn,krn,Polonaise in C major op.  3,op3,polonaise,C major,CC BY 4.0,True,False,part:violoncello,003-1-Sm-violoncello,1032,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/003-1a-ME-piano.krn,krn,Polonaise in C major op.  3,op3,polonaise,C major,CC BY 4.0,True,False,,003-1a-ME-piano,3056,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/003-1a-ME-violino.krn,krn,Polonaise in C major op.  3,op3,polonaise,C major,CC BY 4.0,True,False,part:violino,003-1a-ME-violino,1145,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1-HAc-001.krn,krn,Sonata in C minor op.  4,op4-mvt1,sonata,C minor,CC BY 4.0,True,True,,004-1-HAc-001,2020,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1-HAc-002.krn,krn,Sonata in C minor op.  4,op4-mvt2,sonata,C minor,CC BY 4.0,True,True,,004-1-HAc-002,317,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1-HAc-003.krn,krn,Sonata in C minor op.  4,op4-mvt3,sonata,C minor,CC BY 4.0,True,True,,004-1-HAc-003,540,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1-HAc-004.krn,krn,Sonata in C minor op. 4,op4-mvt4,sonata,C minor,CC BY 4.0,True,True,,004-1-HAc-004,3029,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1a-COC-001.krn,krn,SONATA.,op4-mvt1,sonata,,CC BY 4.0,True,True,,004-1a-COC-001,2045,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1a-COC-002.krn,krn,Sonata in c minor op. 4 Menuetto,op4-mvt2,sonata,c minor,CC BY 4.0,True,True,,004-1a-COC-002,311,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1a-COC-003.krn,krn,Sonata in c minor op. 4 Larghetto,op4-mvt3,sonata,c minor,CC BY 4.0,True,True,,004-1a-COC-003,537,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/004-1a-COC-004.krn,krn,Sonata in C minor op. 4,op4-mvt4,sonata,C minor,CC BY 4.0,True,True,,004-1a-COC-004,3051,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/005-1-SC.krn,krn,RONDO.,op5,rondo,,CC BY 4.0,True,True,,005-1-SC,3290,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/005-1c-HO.krn,krn,Rondo.,op5,rondo,,CC BY 4.0,True,True,,005-1c-HO,3275,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1-KI-001.krn,krn,"Mazurka in F-sharp minor op.  6, no. 1",op6-1,mazurka,F-sharp minor,CC BY 4.0,True,True,,006-1-KI-001,444,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1-KI-002.krn,krn,"Mazurka in C-sharp minor op.  6, no. 2",op6-2,mazurka,C-sharp minor,CC BY 4.0,True,True,,006-1-KI-002,370,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1-KI-003.krn,krn,"Mazurka in E major op.  6, no. 3",op6-3,mazurka,E major,CC BY 4.0,True,True,,006-1-KI-003,457,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1-KI-004.krn,krn,"Mazurka in E-flat minor op.  6, no. 4",op6-4,mazurka,E-flat minor,CC BY 4.0,True,True,,006-1-KI-004,122,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1b-Sm-001.krn,krn,"Mazurka in F-sharp minor op. 6, no 1",op6-1,mazurka,F-sharp minor,CC BY 4.0,True,True,,006-1b-Sm-001,449,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1b-Sm-002.krn,krn,"Mazurka in C-sharp minor op. 6, no 2",op6-2,mazurka,C-sharp minor,CC BY 4.0,True,True,,006-1b-Sm-002,374,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1b-Sm-003.krn,krn,"Mazurka in E major op. 6, no 3",op6-3,mazurka,E major,CC BY 4.0,True,True,,006-1b-Sm-003,464,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1b-Sm-004.krn,krn,"Mazurka in E-flat minor op. 6, no 4",op6-4,mazurka,E-flat minor,CC BY 4.0,True,True,,006-1b-Sm-004,121,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/006-1b-Sm-005.krn,krn,"Mazurka in C major op. 6, no 5",op6-5,mazurka,C major,CC BY 4.0,True,True,,006-1b-Sm-005,105,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-KI-001.krn,krn,"Mazurka in B-flat major op.  7, no. 1",op7-1,mazurka,B-flat major,CC BY 4.0,True,True,,007-1-KI-001,396,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-KI-002.krn,krn,"Mazurka in A minor op.  7, no. 2",op7-2,mazurka,A minor,CC BY 4.0,True,True,,007-1-KI-002,264,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-KI-003.krn,krn,"Mazurka in F minor op.  7, no. 3",op7-3,mazurka,F minor,CC BY 4.0,True,True,,007-1-KI-003,543,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-KI-004.krn,krn,"Mazurka in A-flat major op.  7, no. 4",op7-4,mazurka,A-flat major,CC BY 4.0,True,True,,007-1-KI-004,266,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-KI-005.krn,krn,"Mazurka in C major op.  7, no. 5",op7-5,mazurka,C major,CC BY 4.0,True,True,,007-1-KI-005,106,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-Sm-001.krn,krn,"Mazurka in B-flat major op.  7, no. 1",op7-1,mazurka,B-flat major,CC BY 4.0,True,True,,007-1-Sm-001,399,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-Sm-002.krn,krn,"Mazurka in A minor op.  7, no. 2",op7-2,mazurka,A minor,CC BY 4.0,True,True,,007-1-Sm-002,264,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-Sm-003.krn,krn,"Mazurka in F minor op.  7, no. 3",op7-3,mazurka,F minor,CC BY 4.0,True,True,,007-1-Sm-003,547,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-Sm-004.krn,krn,"Mazurka in A-flat major op.  7, no. 4",op7-4,mazurka,A-flat major,CC BY 4.0,True,True,,007-1-Sm-004,264,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-W-001.krn,krn,"Mazurka in B-flat major op.  7, no. 1",op7-1,mazurka,B-flat major,CC BY 4.0,True,True,,007-1-W-001,396,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-W-002.krn,krn,"Mazurka in A minor op.  7, no. 2",op7-2,mazurka,A minor,CC BY 4.0,True,True,,007-1-W-002,260,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-W-003.krn,krn,"Mazurka in F minor op.  7, no. 3",op7-3,mazurka,F minor,CC BY 4.0,True,True,,007-1-W-003,541,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/007-1-W-004.krn,krn,"Mazurka in A-flat major op.  7, no. 4",op7-4,mazurka,A-flat major,CC BY 4.0,True,True,,007-1-W-004,264,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-001-piano.krn,krn,Trio in G minor op.  8,op8-mvt1,trio,G minor,CC BY 4.0,True,False,,008-1-Sm-001-piano,3154,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-001-violino.krn,krn,Trio in G minor op.  8,op8-mvt1,trio,G minor,CC BY 4.0,True,False,part:violino,008-1-Sm-001-violino,1029,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-001-violoncello.krn,krn,Trio in G minor op.  8,op8-mvt1,trio,G minor,CC BY 4.0,True,False,part:violoncello,008-1-Sm-001-violoncello,1100,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-001.krn,krn,Trio in G minor op.  8,op8-mvt1,trio,G minor,CC BY 4.0,True,False,,008-1-Sm-001,3499,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-002-piano.krn,krn,Trio in G minor op.  8,op8-mvt2,trio,G minor,CC BY 4.0,True,False,,008-1-Sm-002-piano,627,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-002-violino.krn,krn,Trio in G minor op.  8,op8-mvt2,trio,G minor,CC BY 4.0,True,False,part:violino,008-1-Sm-002-violino,434,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-002-violoncello.krn,krn,Trio in G minor op.  8,op8-mvt2,trio,G minor,CC BY 4.0,True,False,part:violoncello,008-1-Sm-002-violoncello,407,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-002.krn,krn,Trio in G minor op.  8,op8-mvt2,trio,G minor,CC BY 4.0,True,False,,008-1-Sm-002,711,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-003-piano.krn,krn,Trio in G minor op.  8,op8-mvt3,trio,G minor,CC BY 4.0,True,False,,008-1-Sm-003-piano,679,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-003-violino.krn,krn,Trio in G minor op.  8,op8-mvt3,trio,G minor,CC BY 4.0,True,False,part:violino,008-1-Sm-003-violino,322,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-003-violoncello.krn,krn,Trio in G minor op.  8,op8-mvt3,trio,G minor,CC BY 4.0,True,False,part:violoncello,008-1-Sm-003-violoncello,295,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-003.krn,krn,Trio in G minor op.  8,op8-mvt3,trio,G minor,CC BY 4.0,True,False,,008-1-Sm-003,833,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-004-piano.krn,krn,Trio in G minor op.  8,op8-mvt4,trio,G minor,CC BY 4.0,True,False,,008-1-Sm-004-piano,2249,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-004-violino.krn,krn,Trio in G minor op.  8,op8-mvt4,trio,G minor,CC BY 4.0,True,False,part:violino,008-1-Sm-004-violino,761,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-004-violoncello.krn,krn,Trio in G minor op.  8,op8-mvt4,trio,G minor,CC BY 4.0,True,False,part:violoncello,008-1-Sm-004-violoncello,752,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1-Sm-004.krn,krn,Trio in G minor op.  8,op8-mvt4,trio,G minor,CC BY 4.0,True,False,,008-1-Sm-004,2255,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-001-piano.krn,krn,Trio,op8-mvt1,trio,,CC BY 4.0,True,False,,008-1b-W-001-piano,3186,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-001-violino.krn,krn,Trio in G minor op. 8,op8-mvt1,trio,G minor,CC BY 4.0,True,False,part:violino,008-1b-W-001-violino,1039,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-001-violoncello.krn,krn,Trio in G minor op. 8,op8-mvt1,trio,G minor,CC BY 4.0,True,False,part:violoncello,008-1b-W-001-violoncello,1116,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-002-piano.krn,krn,Trio in G minor op. 8,op8-mvt2,trio,G minor,CC BY 4.0,True,False,,008-1b-W-002-piano,643,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-002-violino.krn,krn,Trio in G minor op. 8,op8-mvt2,trio,G minor,CC BY 4.0,True,False,part:violino,008-1b-W-002-violino,438,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-002-violoncello.krn,krn,Trio,op8-mvt2,trio,,CC BY 4.0,True,False,part:violoncello,008-1b-W-002-violoncello,417,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-003-piano.krn,krn,Trio,op8-mvt3,trio,,CC BY 4.0,True,False,,008-1b-W-003-piano,674,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-003-violino.krn,krn,Trio,op8-mvt3,trio,,CC BY 4.0,True,False,part:violino,008-1b-W-003-violino,322,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-003-violoncello.krn,krn,Trio,op8-mvt3,trio,,CC BY 4.0,True,False,part:violoncello,008-1b-W-003-violoncello,287,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-004-piano.krn,krn,,op8-mvt4,trio,,CC BY 4.0,True,False,,008-1b-W-004-piano,2250,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-004-violino.krn,krn,Trio,op8-mvt4,trio,,CC BY 4.0,True,False,part:violino,008-1b-W-004-violino,758,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1b-W-004-violoncello.krn,krn,Trio,op8-mvt4,trio,,CC BY 4.0,True,False,part:violoncello,008-1b-W-004-violoncello,742,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-001-piano.krn,krn,Trio in G minor op.  8,op8-mvt1,trio,G minor,CC BY 4.0,True,False,,008-1c-KI-001-piano,3146,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-001-violino.krn,krn,Trio in G minor op.  8,op8-mvt1,trio,G minor,CC BY 4.0,True,False,part:violino,008-1c-KI-001-violino,1029,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-001-violoncello.krn,krn,Trio in G minor op.  8,op8-mvt1,trio,G minor,CC BY 4.0,True,False,part:violoncello,008-1c-KI-001-violoncello,1110,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-001.krn,krn,Trio in G minor op.  8,op8-mvt1,trio,G minor,CC BY 4.0,True,False,,008-1c-KI-001,3497,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-002-piano.krn,krn,Trio in G minor op.  8,op8-mvt2,trio,G minor,CC BY 4.0,True,False,,008-1c-KI-002-piano,631,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-002-violino.krn,krn,Trio in G minor op.  8,op8-mvt2,scherzo,G minor,CC BY 4.0,True,False,part:violino,008-1c-KI-002-violino,430,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-002-violoncello.krn,krn,Trio in G minor op.  8,op8-mvt2,scherzo,G minor,CC BY 4.0,True,False,part:violoncello,008-1c-KI-002-violoncello,411,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-002.krn,krn,Trio in G minor op.  8,op8-mvt2,scherzo,G minor,CC BY 4.0,True,False,,008-1c-KI-002,710,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-003-piano.krn,krn,Trio in G minor op.  8,op8-mvt3,trio,G minor,CC BY 4.0,True,False,,008-1c-KI-003-piano,679,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-003-violino.krn,krn,Trio in G minor op.  8,op8-mvt3,trio,G minor,CC BY 4.0,True,False,part:violino,008-1c-KI-003-violino,324,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-003-violoncello.krn,krn,Trio in G minor op.  8,op8-mvt3,trio,G minor,CC BY 4.0,True,False,part:violoncello,008-1c-KI-003-violoncello,299,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-003.krn,krn,Trio in G minor op.  8,op8-mvt3,trio,G minor,CC BY 4.0,True,False,,008-1c-KI-003,833,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-004-piano.krn,krn,Trio in G minor op.  8,op8-mvt4,trio,G minor,CC BY 4.0,True,False,,008-1c-KI-004-piano,2264,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-004-violino.krn,krn,Trio in G minor op.  8,op8-mvt4,trio,G minor,CC BY 4.0,True,False,part:violino,008-1c-KI-004-violino,774,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-004-violoncello.krn,krn,Trio in G minor op.  8,op8-mvt4,trio,G minor,CC BY 4.0,True,False,part:violoncello,008-1c-KI-004-violoncello,760,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/008-1c-KI-004.krn,krn,Trio in G minor op.  8,op8-mvt4,trio,G minor,CC BY 4.0,True,False,,008-1c-KI-004,2255,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009-1-KI-001.krn,krn,"Nocturne in B-flat minor op.  9, no. 1",op9-1,nocturne,B-flat minor,CC BY 4.0,True,True,,009-1-KI-001,1133,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009-1-KI-002.krn,krn,"Nocturne in E-flat major op.  9, no. 2",op9-2,nocturne,E-flat major,CC BY 4.0,True,True,,009-1-KI-002,579,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009-1-KI-003.krn,krn,"Nocturne in B major op.  9, no. 3",op9-3,nocturne,B major,CC BY 4.0,True,True,,009-1-KI-003,1705,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009-1b-Sm-001.krn,krn,"Nocturne in B-flat minor op.  9, no. 1",op9-1,nocturne,B-flat minor,CC BY 4.0,True,True,,009-1b-Sm-001,1124,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009-1b-Sm-002.krn,krn,"Nocturne in E-flat major op.  9, no. 2",op9-2,nocturne,E-flat major,CC BY 4.0,True,True,,009-1b-Sm-002,575,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009-1b-Sm-003.krn,krn,"Nocturne in B major op.  9, no. 3",op9-3,nocturne,B major,CC BY 4.0,True,True,,009-1b-Sm-003,1704,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009_1et2-1a-W-001.krn,krn,"Nocturne in B-flat minor op.  9, no. 1",wn-009_1et2,nocturne,B-flat minor,CC BY 4.0,True,True,,009_1et2-1a-W-001,1130,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/009_1et2-1a-W-002.krn,krn,"Nocturne in E-flat major op.  9, no. 2",wn-009_1et2,nocturne,E-flat major,CC BY 4.0,True,True,,009_1et2-1a-W-002,575,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-001.krn,krn,"Etude in C major op.  10, no. 1",op10-1,etude,C major,CC BY 4.0,True,True,,010-1b-Sm-001,1243,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-002.krn,krn,"Etude in A minor op.  10, no. 2",op10-2,etude,A minor,CC BY 4.0,True,True,,010-1b-Sm-002,768,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-003.krn,krn,"Etude in E major op.  10, no. 3",op10-3,etude,E major,CC BY 4.0,True,True,,010-1b-Sm-003,640,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-004.krn,krn,"Etude in C-sharp minor op.  10, no. 4",op10-4,etude,C-sharp minor,CC BY 4.0,True,True,,010-1b-Sm-004,1271,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-005.krn,krn,"Etude in G-flat major op.  10, no. 5",op10-5,etude,G-flat major,CC BY 4.0,True,True,,010-1b-Sm-005,983,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-006.krn,krn,"Etude in E-flat minor op.  10, no. 6",op10-6,etude,E-flat minor,CC BY 4.0,True,True,,010-1b-Sm-006,634,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-007.krn,krn,"Etude in C major op.  10, no. 7",op10-7,etude,C major,CC BY 4.0,True,True,,010-1b-Sm-007,698,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-008.krn,krn,"Etude in F major op.  10, no. 8",op10-8,etude,F major,CC BY 4.0,True,True,,010-1b-Sm-008,1534,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-009.krn,krn,"Etude in F minor op.  10, no. 9",op10-9,etude,F minor,CC BY 4.0,True,True,,010-1b-Sm-009,842,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-010.krn,krn,"Etude in A-flat major op.  10, no. 10",op10-10,etude,A-flat major,CC BY 4.0,True,True,,010-1b-Sm-010,925,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-011.krn,krn,"Etude in C minor op.  10, no. 12",op10-11,etude,C minor,CC BY 4.0,True,True,,010-1b-Sm-011,332,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010-1b-Sm-012.krn,krn,"Etude in C minor op.  10, no. 12",op10-12,etude,C minor,CC BY 4.0,True,True,,010-1b-Sm-012,1335,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_1-6-1b-KI-001.krn,krn,"Etude in C major op.  10, no. 1",op10-1,nocturne,C major,CC BY 4.0,True,True,,010_1-6-1b-KI-001,1248,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_1-6-1b-KI-002.krn,krn,"Etude in A minor op.  10, no. 2",op10-2,nocturne,A minor,CC BY 4.0,True,True,,010_1-6-1b-KI-002,786,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_1-6-1b-KI-003.krn,krn,"Etude in E major op.  10, no. 3",op10-3,nocturne,E major,CC BY 4.0,True,True,,010_1-6-1b-KI-003,637,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_1-6-1b-KI-004.krn,krn,"Etude in C-sharp minor op.  10, no. 4",op10-4,nocturne,C-sharp minor,CC BY 4.0,True,True,,010_1-6-1b-KI-004,1271,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_1-6-1b-KI-005.krn,krn,"Etude in G-flat major op.  10, no. 5",op10-5,nocturne,G-flat major,CC BY 4.0,True,True,,010_1-6-1b-KI-005,982,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_1-6-1b-KI-006.krn,krn,"Etude in E-flat minor op.  10, no. 6",op10-6,nocturne,E-flat minor,CC BY 4.0,True,True,,010_1-6-1b-KI-006,633,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_7-12-1-KI-007.krn,krn,"Etude in C major op.  10, no. 7",op10-7,etude,C major,CC BY 4.0,True,True,,010_7-12-1-KI-007,693,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_7-12-1-KI-008.krn,krn,"Etude in F major op.  10, no. 8",op10-8,etude,F major,CC BY 4.0,True,True,,010_7-12-1-KI-008,1530,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_7-12-1-KI-009.krn,krn,"Etude in F minor op.  10, no. 9",op10-9,etude,F minor,CC BY 4.0,True,True,,010_7-12-1-KI-009,839,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_7-12-1-KI-010.krn,krn,"Etude in A-flat major op.  10, no. 10",op10-10,etude,A-flat major,CC BY 4.0,True,True,,010_7-12-1-KI-010,930,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_7-12-1-KI-011.krn,krn,"Etude in E-flat major op.  10, no. 11",op10-11,etude,E-flat major,CC BY 4.0,True,True,,010_7-12-1-KI-011,330,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/010_7-12-1-KI-012.krn,krn,"Etude in C minor op.  10, no. 12",op10-12,etude,C minor,CC BY 4.0,True,True,,010_7-12-1-KI-012,1329,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/011-1a-Sm-001.krn,krn,Concerto in E minor op. 11,op11-mvt1,concerto,E minor,CC BY 4.0,True,False,,011-1a-Sm-001,6048,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/011-1a-Sm-002.krn,krn,Concerto in E minor op. 11,op11-mvt2,concerto,E minor,CC BY 4.0,True,False,,011-1a-Sm-002,1814,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/011-1a-Sm-003.krn,krn,Concerto in E minor op. 11,op11-mvt3,rondo,E minor,CC BY 4.0,True,False,,011-1a-Sm-003,4210,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/011-1ax-KI-001.krn,krn,Concerto in E minor op. 11,op11-mvt1,concerto,E minor,CC BY 4.0,True,False,,011-1ax-KI-001,6042,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/011-1ax-KI-002.krn,krn,Concerto in E minor op.  11,op11-mvt2,concerto,E minor,CC BY 4.0,True,False,,011-1ax-KI-002,1823,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/011-1ax-KI-003.krn,krn,Concerto in E minor op.  11,op11-mvt3,rondo,E minor,CC BY 4.0,True,False,,011-1ax-KI-003,4214,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/012-1-Sm-001.krn,krn,Variations,op12,variations,B-flat major,CC BY 4.0,True,True,,012-1-Sm-001,2450,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/012-1c-BH-001.krn,krn,Ludovic in B-flat major op. 12,op12,variations,B-flat major,CC BY 4.0,True,True,,012-1c-BH-001,2439,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/013-1a-KI.krn,krn,Fantazja na tematy polskie in A major op.  13,op13,polonaise,A major,CC BY 4.0,True,False,,013-1a-KI,4481,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/013-1a-Sm.krn,krn,Fantazja na tematy polskie in A major op.  13,op13,polonaise,A major,CC BY 4.0,True,False,,013-1a-Sm,4465,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/014-1-KI.krn,krn,Rondo a la Krakowiak in F major op.  14,op14,krakowiak,F major,CC BY 4.0,True,False,,014-1-KI,5055,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/014-1a-Sm.krn,krn,Rondo a la Krakowiak in F major op.  14,op14,krakowiak,F major,CC BY 4.0,True,False,,014-1a-Sm,5047,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/015-1a-BH-001.krn,krn,"Nocturne in F major op. 15, no. 1",op15-1,nocturne,F major,CC BY 4.0,True,True,,015-1a-BH-001,978,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/015-1a-BH-002.krn,krn,"Nocturne in F-sharp major op. 15, no. 2",op15-2,nocturne,F-sharp major,CC BY 4.0,True,True,,015-1a-BH-002,813,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/015-1a-BH-003.krn,krn,"Nocturne in G minor op. 15, no. 3",op15-3,nocturne,G minor,CC BY 4.0,True,True,,015-1a-BH-003,462,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/015-1b-Sm-001.krn,krn,"Nocturne in F major op.  15, no. 1",op15-1,nocturne,F major,CC BY 4.0,True,True,,015-1b-Sm-001,975,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/015-1b-Sm-002.krn,krn,"Nocturne in F-sharp major op.  15, no. 2",op15-2,nocturne,F-sharp major,CC BY 4.0,True,True,,015-1b-Sm-002,813,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/015-1b-Sm-003.krn,krn,"Nocturne in G minor op.  15, no. 3",op15-3,nocturne,G minor,CC BY 4.0,True,True,,015-1b-Sm-003,463,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/016-1-PL.krn,krn,Rondo in E-flat major op. 16,op16,rondo,E-flat major,CC BY 4.0,True,True,,016-1-PL,3947,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/016-1a-BH.krn,krn,Rondo in E-flat major op. 16,op16,rondo,E-flat major,CC BY 4.0,True,True,,016-1a-BH,3947,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1-BH-001.krn,krn,"Mazurka in B-flat major op.  17, no. 1",op17-1,mazurka,B-flat major,CC BY 4.0,True,True,,017-1-BH-001,296,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1-BH-002.krn,krn,"Mazurka in E minor op.  17, no. 2",op17-2,mazurka,E minor,CC BY 4.0,True,True,,017-1-BH-002,354,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1-BH-003.krn,krn,"Mazurka in A-flat major op.  17, no. 3",op17-3,mazurka,A-flat major,CC BY 4.0,True,True,,017-1-BH-003,450,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1-BH-004.krn,krn,"Mazurka in A minor op.  17, no. 4",op17-4,mazurka,A minor,CC BY 4.0,True,True,,017-1-BH-004,691,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1a-Sm-001.krn,krn,"Mazurka in B-flat major op.  17, no. 1",op17-1,mazurka,B-flat major,CC BY 4.0,True,True,,017-1a-Sm-001,301,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1a-Sm-002.krn,krn,"Mazurka in E minor op.  17, no. 2",op17-2,mazurka,E minor,CC BY 4.0,True,True,,017-1a-Sm-002,366,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1a-Sm-003.krn,krn,"Mazurka in A-flat major op.  17, no. 3",op17-3,mazurka,A-flat major,CC BY 4.0,True,True,,017-1a-Sm-003,448,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/017-1a-Sm-004.krn,krn,"Mazurka in A minor op.  17, no. 4",op17-4,mazurka,A minor,CC BY 4.0,True,True,,017-1a-Sm-004,694,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/018-1-BH.krn,krn,Waltz in E-flat major op.  18,op18,waltz,E-flat major,CC BY 4.0,True,True,,018-1-BH,1444,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/018-1a-Sm-001.krn,krn,Concerto in E-flat major op. 18,op18,waltz,E-flat major,CC BY 4.0,True,True,,018-1a-Sm-001,1479,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/018-1d-W-001.krn,krn,Waltz in E-flat major op.  18,op18,waltz,E-flat major,CC BY 4.0,True,True,,018-1d-W-001,1465,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/019-1-PE.krn,krn,Bolero in A minor op. 19,op19,bolero,A minor,CC BY 4.0,True,True,,019-1-PE,2516,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/019-1a-PR.krn,krn,Bolero in A minor op. 19,op19,bolero,A minor,CC BY 4.0,True,True,,019-1a-PR,2540,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/020-1-BH.krn,krn,Scherzo in B minor op.  20,op20,scherzo,B minor,CC BY 4.0,True,True,,020-1-BH,3092,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/020-1a-Sm.krn,krn,Scherzo in B minor op. 20,op20,scherzo,B minor,CC BY 4.0,True,True,,020-1a-Sm,3113,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/021-1a-BH-001.krn,krn,Concerto in F minor op.  21,op21-mvt1,concerto,F minor,CC BY 4.0,True,False,,021-1a-BH-001,4192,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/021-1a-BH-002.krn,krn,Concerto in F minor op.  21,op21-mvt2,concerto,F minor,CC BY 4.0,True,False,,021-1a-BH-002,1483,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/021-1a-BH-003.krn,krn,Concerto in F minor op.  21,op21-mvt3,concerto,F minor,CC BY 4.0,True,False,,021-1a-BH-003,3457,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/021-1a-Sm-001.krn,krn,Concerto in F minor op. 21,op21-mvt1,concerto,F minor,CC BY 4.0,True,False,,021-1a-Sm-001,4177,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/021-1a-Sm-002.krn,krn,Concerto in F minor op. 21,op21-mvt2,concerto,F minor,CC BY 4.0,True,False,,021-1a-Sm-002,1513,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/021-1a-Sm-003.krn,krn,Concerto in F minor op. 21,op21-mvt3,concerto,F minor,CC BY 4.0,True,False,,021-1a-Sm-003,3451,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/022-1-Sm.krn,krn,Grande Polonaise in E-flat major op. 22,op22,polonaise,E-flat major,CC BY 4.0,True,True,,022-1-Sm,4901,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/022-1a-BH.krn,krn,Polonaise in E-flat major op. 22,op22,polonaise,E-flat major,CC BY 4.0,True,True,,022-1a-BH,4921,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/023-1-BH.krn,krn,Ballade in G minor op.  23,op23,ballade,G minor,CC BY 4.0,True,True,,023-1-BH,2657,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/023-1a-Sm.krn,krn,Ballade in G minor op.  23,op23,ballade,G minor,CC BY 4.0,True,True,,023-1a-Sm,2684,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1-Sm-001.krn,krn,"Mazurka in G minor op. 24, no. 1",op24-1,mazurka,G minor,CC BY 4.0,True,True,,024-1-Sm-001,327,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1-Sm-002.krn,krn,"Mazurka in C major op. 24, no. 2",op24-2,mazurka,C major,CC BY 4.0,True,True,,024-1-Sm-002,518,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1-Sm-003.krn,krn,"Mazurka in A-flat major op. 24, no. 3",op24-3,mazurka,A-flat major,CC BY 4.0,True,True,,024-1-Sm-003,228,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1-Sm-004.krn,krn,"Mazurka in B-flat minor op. 24, no. 4",op24-4,mazurka,B-flat minor,CC BY 4.0,True,True,,024-1-Sm-004,752,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1a-BH-001.krn,krn,"Mazurka in G minor op.  24, no. 1",op24-1,mazurka,G minor,CC BY 4.0,True,True,,024-1a-BH-001,325,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1a-BH-002.krn,krn,"Mazurka in C major op.  24, no. 2",op24-2,mazurka,C major,CC BY 4.0,True,True,,024-1a-BH-002,513,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1a-BH-003.krn,krn,"Mazurka in A-flat major op.  24, no. 3",op24-3,mazurka,A-flat major,CC BY 4.0,True,True,,024-1a-BH-003,228,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1a-BH-004.krn,krn,"Mazurka in B-flat minor op.  24, no. 4",op24-4,mazurka,B-flat minor,CC BY 4.0,True,True,,024-1a-BH-004,750,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1d-W-001.krn,krn,"Mazurka in G minor op.  24, no. 1",op24-1,mazurka,G minor,CC BY 4.0,True,True,,024-1d-W-001,332,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1d-W-002.krn,krn,"Mazurka in C major op.  24, no. 2",op24-2,mazurka,C major,CC BY 4.0,True,True,,024-1d-W-002,512,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1d-W-003.krn,krn,"Mazurka in A-flat major op.  24, no. 3",op24-3,mazurka,A-flat major,CC BY 4.0,True,True,,024-1d-W-003,229,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/024-1d-W-004.krn,krn,"Mazurka in B-flat minor op.  24, no. 4",op24-4,mazurka,B-flat minor,CC BY 4.0,True,True,,024-1d-W-004,750,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-001.krn,krn,"Etude in A-flat major op. 25, no. 1",op25-1,etude,A-flat major,CC BY 4.0,True,True,,025-1b-LE-001,1235,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-002.krn,krn,"Etude in F minor op. 25, no. 2",op25-2,etude,F minor,CC BY 4.0,True,True,,025-1b-LE-002,811,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-003.krn,krn,"Etude in F major op. 25, no. 3",op25-3,etude,F major,CC BY 4.0,True,True,,025-1b-LE-003,731,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-004.krn,krn,"Etude in A minor op. 25, no. 4",op25-4,etude,A minor,CC BY 4.0,True,True,,025-1b-LE-004,503,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-005.krn,krn,"Etude in E minor op. 25, no. 5",op25-5,etude,E minor,CC BY 4.0,True,True,,025-1b-LE-005,1036,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-006.krn,krn,"Etude in G-sharp minor op. 25, no. 6",op25-6,etude,G-sharp minor,CC BY 4.0,True,True,,025-1b-LE-006,939,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-007.krn,krn,"Etude in C-sharp minor op. 25, no. 7",op25-7,etude,C-sharp minor,CC BY 4.0,True,True,,025-1b-LE-007,784,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-008.krn,krn,"Etude in D-flat major op. 25, no. 8",op25-8,etude,D-flat major,CC BY 4.0,True,True,,025-1b-LE-008,420,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-009.krn,krn,"Etude in G-flat major op. 25, no. 9",op25-9,etude,G-flat major,CC BY 4.0,True,True,,025-1b-LE-009,394,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-010.krn,krn,"Etude in B minor op. 25, no. 10",op25-10,etude,B minor,CC BY 4.0,True,True,,025-1b-LE-010,931,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-011.krn,krn,"Etude in A minor op. 25, no. 11",op25-11,etude,A minor,CC BY 4.0,True,True,,025-1b-LE-011,2161,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025-1b-LE-012.krn,krn,"Etude in C minor op. 25, no. 12",op25-12,etude,C minor,CC BY 4.0,True,True,,025-1b-LE-012,1333,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_1-6-1d-BH-001.krn,krn,"Etude in A-flat major op. 25, no. 1",op25-1,etude,A-flat major,CC BY 4.0,True,True,,025_1-6-1d-BH-001,1236,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_1-6-1d-BH-002.krn,krn,"Etude in F minor op. 25, no. 2",op25-2,etude,F minor,CC BY 4.0,True,True,,025_1-6-1d-BH-002,811,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_1-6-1d-BH-003.krn,krn,"Etude in F major op. 25, no. 3",op25-3,etude,F major,CC BY 4.0,True,True,,025_1-6-1d-BH-003,731,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_1-6-1d-BH-004.krn,krn,"Etude in A minor op. 25, no. 4",op25-4,etude,A minor,CC BY 4.0,True,True,,025_1-6-1d-BH-004,505,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_1-6-1d-BH-005.krn,krn,"Etude in E minor op. 25, no. 5",op25-5,etude,E minor,CC BY 4.0,True,True,,025_1-6-1d-BH-005,1031,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_1-6-1d-BH-006.krn,krn,"Etude in G-sharp minor op. 25, no. 6",op25-6,etude,G-sharp minor,CC BY 4.0,True,True,,025_1-6-1d-BH-006,923,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_7-12-1a-BH-007.krn,krn,"Etude in C-sharp minor op.  25, no. 7",op25-7,etude,C-sharp minor,CC BY 4.0,True,True,,025_7-12-1a-BH-007,784,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_7-12-1a-BH-008.krn,krn,"Etude in D-flat major op.  25, no. 8",op25-8,etude,D-flat major,CC BY 4.0,True,True,,025_7-12-1a-BH-008,421,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_7-12-1a-BH-009.krn,krn,"Etude in G-flat major op.  25, no. 9",op25-9,etude,G-flat major,CC BY 4.0,True,True,,025_7-12-1a-BH-009,393,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_7-12-1a-BH-010.krn,krn,"Etude in B minor op.  25, no. 10",op25-10,etude,B minor,CC BY 4.0,True,True,,025_7-12-1a-BH-010,933,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_7-12-1a-BH-011.krn,krn,"Etude in A minor op.  25, no. 11",op25-11,etude,A minor,CC BY 4.0,True,True,,025_7-12-1a-BH-011,2160,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/025_7-12-1a-BH-012.krn,krn,"Etude in C minor op. 25, no. 12",op25-12,etude,C minor,CC BY 4.0,True,True,,025_7-12-1a-BH-012,1316,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/026-1-BH-001.krn,krn,"Polonaise in C-sharp minor op. 26, no. 1",op26-1,polonaise,C-sharp minor,CC BY 4.0,True,True,,026-1-BH-001,855,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/026-1-BH-002.krn,krn,"Polonaise in E-flat minor op. 26, no. 2",op26-2,polonaise,E-flat minor,CC BY 4.0,True,True,,026-1-BH-002,1516,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/026-1a-Sm-001.krn,krn,2 Polonaise in  op. 26,op26-1,polonaise,,CC BY 4.0,True,True,,026-1a-Sm-001,854,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/026-1a-Sm-002.krn,krn,"Polonaise in E-flat minor op. 26, no. 2",op26-2,polonaise,E-flat minor,CC BY 4.0,True,True,,026-1a-Sm-002,1510,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/027-1-BH-001.krn,krn,"Nocturne in C-sharp minor op. 27, no. 1",op27-1,nocturne,C-sharp minor,CC BY 4.0,True,True,,027-1-BH-001,1017,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/027-1-BH-002.krn,krn,"Nocturne in D-flat major op.  27, no. 2",op27-2,nocturne,D-flat major,CC BY 4.0,True,True,,027-1-BH-002,1164,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/027-1-Sm-001.krn,krn,"Nocturne in C-sharp minor op. 27, no. 1",op27-1,nocturne,C-sharp minor,CC BY 4.0,True,True,,027-1-Sm-001,1016,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/027-1-Sm-002.krn,krn,"Nocturne in D-flat major op.  27, no. 2",op27-2,nocturne,D-flat major,CC BY 4.0,True,True,,027-1-Sm-002,1167,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/027-1e-W-001.krn,krn,"Nocturne in C-sharp minor op. 27, no. 1",op27-1,nocturne,C-sharp minor,CC BY 4.0,True,True,,027-1e-W-001,1023,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/027-1e-W-002.krn,krn,"Nocturne in D-flat major op.  27, no. 2",op27-2,nocturne,D-flat major,CC BY 4.0,True,True,,027-1e-W-002,1167,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-001.krn,krn,Preludium No. 1,op28-1,prelude,,CC BY 4.0,True,True,,028-1-BH-001,214,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-002.krn,krn,"Prelude in A minor op.  28, no. 2",op28-2,prelude,A minor,CC BY 4.0,True,True,,028-1-BH-002,166,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-003.krn,krn,"Prelude in G major op.  28, no. 3",op28-3,prelude,G major,CC BY 4.0,True,True,,028-1-BH-003,502,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-004.krn,krn,"Prelude in E minor op.  28, no. 4",op28-4,prelude,E minor,CC BY 4.0,True,True,,028-1-BH-004,193,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-005.krn,krn,"Prelude in D major op.  28, no. 5",op28-5,prelude,D major,CC BY 4.0,True,True,,028-1-BH-005,225,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-006.krn,krn,"Prelude in B minor op.  28, no. 6",op28-6,prelude,B minor,CC BY 4.0,True,True,,028-1-BH-006,198,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-007.krn,krn,"Prelude in A major op.  28, no. 7",op28-7,prelude,A major,CC BY 4.0,True,True,,028-1-BH-007,55,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-008.krn,krn,"Prelude in F-sharp minor op.  28, no. 8",op28-8,prelude,F-sharp minor,CC BY 4.0,True,True,,028-1-BH-008,1288,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-009.krn,krn,,op28-9,prelude,,CC BY 4.0,True,True,,028-1-BH-009,202,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-010.krn,krn,"Prelude in C-sharp minor op.  28, no. 10",op28-10,prelude,C-sharp minor,CC BY 4.0,True,True,,028-1-BH-010,183,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-011.krn,krn,"Prelude in B major op.  28, no. 11",op28-11,prelude,B major,CC BY 4.0,True,True,,028-1-BH-011,153,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-012.krn,krn,"Prelude in G-sharp minor op.  28, no. 12",op28-12,prelude,G-sharp minor,CC BY 4.0,True,True,,028-1-BH-012,446,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-013.krn,krn,"Prelude in F-sharp major op.  28, no. 13",op28-13,prelude,F-sharp major,CC BY 4.0,True,True,,028-1-BH-013,485,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-014.krn,krn,"Prelude in E-flat minor op.  28, no. 14",op28-14,prelude,E-flat minor,CC BY 4.0,True,True,,028-1-BH-014,222,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-015.krn,krn,"Prelude in D-flat major op.  28, no. 15",op28-15,prelude,D-flat major,CC BY 4.0,True,True,,028-1-BH-015,770,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-016.krn,krn,"Prelude in B-flat minor op.  28, no. 16",op28-16,prelude,B-flat minor,CC BY 4.0,True,True,,028-1-BH-016,742,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-017.krn,krn,"Prelude in A-flat major op.  28, no. 17",op28-17,prelude,A-flat major,CC BY 4.0,True,True,,028-1-BH-017,602,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-018.krn,krn,"Prelude in F minor op.  28, no. 18",op28-18,prelude,F minor,CC BY 4.0,True,True,,028-1-BH-018,288,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-019.krn,krn,"Prelude in E-flat major op.  28, no. 19",op28-19,prelude,E-flat major,CC BY 4.0,True,True,,028-1-BH-019,619,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-020.krn,krn,"Prelude in C minor op.  28, no. 20",op28-20,prelude,C minor,CC BY 4.0,True,True,,028-1-BH-020,61,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-021.krn,krn,"Prelude in B-flat major op.  28, no. 21",op28-21,prelude,B-flat major,CC BY 4.0,True,True,,028-1-BH-021,353,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-022.krn,krn,"Prelude in G minor op.  28, no. 22",op28-22,prelude,G minor,CC BY 4.0,True,True,,028-1-BH-022,253,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-023.krn,krn,"Prelude in F major op.  28, no. 23",op28-23,prelude,F major,CC BY 4.0,True,True,,028-1-BH-023,369,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028-1-BH-024.krn,krn,"Prelude in D minor op.  28, no. 24",op28-24,prelude,D minor,CC BY 4.0,True,True,,028-1-BH-024,1019,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-001.krn,krn,I.,op28-1,prelude,,CC BY 4.0,True,True,,028_1-12-1a-C-001,214,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-002.krn,krn,"Prelude in A minor op. 28, no. 2",op28-2,prelude,A minor,CC BY 4.0,True,True,,028_1-12-1a-C-002,164,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-003.krn,krn,"Prelude in G major op. 28, no. 3",op28-3,prelude,G major,CC BY 4.0,True,True,,028_1-12-1a-C-003,502,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-004.krn,krn,"Prelude in E minor op. 28, no. 4",op28-4,prelude,E minor,CC BY 4.0,True,True,,028_1-12-1a-C-004,192,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-005.krn,krn,"Prelude in D major op. 28, no. 5",op28-5,prelude,D major,CC BY 4.0,True,True,,028_1-12-1a-C-005,229,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-006.krn,krn,"Prelude in B minor op. 28, no. 6",op28-6,prelude,B minor,CC BY 4.0,True,True,,028_1-12-1a-C-006,202,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-007.krn,krn,"Prelude in A major op. 28, no. 7",op28-7,prelude,A major,CC BY 4.0,True,True,,028_1-12-1a-C-007,50,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-008.krn,krn,"Prelude in F-sharp minor op. 28, no. 8",op28-8,prelude,F-sharp minor,CC BY 4.0,True,True,,028_1-12-1a-C-008,1286,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-009.krn,krn,"Prelude in E major op.  28, no. 9",op28-9,prelude,E major,CC BY 4.0,True,True,,028_1-12-1a-C-009,184,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-010.krn,krn,"Prelude in C-sharp minor op.  28, no. 10",op28-10,prelude,C-sharp minor,CC BY 4.0,True,True,,028_1-12-1a-C-010,185,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-011.krn,krn,"Prelude in B major op. 28, no. 11",op28-11,prelude,B major,CC BY 4.0,True,True,,028_1-12-1a-C-011,154,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_1-12-1a-C-012.krn,krn,"Prelude in G-sharp minor op. 28, no. 12",op28-12,prelude,G-sharp minor,CC BY 4.0,True,True,,028_1-12-1a-C-012,456,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-013.krn,krn,"Prelude in F-sharp major op. 28, no. 13",op28-13,prelude,F-sharp major,CC BY 4.0,True,True,,028_13-24-1a-C-013,473,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-014.krn,krn,"Prelude in E-flat minor op. 28, no. 14",op28-14,prelude,E-flat minor,CC BY 4.0,True,True,,028_13-24-1a-C-014,219,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-015.krn,krn,"Prelude in D-flat major op. 28, no. 15",op28-15,prelude,D-flat major,CC BY 4.0,True,True,,028_13-24-1a-C-015,762,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-016.krn,krn,"Prelude in B-flat minor op. 28, no. 16",op28-16,prelude,B-flat minor,CC BY 4.0,True,True,,028_13-24-1a-C-016,712,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-017.krn,krn,"Prelude in A-flat major op. 28, no. 17",op28-17,prelude,A-flat major,CC BY 4.0,True,True,,028_13-24-1a-C-017,598,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-018.krn,krn,"Prelude in F minor op. 28, no. 18",op28-18,prelude,F minor,CC BY 4.0,True,True,,028_13-24-1a-C-018,290,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-019.krn,krn,"Prelude in E-flat major op. 28, no. 19",op28-19,prelude,E-flat major,CC BY 4.0,True,True,,028_13-24-1a-C-019,671,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-020.krn,krn,"Prelude in C minor op. 28, no. 20",op28-20,prelude,C minor,CC BY 4.0,True,True,,028_13-24-1a-C-020,61,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-021.krn,krn,"Prelude in B-flat major op. 28, no. 21",op28-21,prelude,B-flat major,CC BY 4.0,True,True,,028_13-24-1a-C-021,378,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-022.krn,krn,"Prelude in G minor op. 28, no. 22",op28-22,prelude,G minor,CC BY 4.0,True,True,,028_13-24-1a-C-022,246,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-023.krn,krn,"Prelude in F major op. 28, no. 23",op28-23,prelude,F major,CC BY 4.0,True,True,,028_13-24-1a-C-023,371,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/028_13-24-1a-C-024.krn,krn,"Prelude in D minor op. 28, no. 24",op28-24,prelude,D minor,CC BY 4.0,True,True,,028_13-24-1a-C-024,1038,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/029-1-BH.krn,krn,Impromptu in A-flat major op.  29,op29,impromptu,A-flat major,CC BY 4.0,True,True,,029-1-BH,1262,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/029-1a-Sm.krn,krn,Impromptu in A-flat major op.  29,op29,impromptu,A-flat major,CC BY 4.0,True,True,,029-1a-Sm,1230,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/029-1e-W.krn,krn,IMPROMPTU,op29,impromptu,,CC BY 4.0,True,True,,029-1e-W,1280,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-BH-001.krn,krn,"Mazurka in C minor op.  30, no. 1",op30-1,mazurka,C minor,CC BY 4.0,True,True,,030-1-BH-001,272,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-BH-002.krn,krn,"Mazurka in B minor op.  30, no. 2",op30-2,mazurka,B minor,CC BY 4.0,True,True,,030-1-BH-002,306,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-BH-003.krn,krn,"Mazurka in D-flat major op.  30, no. 3",op30-3,mazurka,D-flat major,CC BY 4.0,True,True,,030-1-BH-003,458,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-BH-004.krn,krn,"Mazurka in C-sharp minor op.  30, no. 4",op30-4,mazurka,C-sharp minor,CC BY 4.0,True,True,,030-1-BH-004,728,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-Sm-001.krn,krn,"Mazurka in C minor op.  30, no. 1",op30-1,mazurka,C minor,CC BY 4.0,True,True,,030-1-Sm-001,278,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-Sm-002.krn,krn,"Mazurka in B minor op.  30, no. 2",op30-2,mazurka,B minor,CC BY 4.0,True,True,,030-1-Sm-002,306,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-Sm-003.krn,krn,"Mazurka in D-flat major op.  30, no. 3",op30-3,mazurka,D-flat major,CC BY 4.0,True,True,,030-1-Sm-003,440,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/030-1-Sm-004.krn,krn,"Mazurka in C-sharp minor op.  30, no. 4",op30-4,mazurka,C-sharp minor,CC BY 4.0,True,True,,030-1-Sm-004,733,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/031-1-BH.krn,krn,Scherzo in B-flat minor op.  31,op31,scherzo,B-flat minor,CC BY 4.0,True,True,,031-1-BH,3380,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/031-1-Sm.krn,krn,Scherzo in B-flat minor op.  31,op31,scherzo,B-flat minor,CC BY 4.0,True,True,,031-1-Sm,3394,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/032-1-Sm-001.krn,krn,"Nocturne in B major op. 32, no. 1",op32-1,nocturne,B major,CC BY 4.0,True,True,,032-1-Sm-001,720,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/032-1-Sm-002.krn,krn,"Nocturne in A-flat major op. 32, no. 2",op32-2,nocturne,A-flat major,CC BY 4.0,True,True,,032-1-Sm-002,1193,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/032-1-W-001.krn,krn,9me NOCTURNE,op32-1,nocturne,,CC BY 4.0,True,True,,032-1-W-001,735,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/032-1-W-002.krn,krn,10me NOCTURNE,op32-2,nocturne,,CC BY 4.0,True,True,,032-1-W-002,1141,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1-BH-001.krn,krn,"Mazurka in G-sharp minor op.  33, no. 1",op33-1,mazurka,G-sharp minor,CC BY 4.0,True,True,,033-1-BH-001,213,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1-BH-002.krn,krn,"Mazurka in D major op.  33, no. 3",op33-2,mazurka,D major,CC BY 4.0,True,True,,033-1-BH-002,840,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1-BH-003.krn,krn,"Mazurka in C major op.  33, no. 3",op33-3,mazurka,C major,CC BY 4.0,True,True,,033-1-BH-003,172,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1-BH-004.krn,krn,"Mazurka in B minor op.  33, no. 4",op33-4,mazurka,B minor,CC BY 4.0,True,True,,033-1-BH-004,931,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1a-Sm-001.krn,krn,"Mazurka in G-sharp minor op.  33, no. 1",op33-1,mazurka,G-sharp minor,CC BY 4.0,True,True,,033-1a-Sm-001,202,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1a-Sm-002.krn,krn,"Mazurka in C major op. 33, no. 2",op33-2,mazurka,C major,CC BY 4.0,True,True,,033-1a-Sm-002,171,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1a-Sm-003.krn,krn,"Mazurka in D major op.  33, no. 3",op33-3,mazurka,D major,CC BY 4.0,True,True,,033-1a-Sm-003,791,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/033-1a-Sm-004.krn,krn,"Mazurka in B minor op.  33, no. 4",op33-4,mazurka,B minor,CC BY 4.0,True,True,,033-1a-Sm-004,930,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/034_1-1-BH.krn,krn,"Waltz in A-flat major op. 34, no 1",op34-1,waltz,A-flat major,CC BY 4.0,True,True,,034_1-1-BH,1606,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/034_1-1a-Sm.krn,krn,"Waltz in A-flat major op. 34, no 1",op34-1,waltz,A-flat major,CC BY 4.0,True,True,,034_1-1a-Sm,1477,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/034_2-1-BH-002.krn,krn,"Waltz in A minor op. 34, no 2",op34-2,waltz,A minor,CC BY 4.0,True,True,,034_2-1-BH-002,925,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/034_2-1-Sm-002.krn,krn,"Waltz in A minor op. 34, no 2",op34-2,waltz,A minor,CC BY 4.0,True,True,,034_2-1-Sm-002,930,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/034_3-1-BH-003.krn,krn,"Waltz in F major op. 34, no 3",op34-3,waltz,F major,CC BY 4.0,True,True,,034_3-1-BH-003,861,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/034_3-1a-Sm-003.krn,krn,"Waltz in F major op. 34, no 3",op34-3,waltz,F major,CC BY 4.0,True,True,,034_3-1a-Sm-003,857,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1a-TR-001.krn,krn,Sonata in B-flat minor op.  35,op35-mvt1,sonata,B-flat minor,CC BY 4.0,True,True,,035-1a-TR-001,1603,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1a-TR-002.krn,krn,Sonata in B-flat minor op. 35,op35-mvt2,scherzo,B-flat minor,CC BY 4.0,True,True,,035-1a-TR-002,1132,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1a-TR-003.krn,krn,Sonata in B-flat minor op.  35,op35-mvt3,sonata,B-flat minor,CC BY 4.0,True,True,,035-1a-TR-003,633,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1a-TR-004.krn,krn,Sonata in B-flat minor op.  35,op35-mvt4,sonata,B-flat minor,CC BY 4.0,True,True,,035-1a-TR-004,882,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1b-BH-001.krn,krn,Sonata in B-flat minor op.  35,op35-mvt1,sonata,B-flat minor,CC BY 4.0,True,True,,035-1b-BH-001,1615,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1b-BH-002.krn,krn,Sonata in B-flat minor op.  35,op35-mvt2,scherzo,B-flat minor,CC BY 4.0,True,True,,035-1b-BH-002,1150,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1b-BH-003.krn,krn,Sonata in B-flat minor op. 35,op35-mvt3,sonata,B-flat minor,CC BY 4.0,True,True,,035-1b-BH-003,630,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/035-1b-BH-004.krn,krn,Sonata in B-flat minor op.  35,op35-mvt4,sonata,B-flat minor,CC BY 4.0,True,True,,035-1b-BH-004,905,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/036-1-BH-001.krn,krn,Impromptu in F-sharp major op. 36,op36,impromptu,F-sharp major,CC BY 4.0,True,True,,036-1-BH-001,1356,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/036-1a-TR-001.krn,krn,Impromptu,op36,impromptu,F-sharp major,CC BY 4.0,True,True,,036-1a-TR-001,1388,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/037-1-BH-001.krn,krn,"Nocturne in G minor op.  37, no. 1",op37-1,nocturne,G minor,CC BY 4.0,True,True,,037-1-BH-001,724,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/037-1-BH-002.krn,krn,"Nocturne in G major op.  37, no. 2",op37-2,nocturne,G major,CC BY 4.0,True,True,,037-1-BH-002,887,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/037-1a-TR-001.krn,krn,"Nocturne in G minor op.  37, no. 1",op37-1,nocturne,G minor,CC BY 4.0,True,True,,037-1a-TR-001,708,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/037-1a-TR-002.krn,krn,"Nocturne in G major op.  37, no. 2",op37-2,nocturne,G major,CC BY 4.0,True,True,,037-1a-TR-002,860,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/038-1-BH.krn,krn,Ballade in F major op.  38,op38,ballade,F major,CC BY 4.0,True,True,,038-1-BH,1606,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/038-1-TR.krn,krn,Ballade in F major op.  38,op38,ballade,F major,CC BY 4.0,True,True,,038-1-TR,1580,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/039-1-BH.krn,krn,Scherzo in C-sharp minor op.  39,op39,scherzo,C-sharp minor,CC BY 4.0,True,True,,039-1-BH,2296,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/039-1-TR.krn,krn,Scherzo in C-sharp minor op.  39,op39,scherzo,C-sharp minor,CC BY 4.0,True,True,,039-1-TR,2286,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/040-1-TR-001.krn,krn,"Polonaise in A major op. 40, no. 1",op40-1,polonaise,A major,CC BY 4.0,True,True,,040-1-TR-001,876,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/040-1-TR-002.krn,krn,"Polonaise in C minor op. 40, no. 2",op40-2,polonaise,C minor,CC BY 4.0,True,True,,040-1-TR-002,1086,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/040-1a-BH-001.krn,krn,Polonaise No. 1,op40-1,polonaise,,CC BY 4.0,True,True,,040-1a-BH-001,958,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/040-1a-BH-002.krn,krn,"Polonaise in C minor op. 40, no. 2",op40-2,polonaise,C minor,CC BY 4.0,True,True,,040-1a-BH-002,1140,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1-BH-001.krn,krn,"Mazurka in C-sharp minor op.  41, no. 4",op41-1,mazurka,C-sharp minor,CC BY 4.0,True,True,,041-1-BH-001,759,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1-BH-002.krn,krn,"Mazurka in E minor op.  41, no. 1",op41-2,mazurka,E minor,CC BY 4.0,True,True,,041-1-BH-002,278,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1-BH-003.krn,krn,"Mazurka in B major op.  41, no. 3",op41-3,mazurka,B major,CC BY 4.0,True,True,,041-1-BH-003,386,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1-BH-004.krn,krn,"Mazurka in A-flat major op.  41, no. 4",op41-4,mazurka,A-flat major,CC BY 4.0,True,True,,041-1-BH-004,391,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1a-TR-001.krn,krn,"Mazurka in E minor op. 41, no 1",op41-1,mazurka,E minor,CC BY 4.0,True,True,,041-1a-TR-001,285,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1a-TR-002.krn,krn,"Mazurka in B major op. 41, no 2",op41-2,mazurka,B major,CC BY 4.0,True,True,,041-1a-TR-002,387,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1a-TR-003.krn,krn,"Mazurka in A-flat major op. 41, no 3",op41-3,mazurka,A-flat major,CC BY 4.0,True,True,,041-1a-TR-003,388,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/041-1a-TR-004.krn,krn,"Mazurka in C-sharp minor op. 41, no 4",op41-4,mazurka,C-sharp minor,CC BY 4.0,True,True,,041-1a-TR-004,762,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/042-1-BH.krn,krn,Waltz in A-flat major op. 42,op42,waltz,A-flat major,CC BY 4.0,True,True,,042-1-BH,1472,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/042-1-P.krn,krn,Waltz in A-flat major op.  42,op42,waltz,A-flat major,CC BY 4.0,True,True,,042-1-P,1478,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/043-1-SCHU.krn,krn,Tarantella in A-flat major op.  43,op43,tarantella,A-flat major,CC BY 4.0,True,True,,043-1-SCHU,1542,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/043-1a-TR.krn,krn,Tarantella in A-flat major op.  43,op43,tarantella,A-flat major,CC BY 4.0,True,True,,043-1a-TR,1542,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/044-1-ME.krn,krn,Polonaise in F-sharp minor op.  44,op44,polonaise,F-sharp minor,CC BY 4.0,True,True,,044-1-ME,2695,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/044-1a-Sm.krn,krn,Polonaise in F-sharp minor op.  44,op44,polonaise,F-sharp minor,CC BY 4.0,True,True,,044-1a-Sm,2590,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/045-1a-ME-001.krn,krn,Prelude in C-sharp minor op.  45,op45,prelude,C-sharp minor,CC BY 4.0,True,True,,045-1a-ME-001,800,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/045-2-Sm.krn,krn,Prelude in C-sharp minor op.  45,op45,prelude,C-sharp minor,CC BY 4.0,True,True,,045-2-Sm,803,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/046-1-BH.krn,krn,Allegro De Concert,op46,allegro,,CC BY 4.0,True,True,,046-1-BH,3519,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/046-1-WS.krn,krn,Allegro de Concert in A major op. 46,op46,other,A major,CC BY 4.0,True,True,,046-1-WS,3518,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/046-1a-Sm.krn,krn,Allegro de Concert in A major op. 46,op46,allegro,A major,CC BY 4.0,True,True,,046-1a-Sm,3518,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/047-1-BH.krn,krn,Ballade in A-flat major op.  47,op47,ballade,A-flat major,CC BY 4.0,True,True,,047-1-BH,2054,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/047-1a-Sm.krn,krn,Ballade in A-flat major op.  47,op47,ballade,A-flat major,CC BY 4.0,True,True,,047-1a-Sm,2045,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/048-1-BH-001.krn,krn,"Nocturne in C minor op.  48, no. 1",op48-1,nocturne,C minor,CC BY 4.0,True,True,,048-1-BH-001,931,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/048-1-BH-002.krn,krn,"Nocturne in F-sharp minor op.  48, no. 2",op48-2,nocturne,F-sharp minor,CC BY 4.0,True,True,,048-1-BH-002,1296,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/048_1-1a-Sm-001.krn,krn,"Nocturne in C minor op.  48, no 1",op48-1,nocturne,C minor,CC BY 4.0,True,True,,048_1-1a-Sm-001,914,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/048_1-1b-W-001.krn,krn,"Nocturne in C minor op.  48, no. 1",op48-1,nocturne,C minor,CC BY 4.0,True,True,,048_1-1b-W-001,911,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/048_1-1b-W-002.krn,krn,14th Nocturne,op48-2,nocturne,,CC BY 4.0,True,True,,048_1-1b-W-002,1253,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/048_2-1a-Sm-002.krn,krn,"Nocturne in F-sharp minor op.  48, no 2",op48-2,nocturne,F-sharp minor,CC BY 4.0,True,True,,048_2-1a-Sm-002,1266,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/049-1-BH.krn,krn,Fantaisie,op49,fantasy,,CC BY 4.0,True,True,,049-1-BH,3115,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/049-1a-Sm.krn,krn,Fantaisie,op49,fantasy,,CC BY 4.0,True,True,,049-1a-Sm,3088,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/050-1-ME-001.krn,krn,"Mazurka in G major op.  50, no. 1",op50-1,mazurka,G major,CC BY 4.0,True,True,,050-1-ME-001,488,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/050-1-ME-002.krn,krn,"Mazurka in A-flat major op.  50, no. 2",op50-2,mazurka,A-flat major,CC BY 4.0,True,True,,050-1-ME-002,550,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/050-1-ME-003.krn,krn,"Mazurka in C-sharp minor op.  50, no. 3",op50-3,mazurka,C-sharp minor,CC BY 4.0,True,True,,050-1-ME-003,956,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/050-1a-Sm-001.krn,krn,"Mazurka in A-flat major op. 50, no. 2",op50-1,mazurka,A-flat major,CC BY 4.0,True,True,,050-1a-Sm-001,485,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/050-1a-Sm-002.krn,krn,"Mazurka in A-flat major op. 50, no. 2",op50-2,mazurka,A-flat major,CC BY 4.0,True,True,,050-1a-Sm-002,557,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/050-1a-Sm-003.krn,krn,"Mazurka in C-sharp minor op. 50, no. 3",op50-3,mazurka,C-sharp minor,CC BY 4.0,True,True,,050-1a-Sm-003,983,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/051-1-HO.krn,krn,Impromptu in G-flat major op.  51,op51,impromptu,G-flat major,CC BY 4.0,True,True,,051-1-HO,1281,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/051-1-Sm.krn,krn,Impromptu in G-flat major op.  51,op51,impromptu,G-flat major,CC BY 4.0,True,True,,051-1-Sm,1254,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/052-1-BH.krn,krn,Ballade in F minor op.  52,op52,ballade,F minor,CC BY 4.0,True,True,,052-1-BH,2846,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/052-1-Sm.krn,krn,Ballade in F minor op.  52,op52,ballade,F minor,CC BY 4.0,True,True,,052-1-Sm,2831,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/053-1-BH.krn,krn,Polonaise in A-flat major 53,op53,polonaise,A-flat major,CC BY 4.0,True,True,,053-1-BH,2054,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/053-1-Sm.krn,krn,POLONAISE.,op53,polonaise,,CC BY 4.0,True,True,,053-1-Sm,2086,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/054-1-BH.krn,krn,Scherzo in E major op.  54,op54,scherzo,E major,CC BY 4.0,True,True,,054-1-BH,3449,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/054-1-Sm.krn,krn,Scherzo in E major op. 54,op54,scherzo,E major,CC BY 4.0,True,True,,054-1-Sm,3435,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/055-1-BH-001.krn,krn,"Nocturne in F minor op. 55, no. 1",op55-1,nocturne,F minor,CC BY 4.0,True,True,,055-1-BH-001,777,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/055-1-BH-002.krn,krn,"Nocturne in E-flat major op. 55, no. 2",op55-2,nocturne,E-flat major,CC BY 4.0,True,True,,055-1-BH-002,921,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/055-1a-Sm-001.krn,krn,"Nocturne in F minor op.  55, no. 1",op55-1,nocturne,F minor,CC BY 4.0,True,True,,055-1a-Sm-001,813,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/055-1a-Sm-002.krn,krn,"Nocturne in E-flat major op.  55, no. 2",op55-2,nocturne,E-flat major,CC BY 4.0,True,True,,055-1a-Sm-002,916,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/056-1-BH-001.krn,krn,"Mazurka in B major op. 56, no. 1",op56-1,mazurka,B major,CC BY 4.0,True,True,,056-1-BH-001,1143,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/056-1-BH-002.krn,krn,"Mazurka in C major op. 56, no. 2",op56-2,mazurka,C major,CC BY 4.0,True,True,,056-1-BH-002,374,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/056-1-BH-003.krn,krn,"Mazurka in C minor op. 56, no. 3",op56-3,mazurka,C minor,CC BY 4.0,True,True,,056-1-BH-003,998,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/056-1a-Sm-001.krn,krn,"Mazurka in B major op.  56, no. 1",op56-1,mazurka,B major,CC BY 4.0,True,True,,056-1a-Sm-001,1120,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/056-1a-Sm-002.krn,krn,"Mazurka in C major op.  56, no. 2",op56-2,mazurka,C major,CC BY 4.0,True,True,,056-1a-Sm-002,375,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/056-1a-Sm-003.krn,krn,"Mazurka in C minor op.  56, no. 3",op56-3,mazurka,C minor,CC BY 4.0,True,True,,056-1a-Sm-003,991,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/057-1a-MEIj.krn,krn,Berceuse in D-flat major op. 57,op57,berceuse,D-flat major,CC BY 4.0,True,True,,057-1a-MEIj,1027,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/057-2-BH.krn,krn,Berceuse in D-flat major op. 57,op57,berceuse,D-flat major,CC BY 4.0,True,True,,057-2-BH,1028,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1-BH-001.krn,krn,SONATE. I. All|o. maestoso.,op58-mvt1,sonata,,CC BY 4.0,True,True,,058-1-BH-001,2823,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1-BH-002.krn,krn,Sonata in B minor op. 58,op58-mvt2,sonata,B minor,CC BY 4.0,True,True,,058-1-BH-002,939,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1-BH-003.krn,krn,Sonata in B minor op. 58,op58-mvt3,sonata,B minor,CC BY 4.0,True,True,,058-1-BH-003,1250,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1-BH-004.krn,krn,Sonata in B minor op. 58,op58-mvt4,sonata,B minor,CC BY 4.0,True,True,,058-1-BH-004,2748,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1a-MEIj-001.krn,krn,Sonata in B minor op. 58,op58-mvt1,sonata,B minor,CC BY 4.0,True,True,,058-1a-MEIj-001,2832,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1a-MEIj-002.krn,krn,Sonata in B minor op. 58,op58-mvt2,sonata,B minor,CC BY 4.0,True,True,,058-1a-MEIj-002,942,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1a-MEIj-003.krn,krn,Sonata in B minor op. 58,op58-mvt3,sonata,B minor,CC BY 4.0,True,True,,058-1a-MEIj-003,1236,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/058-1a-MEIj-004.krn,krn,Sonata in B minor op. 58,op58-mvt4,sonata,B minor,CC BY 4.0,True,True,,058-1a-MEIj-004,2748,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/059-1-BR-001.krn,krn,"Mazurka in A minor op.  59, no. 1",op59-1,mazurka,A minor,CC BY 4.0,True,True,,059-1-BR-001,775,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/059-1-BR-002.krn,krn,"Mazurka in A-flat major op.  59, no. 2",op59-2,mazurka,A-flat major,CC BY 4.0,True,True,,059-1-BR-002,561,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/059-1-BR-003.krn,krn,"Mazurka in C minor op.  56, no. 3",op59-3,mazurka,C minor,CC BY 4.0,True,True,,059-1-BR-003,913,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/059-1a-ST-001.krn,krn,"Mazurka in A minor op.  59, no. 1",op59-1,mazurka,A minor,CC BY 4.0,True,True,,059-1a-ST-001,751,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/059-1a-ST-002.krn,krn,"Mazurka in A-flat major op.  59, no. 2",op59-2,mazurka,A-flat major,CC BY 4.0,True,True,,059-1a-ST-002,557,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/059-1a-ST-003.krn,krn,"Mazurka in F-sharp minor op.  59, no. 3",op59-3,mazurka,F-sharp minor,CC BY 4.0,True,True,,059-1a-ST-003,861,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/060-1-BH.krn,krn,Barcarolle in F-sharp major op.  60,op60,barcarolle,F-sharp major,CC BY 4.0,True,True,,060-1-BH,1887,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/060-1-BR-001.krn,krn,Barcarolle in F-sharp major op.  60,op60,barcarolle,F-sharp major,CC BY 4.0,True,True,,060-1-BR-001,1894,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/061-1-BH.krn,krn,Polonaise-Fantaisie in A-flat major op.  61,op61,polonaise,A-flat major,CC BY 4.0,True,True,,061-1-BH,2865,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/061-1-BR.krn,krn,Polonaise-Fantaisie | POUR | PIANO,op61,polonaise,,CC BY 4.0,True,True,,061-1-BR,2824,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/062-1-BH-001.krn,krn,"Nocturne in B major op. 62, no. 1",op62-1,nocturne,B major,CC BY 4.0,True,True,,062-1-BH-001,983,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/062-1-BH-002.krn,krn,"Nocturne in E major op. 62, no. 2",op62-2,nocturne,E major,CC BY 4.0,True,True,,062-1-BH-002,930,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/062-1-BR-001.krn,krn,"Nocturne in B major op. 62, no. 1",op62-1,nocturne,B major,CC BY 4.0,True,True,,062-1-BR-001,1007,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/062-1-BR-002.krn,krn,"Nocturne in E major op. 62, no. 2",op62-2,nocturne,E major,CC BY 4.0,True,True,,062-1-BR-002,956,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/063-1-BH-001.krn,krn,"Mazurka in B major op. 63, no. 1",op63-1,mazurka,B major,CC BY 4.0,True,True,,063-1-BH-001,503,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/063-1-BH-002.krn,krn,"Mazurka in F minor op. 63, no. 2",op63-2,mazurka,F minor,CC BY 4.0,True,True,,063-1-BH-002,266,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/063-1-BH-003.krn,krn,"Mazurka in C-sharp minor op. 63, no. 3",op63-3,mazurka,C-sharp minor,CC BY 4.0,True,True,,063-1-BH-003,392,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/063-1-BR-001.krn,krn,TROIS MAZURKAS.,op63-1,mazurka,,CC BY 4.0,True,True,,063-1-BR-001,525,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/063-1-BR-002.krn,krn,No. 2.,op63-2,mazurka,,CC BY 4.0,True,True,,063-1-BR-002,292,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/063-1-BR-003.krn,krn,No. 3.,op63-3,mazurka,,CC BY 4.0,True,True,,063-1-BR-003,395,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/064-1a-BH-001.krn,krn,"Waltz in D-flat major op. 64, no. 1",op64-1,waltz,D-flat major,CC BY 4.0,True,True,,064-1a-BH-001,681,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/064-1a-BH-002.krn,krn,"Waltz in C-sharp minor op. 64, no. 2",op64-2,waltz,C-sharp minor,CC BY 4.0,True,True,,064-1a-BH-002,1014,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/064-1a-BH-003.krn,krn,"Waltz in A-flat major op. 64, no. 3",op64-3,waltz,A-flat major,CC BY 4.0,True,True,,064-1a-BH-003,887,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/064_1-1-BR-001.krn,krn,"Waltz in D-flat major op. 64, no 1",op64-1,waltz,D-flat major,CC BY 4.0,True,True,,064_1-1-BR-001,645,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/064_2-1-BR-002.krn,krn,"Waltz in C-sharp minor op. 64, no. 2",op64-2,waltz,C-sharp minor,CC BY 4.0,True,True,,064_2-1-BR-002,1020,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/064_3-1a-BR-003.krn,krn,"Waltz in A-flat major op. 64, no. 3",op64-3,waltz,A-flat major,CC BY 4.0,True,True,,064_3-1a-BR-003,891,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-001-violino.krn,krn,Sonata,op65-mvt1,sonata,,CC BY 4.0,True,False,part:violino,065-1-BH-001-violino,1344,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-001-violoncello.krn,krn,Sonate pour Piano et Violoncelle,op65-mvt1,sonata,,CC BY 4.0,True,False,part:violoncello,065-1-BH-001-violoncello,1367,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-001.krn,krn,Sonate pour Piano et Violoncelle,op65-mvt1,sonata,,CC BY 4.0,True,False,,065-1-BH-001,2568,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-002-violino.krn,krn,Sonata,op65-mvt2,sonata,,CC BY 4.0,True,False,part:violino,065-1-BH-002-violino,706,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-002-violoncello.krn,krn,Sonate pour Piano et Violoncelle,op65-mvt2,sonata,,CC BY 4.0,True,False,part:violoncello,065-1-BH-002-violoncello,724,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-002.krn,krn,Sonata g-minor,op65-mvt2,sonata,,CC BY 4.0,True,False,,065-1-BH-002,1404,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-003-violino.krn,krn,Sonata,op65-mvt3,sonata,,CC BY 4.0,True,False,part:violino,065-1-BH-003-violino,167,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-003-violoncello.krn,krn,Sonata,op65-mvt3,sonata,,CC BY 4.0,True,False,part:violoncello,065-1-BH-003-violoncello,169,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-003.krn,krn,Sonata,op65-mvt3,sonata,,CC BY 4.0,True,False,,065-1-BH-003,353,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-004-violino.krn,krn,Sonata,op65-mvt4,sonata,,CC BY 4.0,True,False,part:violino,065-1-BH-004-violino,1119,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-004-violoncello.krn,krn,Sonata b-minor,op65-mvt4,sonata,,CC BY 4.0,True,False,part:violoncello,065-1-BH-004-violoncello,1142,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BH-004.krn,krn,Sonata b-minor,op65-mvt4,sonata,,CC BY 4.0,True,False,,065-1-BH-004,2445,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BR-001.krn,krn,Sonata in G minor op.  65,op65-mvt1,sonata,G minor,CC BY 4.0,True,False,,065-1-BR-001,2597,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BR-002.krn,krn,Sonata g-minor,op65-mvt2,sonata,,CC BY 4.0,True,False,,065-1-BR-002,1395,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BR-003.krn,krn,Sonata in G minor op.  65,op65-mvt3,sonata,G minor,CC BY 4.0,True,False,,065-1-BR-003,356,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/065-1-BR-004.krn,krn,Sonata in G minor op.  65,op65-mvt4,sonata,G minor,CC BY 4.0,True,False,,065-1-BR-004,2470,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/066-1-Sam.krn,krn,Fantaisie-Impromptu in C-sharp minor op.  66,op66,impromptu,C-sharp minor,CC BY 4.0,True,True,,066-1-Sam,2544,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/066-1axx-COM.krn,krn,FANTAISIE-IMPROMPTU,op66,impromptu,,CC BY 4.0,True,True,,066-1axx-COM,2536,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1-Sam-001.krn,krn,Mazurka No. 1,op67-1,mazurka,,CC BY 4.0,True,True,,067-1-Sam-001,369,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1-Sam-002.krn,krn,Mazurka No. 2,op67-2,mazurka,,CC BY 4.0,True,True,,067-1-Sam-002,287,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1-Sam-003.krn,krn,Mazurka No. 3.,op67-3,mazurka,,CC BY 4.0,True,True,,067-1-Sam-003,275,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1-Sam-004.krn,krn,Mazurka No. 4.,op67-4,mazurka,,CC BY 4.0,True,True,,067-1-Sam-004,402,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1b-GE-001.krn,krn,"Mazurka in G major op. 67, no. 1",op67-1,mazurka,G major,CC BY 4.0,True,True,,067-1b-GE-001,374,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1b-GE-002.krn,krn,"Mazurka in G minor op. 67, no. 2",op67-2,mazurka,G minor,CC BY 4.0,True,True,,067-1b-GE-002,294,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1b-GE-003.krn,krn,"Mazurka in C major op. 67, no. 3",op67-3,mazurka,C major,CC BY 4.0,True,True,,067-1b-GE-003,275,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/067-1b-GE-004.krn,krn,"Mazurka in A minor op. 67, no. 4",op67-4,mazurka,A minor,CC BY 4.0,True,True,,067-1b-GE-004,402,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-MEIf-001.krn,krn,"Mazurka in C major op. 68, no. 1",op68-1,mazurka,C major,CC BY 4.0,True,True,,068-1-MEIf-001,408,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-MEIf-002.krn,krn,"Mazurka in A minor op. 68, no. 2",op68-2,mazurka,A minor,CC BY 4.0,True,True,,068-1-MEIf-002,356,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-MEIf-003.krn,krn,"Mazurka in F major op. 68, no. 3",op68-3,mazurka,F major,CC BY 4.0,True,True,,068-1-MEIf-003,253,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-MEIf-004.krn,krn,"Mazurka in F minor op. 68, no. 4",op68-4,mazurka,F minor,CC BY 4.0,True,True,,068-1-MEIf-004,209,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-Sam-001.krn,krn,Mazurka No. 5.,op68-1,mazurka,,CC BY 4.0,True,True,,068-1-Sam-001,420,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-Sam-002.krn,krn,Mazurka No. 6.,op68-2,mazurka,,CC BY 4.0,True,True,,068-1-Sam-002,351,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-Sam-003.krn,krn,Mazurka N.º 7.,op68-3,mazurka,,CC BY 4.0,True,True,,068-1-Sam-003,254,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/068-1-Sam-004.krn,krn,Mazurka N.º 8.,op68-4,mazurka,,CC BY 4.0,True,True,,068-1-Sam-004,212,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/069-1-MEIf-001.krn,krn,"Waltz in A-flat major op. 69, no. 1",op69-1,waltz,A-flat major,CC BY 4.0,True,True,,069-1-MEIf-001,692,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/069-1-MEIf-002.krn,krn,"Waltz in B minor op. 69, no. 2",op69-2,waltz,B minor,CC BY 4.0,True,True,,069-1-MEIf-002,899,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/069-1a-Sam-001.krn,krn,Valse No. 1,op69-1,waltz,,CC BY 4.0,True,True,,069-1a-Sam-001,662,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/069-1a-Sam-002.krn,krn,Valse No. 2,op69-2,waltz,,CC BY 4.0,True,True,,069-1a-Sam-002,856,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/070-1-MEIf-001.krn,krn,"Waltz in G-flat major op. 70, no. 1",op70-1,waltz,G-flat major,CC BY 4.0,True,True,,070-1-MEIf-001,563,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/070-1-MEIf-002.krn,krn,"Waltz in F minor op. 70, no. 2",op70-2,waltz,F minor,CC BY 4.0,True,True,,070-1-MEIf-002,678,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/070-1-MEIf-003.krn,krn,"Waltz in D-flat major op. 70, no. 3",op70-3,waltz,D-flat major,CC BY 4.0,True,True,,070-1-MEIf-003,356,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/070-1-Sam-001.krn,krn,,op70-1,waltz,,CC BY 4.0,True,True,,070-1-Sam-001,570,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/070-1-Sam-002.krn,krn,,op70-2,waltz,,CC BY 4.0,True,True,,070-1-Sam-002,648,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/070-1-Sam-003.krn,krn,,op70-3,waltz,,CC BY 4.0,True,True,,070-1-Sam-003,359,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/071_1-1-MEIf.krn,krn,"Polonaise in D minor 71, no. 1",op71,polonaise,D minor,CC BY 4.0,True,True,,071_1-1-MEIf,1664,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072-1-MEIf-001-nocturne.krn,krn,Nocturne.,op72-1,nocturne,,CC BY 4.0,True,True,,072-1-MEIf-001-nocturne,768,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072-1-MEIf-002-marche-funebre.krn,krn,Marche funèbre.,op72-2,march,,CC BY 4.0,True,True,,072-1-MEIf-002-marche-funebre,442,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072-1-MEIf-003-ecossaise.krn,krn,Écossaise No. 1.,op72-3-1,ecossaise,,CC BY 4.0,True,True,,072-1-MEIf-003-ecossaise,286,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072-1-MEIf-004-ecossaise.krn,krn,Écossaises No 2,op72-3-2,ecossaise,,CC BY 4.0,True,True,,072-1-MEIf-004-ecossaise,141,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072-1-MEIf-005.krn,krn,Éccosaise No. 3,op72-3-3,ecossaise,,CC BY 4.0,True,True,,072-1-MEIf-005,149,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072sep-1e-Sam-001-ecossaise.krn,krn,Écossaise No. 1.,op72-3-1,ecossaise,,CC BY 4.0,True,True,,072sep-1e-Sam-001-ecossaise,295,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072sep-1e-Sam-002-ecossaise.krn,krn,Ecossaise No 2.,op72-3-2,ecossaise,,CC BY 4.0,True,True,,072sep-1e-Sam-002-ecossaise,141,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072sep-1e-Sam-003-ecossaise.krn,krn,Ecossaise No 3.,op72-3-3,ecossaise,,CC BY 4.0,True,True,,072sep-1e-Sam-003-ecossaise,146,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/072sep-1e-Sam-marche-funebre.krn,krn,Marche funèbre,op72-2,march,,CC BY 4.0,True,True,,072sep-1e-Sam-marche-funebre,442,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/073-1-MEIf-piano-secondo.krn,krn,Rondo in C major op.  73,op73,rondo,C major,CC BY 4.0,True,False,part:secondo,073-1-MEIf-piano-secondo,2254,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/073-1x-Sam-Secondo.krn,krn,Rondo à deux pianos - Piano Secondo,op73,rondo,,CC BY 4.0,True,False,part:secondo,073-1x-Sam-Secondo,2249,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/073-1x-Sam-piano-primo.krn,krn,RONDO | POUR DEUX PIANOS,op73,rondo,,CC BY 4.0,True,False,,073-1x-Sam-piano-primo,3014,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-001.krn,krn,"Le souhait d'une jeune fille in G major op.  74, no. 1",op74-1,song,G major,CC BY 4.0,True,False,,074-1-G-001,279,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-002.krn,krn,"Le Printemps in G minor op.  74, no. 2",op74-2,song,G minor,CC BY 4.0,True,False,,074-1-G-002,360,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-003.krn,krn,"Le fleuve triste in F-sharp minor op.  74, no. 3",op74-3,song,F-sharp minor,CC BY 4.0,True,False,,074-1-G-003,349,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-004.krn,krn,"L'orgie in C major op.  74, no. 4",op74-4,song,C major,CC BY 4.0,True,False,,074-1-G-004,191,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-005.krn,krn,"Ce qu'aime une jeune fille in A major op.  74, no. 5",op74-5,song,A major,CC BY 4.0,True,False,,074-1-G-005,182,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-006.krn,krn,"Fuis mes regards in F minor op.  74, no. 6",op74-6,song,F minor,CC BY 4.0,True,False,,074-1-G-006,273,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-007.krn,krn,"Le messager in D major op.  74, no. 7",op74-7,song,D major,CC BY 4.0,True,False,,074-1-G-007,354,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-008.krn,krn,"Le beau garçon in D major op.  74, no. 8",op74-8,song,D major,CC BY 4.0,True,False,,074-1-G-008,152,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-009.krn,krn,"Une mélodie in G major op.  74, no. 9",op74-9,song,G major,CC BY 4.0,True,False,,074-1-G-009,210,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-010.krn,krn,"Le guerrier in A-flat major op.  74, no. 10",op74-10,song,A-flat major,CC BY 4.0,True,False,,074-1-G-010,395,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-011.krn,krn,"La double fin in D minor op.  74, no. 11",op74-11,song,D minor,CC BY 4.0,True,False,,074-1-G-011,192,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-012.krn,krn,"Mes délices in G-flat major op.  74, no. 12",op74-12,song,G-flat major,CC BY 4.0,True,False,,074-1-G-012,298,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-013.krn,krn,"Il n'y a pas ce qu'il faut in A minor op.  74, no. 13",op74-13,song,A minor,CC BY 4.0,True,False,,074-1-G-013,187,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-014.krn,krn,"L'anneau in E-flat major op.  74, no. 14",op74-14,song,E-flat major,CC BY 4.0,True,False,,074-1-G-014,220,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-015.krn,krn,"Le promis in C minor op.  74, no. 15",op74-15,song,C minor,CC BY 4.0,True,False,,074-1-G-015,288,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-G-016.krn,krn,"Chanson lithuanienne in F major op.  74, no. 16",op74-16,song,F major,CC BY 4.0,True,False,,074-1-G-016,349,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-001.krn,krn,MÄDCHEN'S WUNSCH,op74-1,song,,CC BY 4.0,True,False,,074-1-Sam-001,288,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-002.krn,krn,FRÜHLING,op74-2,song,,CC BY 4.0,True,False,,074-1-Sam-002,360,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-003.krn,krn,TRÜBE WELLEN,op74-3,song,,CC BY 4.0,True,False,,074-1-Sam-003,351,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-004.krn,krn,Bacchanal,op74-4,song,,CC BY 4.0,True,False,,074-1-Sam-004,185,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-005.krn,krn,Was ein junges mädchen liebt.,op74-5,song,,CC BY 4.0,True,False,,074-1-Sam-005,183,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-006.krn,krn,MIR AUS DEN AUGEN,op74-6,song,,CC BY 4.0,True,False,,074-1-Sam-006,274,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-007.krn,krn,Poseł,op74-7,song,,CC BY 4.0,True,False,,074-1-Sam-007,361,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-008.krn,krn,MEIN GELIEBTER,op74-8,song,,CC BY 4.0,True,False,,074-1-Sam-008,153,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-009.krn,krn,Eine Melodie,op74-9,song,,CC BY 4.0,True,False,,074-1-Sam-009,212,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-010.krn,krn,Wojak,op74-10,song,,CC BY 4.0,True,False,,074-1-Sam-010,399,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-011.krn,krn,Zwei Leichen,op74-11,song,,CC BY 4.0,True,False,,074-1-Sam-011,195,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-012.krn,krn,Meine Freuden,op74-12,song,,CC BY 4.0,True,False,,074-1-Sam-012,301,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-013.krn,krn,Melancholie in A minor Op. 74 No. 13,op74-13,song,A minor,CC BY 4.0,True,False,,074-1-Sam-013,188,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-014.krn,krn,Das Ringlein in E flat major Op. 74 No. 14,op74-14,song,E flat major,CC BY 4.0,True,False,,074-1-Sam-014,210,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-015.krn,krn,Die Heimkehr in C minor Op. 74 No. 15,op74-15,song,C minor,CC BY 4.0,True,False,,074-1-Sam-015,287,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1-Sam-016.krn,krn,No. 16. Lithauisches Lied,op74-16,song,,CC BY 4.0,True,False,,074-1-Sam-016,347,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-001.krn,krn,The Maiden's Wish in A major Op. 74 No. 1,op74-1,song,A major,CC BY 4.0,True,False,,074-1c-LW-001,158,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-002.krn,krn,Spring in G minor Op. 74 No. 2,op74-2,song,G minor,CC BY 4.0,True,False,,074-1c-LW-002,363,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-003.krn,krn,Troubled Waters in F-sharp minor Op. 74 No. 3,op74-3,song,F-sharp minor,CC BY 4.0,True,False,,074-1c-LW-003,353,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-004.krn,krn,DRINKING SONG.,op74-4,song,,CC BY 4.0,True,False,,074-1c-LW-004,326,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-005.krn,krn,A MAIDEN'S LOVE.,op74-5,song,,CC BY 4.0,True,False,,074-1c-LW-005,182,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-006.krn,krn,Remembrance in A minor Op. 74 No. 6,op74-6,song,A minor,CC BY 4.0,True,False,,074-1c-LW-006,272,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-007.krn,krn,No. 7. The Messenger. (Der Bote.),op74-7,song,,CC BY 4.0,True,False,,074-1c-LW-007,133,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-008.krn,krn,My Beloved in D major Op. 74 No. 8,op74-8,song,D major,CC BY 4.0,True,False,,074-1c-LW-008,150,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-009.krn,krn,Eine Melodie,op74-9,song,,CC BY 4.0,True,False,,074-1c-LW-009,212,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-010.krn,krn,No. 10. Before the Battle. (Der Reitersmann vor der Schlacht.),op74-10,song,,CC BY 4.0,True,False,,074-1c-LW-010,396,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-011.krn,krn,Zwei Leichen,op74-11,song,,CC BY 4.0,True,False,,074-1c-LW-011,128,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-012.krn,krn,Meine Freuden,op74-12,song,,CC BY 4.0,True,False,,074-1c-LW-012,301,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-013.krn,krn,No. 13. Melancholy. (Melancholie.),op74-13,song,,CC BY 4.0,True,False,,074-1c-LW-013,190,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-014.krn,krn,No. 14. The Ring. (Das Ringlein.),op74-14,song,,CC BY 4.0,True,False,,074-1c-LW-014,220,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-015.krn,krn,No. 15. The Return Home. (Die Heimkehr.),op74-15,song,,CC BY 4.0,True,False,,074-1c-LW-015,423,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/074-1c-LW-016.krn,krn,LITHUANIAN SONG.,op74-16,song,,CC BY 4.0,True,False,,074-1c-LW-016,347,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/GDC-1-Sm.krn,krn,Grand Duo Concertant,b70,other,,CC BY 4.0,True,False,,GDC-1-Sm,3770,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/GDC-1c-Sam-violin.krn,krn,GRAND DUO concertant,b70,other,,CC BY 4.0,True,False,part:violin,GDC-1c-Sam-violin,1821,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/GDC-1c-Sam.krn,krn,GRAND DUO concertant,b70,other,,CC BY 4.0,True,False,,GDC-1c-Sam,3740,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/MEG-1a-BB.krn,krn,Mazurka in A minor ChomTurC 105,wn-meg,mazurka,A minor,CC BY 4.0,True,True,,MEG-1a-BB,661,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/MEG-1a-CH.krn,krn,,wn-meg,other,,CC BY 4.0,True,True,,MEG-1a-CH,661,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/PolGm-1-CY.krn,krn,Polonaise g minor,b1,polonaise,,CC BY 4.0,True,True,,PolGm-1-CY,312,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/PolGsharpm-1-K.krn,krn,Polonaise g sharp minor,b6,polonaise,,CC BY 4.0,True,True,,PolGsharpm-1-K,858,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/VGNA-1-HAc.krn,krn,VARIATIONS sur un Air national allemand pour le Pianoforte,b14,variations,,CC BY 4.0,True,True,,VGNA-1-HAc,1496,
+nifc,data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/WaltzEm-1b-SCH.krn,krn,Valse,b56,waltz,,CC BY 4.0,True,True,,WaltzEm-1b-SCH,863,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka-50.krn,krn,Mazurka 50 in A Minor,mazurka-50,mazurka,,KernScores terms,False,True,,mazurka-50,11049,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka-51.krn,krn,Mazurka 51 in A Minor,mazurka-51,mazurka,,KernScores terms,False,True,,mazurka-51,12943,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka-52.krn,krn,Mazurka 52 in C Major,mazurka-52,mazurka,,KernScores terms,False,True,,mazurka-52,15048,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka06-1.krn,krn,"Mazurka in F-sharp Minor, Op. 6, No. 1",op6-1,mazurka,,KernScores terms,False,True,,mazurka06-1,11187,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka06-2.krn,krn,"Mazurka in C-sharp Minor, Op. 6, No. 2",op6-2,mazurka,,KernScores terms,False,True,,mazurka06-2,9121,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka06-3.krn,krn,"Mazurka in E Major, Op. 6, No. 3",op6-3,mazurka,,KernScores terms,False,True,,mazurka06-3,9873,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka06-4.krn,krn,"Mazurka in E-flat Minor, Op. 6, No. 4",op6-4,mazurka,,KernScores terms,False,True,,mazurka06-4,3373,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka07-1.krn,krn,"Mazurka in B-flat Major, Op. 7, No. 1",op7-1,mazurka,,KernScores terms,False,True,,mazurka07-1,7856,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka07-2.krn,krn,"Mazurka in A Minor, Op. 7, No. 2",op7-2,mazurka,,KernScores terms,False,True,,mazurka07-2,6701,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka07-3.krn,krn,"Mazurka in F Minor, Op. 7, No. 3",op7-3,mazurka,,KernScores terms,False,True,,mazurka07-3,12273,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka07-4.krn,krn,"Mazurka in A-flat Major, Op. 7, No. 4",op7-4,mazurka,,KernScores terms,False,True,,mazurka07-4,6034,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka07-5.krn,krn,"Mazurka in C Major, Op. 7, No. 5",op7-5,mazurka,,KernScores terms,False,True,,mazurka07-5,2631,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka17-1.krn,krn,"Mazurka in B-flat Major, Op. 17, No. 1",op17-1,mazurka,,KernScores terms,False,True,,mazurka17-1,7659,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka17-2.krn,krn,"Mazurka in E Minor, Op. 17, No. 2",op17-2,mazurka,,KernScores terms,False,True,,mazurka17-2,7786,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka17-3.krn,krn,"Mazurka in A-flat Major, Op. 17, No. 3",op17-3,mazurka,,KernScores terms,False,True,,mazurka17-3,9047,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka17-4.krn,krn,"Mazurka in A Minor, Op. 17, No. 4",op17-4,mazurka,,KernScores terms,False,True,,mazurka17-4,13399,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka24-1.krn,krn,"Mazurka in G Minor, Op. 24, No. 1",op24-1,mazurka,,KernScores terms,False,True,,mazurka24-1,7962,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka24-2.krn,krn,"Mazurka in C Major, Op. 24, No. 2",op24-2,mazurka,,KernScores terms,False,True,,mazurka24-2,11188,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka24-3.krn,krn,"Mazurka in A-flat Major, Op. 24, No. 3",op24-3,mazurka,,KernScores terms,False,True,,mazurka24-3,5311,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka24-4.krn,krn,"Mazurka in B-flat Minor, Op. 24, No. 4",op24-4,mazurka,,KernScores terms,False,True,,mazurka24-4,17643,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka30-1.krn,krn,"Mazurka in C Minor, Op. 30, No. 1",op30-1,mazurka,,KernScores terms,False,True,,mazurka30-1,6037,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka30-2.krn,krn,"Mazurka in B Minor, Op. 30, No. 2",op30-2,mazurka,,KernScores terms,False,True,,mazurka30-2,7810,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka30-3.krn,krn,"Mazurka in D-flat Major, Op. 30, No. 3",op30-3,mazurka,,KernScores terms,False,True,,mazurka30-3,10554,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka30-4.krn,krn,"Mazurka in C Minor, Op. 30, No. 4",op30-4,mazurka,,KernScores terms,False,True,,mazurka30-4,18646,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka33-1.krn,krn,"Mazurka in G-sharp Minor, Op. 33, No. 1",op33-1,mazurka,,KernScores terms,False,True,,mazurka33-1,5368,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka33-2.krn,krn,"Mazurka in D Major, Op. 33, No. 2",op33-2,mazurka,,KernScores terms,False,True,,mazurka33-2,16305,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka33-3.krn,krn,"Mazurka in C Major, Op. 33, No. 3",op33-3,mazurka,,KernScores terms,False,True,,mazurka33-3,5903,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka33-4.krn,krn,"Mazurka in B Minor, Op. 33, No. 4",op33-4,mazurka,,KernScores terms,False,True,,mazurka33-4,20023,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka41-1.krn,krn,"Mazurka in C-sharp Minor, Op. 41, No. 1",op41-1,mazurka,,KernScores terms,False,True,,mazurka41-1,16297,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka41-2.krn,krn,"Mazurka in E Minor, Op. 41, No. 2",op41-2,mazurka,,KernScores terms,False,True,,mazurka41-2,8398,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka41-3.krn,krn,"Mazurka in B Major, Op. 41, No. 3",op41-3,mazurka,,KernScores terms,False,True,,mazurka41-3,8661,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka41-4.krn,krn,"Mazurka in A-flat Major, Op. 41, No. 4",op41-4,mazurka,,KernScores terms,False,True,,mazurka41-4,8176,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka50-1.krn,krn,"Mazurka in G Major, Op. 50, No. 1",op50-1,mazurka,,KernScores terms,False,True,,mazurka50-1,11477,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka50-2.krn,krn,"Mazurka in A-flat Major, Op. 50, No. 2",op50-2,mazurka,,KernScores terms,False,True,,mazurka50-2,10816,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka50-3.krn,krn,"Mazurka in C-sharp Minor, Op. 50, No. 3",op50-3,mazurka,,KernScores terms,False,True,,mazurka50-3,19429,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka56-1.krn,krn,"Mazurka in B Major, Op. 56, No. 1",op56-1,mazurka,,KernScores terms,False,True,,mazurka56-1,22970,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka56-2.krn,krn,"Mazurka in C Major, Op. 56, No. 2",op56-2,mazurka,,KernScores terms,False,True,,mazurka56-2,8555,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka56-3.krn,krn,"Mazurka in C Minor, Op. 56, No. 3",op56-3,mazurka,,KernScores terms,False,True,,mazurka56-3,22622,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka59-1.krn,krn,"Mazurka in A Minor, Op. 59, No. 1",op59-1,mazurka,,KernScores terms,False,True,,mazurka59-1,15420,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka59-2.krn,krn,"Mazurka in A-flat Major, Op. 59, No. 2",op59-2,mazurka,,KernScores terms,False,True,,mazurka59-2,11079,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka59-3.krn,krn,"Mazurka in F-sharp Minor, Op. 59, No. 3",op59-3,mazurka,,KernScores terms,False,True,,mazurka59-3,17391,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka63-1.krn,krn,"Mazurka in B Major, Op. 63, No. 1",op63-1,mazurka,,KernScores terms,False,True,,mazurka63-1,11117,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka63-2.krn,krn,"Mazurka in F Minor, Op. 63, No. 2",op63-2,mazurka,,KernScores terms,False,True,,mazurka63-2,6041,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka63-3.krn,krn,"Mazurka in C-sharp Minor, Op. 63, No. 3",op63-3,mazurka,,KernScores terms,False,True,,mazurka63-3,7512,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka67-1.krn,krn,"Mazurka in G Major, Op. 67, No. 1",op67-1,mazurka,,KernScores terms,False,True,,mazurka67-1,7887,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka67-2.krn,krn,"Mazurka in G Minor, Op. 67, No. 2",op67-2,mazurka,,KernScores terms,False,True,,mazurka67-2,5875,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka67-3.krn,krn,"Mazurka in C Major, Op. 67, No. 3",op67-3,mazurka,,KernScores terms,False,True,,mazurka67-3,7174,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka67-4.krn,krn,"Mazurka in A Minor, Op. 67, No. 4",op67-4,mazurka,,KernScores terms,False,True,,mazurka67-4,8468,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka68-1.krn,krn,"Mazurka in C Major, Op. 68, No. 1",op68-1,mazurka,,KernScores terms,False,True,,mazurka68-1,9609,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka68-2.krn,krn,"Mazurka in A Minor, Op. 68, No. 2",op68-2,mazurka,,KernScores terms,False,True,,mazurka68-2,7253,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka68-3.krn,krn,"Mazurka in F Major, Op. 68, No. 3",op68-3,mazurka,,KernScores terms,False,True,,mazurka68-3,6323,
+sapp_mazurkas,data/raw/craigsapp_chopin-mazurkas/kern/mazurka68-4.krn,krn,"Mazurka in F Minor, Op. 68, No. 4",op68-4,mazurka,,KernScores terms,False,True,,mazurka68-4,4581,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-01.krn,krn,"Prelude in C Minor, Op. 28, No. 1",op28-1,prelude,,KernScores terms,False,True,,prelude28-01,4828,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-02.krn,krn,"Prelude in A Minor, Op. 28, No. 2",op28-2,prelude,,KernScores terms,False,True,,prelude28-02,2218,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-03.krn,krn,"Prelude in G Major, Op. 28, No. 3",op28-3,prelude,,KernScores terms,False,True,,prelude28-03,4904,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-04.krn,krn,"Prelude in E Minor, Op. 28, No. 4",op28-4,prelude,,KernScores terms,False,True,,prelude28-04,2958,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-05.krn,krn,"Prelude in D Major, Op. 28, No. 5",op28-5,prelude,,KernScores terms,False,True,,prelude28-05,4288,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-06.krn,krn,"Prelude in B Minor, Op. 28, No. 6",op28-6,prelude,,KernScores terms,False,True,,prelude28-06,2714,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-07.krn,krn,"Prelude in A Major, Op. 28, No. 7",op28-7,prelude,,KernScores terms,False,True,,prelude28-07,1356,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-08.krn,krn,"Prelude in F-sharp Minor, Op. 28, No. 8",op28-8,prelude,,KernScores terms,False,True,,prelude28-08,26451,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-09.krn,krn,"Prelude in A Minor, Op. 28, No. 9",op28-9,prelude,,KernScores terms,False,True,,prelude28-09,3819,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-10.krn,krn,"Prelude in C-sharp Minor, Op. 28, No. 10",op28-10,prelude,,KernScores terms,False,True,,prelude28-10,3847,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-11.krn,krn,"Prelude in B Major, Op. 28, No. 11",op28-11,prelude,,KernScores terms,False,True,,prelude28-11,3102,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-12.krn,krn,"Prelude in G# Minor, Op. 28, No. 12",op28-12,prelude,,KernScores terms,False,True,,prelude28-12,8095,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-13.krn,krn,"Prelude in F-sharp Major, Op. 28, No. 13",op28-13,prelude,,KernScores terms,False,True,,prelude28-13,8479,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-14.krn,krn,"Prelude in E-flat Minor, Op. 28, No. 14",op28-14,prelude,,KernScores terms,False,True,,prelude28-14,2853,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-15.krn,krn,"Prelude in D-flat Major, Op. 28, No. 15",op28-15,prelude,,KernScores terms,False,True,,prelude28-15,13240,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-16.krn,krn,"Prelude in B-flat Minor, Op. 28, No. 16",op28-16,prelude,,KernScores terms,False,True,,prelude28-16,8078,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-17.krn,krn,"Prelude in A-flat Major, Op. 28, No. 17",op28-17,prelude,,KernScores terms,False,True,,prelude28-17,18029,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-18.krn,krn,"Prelude in F Minor, Op. 28, No. 18",op28-18,prelude,,KernScores terms,False,True,,prelude28-18,3655,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-19.krn,krn,"Prelude in E-flat Major, Op. 28, No. 19",op28-19,prelude,,KernScores terms,False,True,,prelude28-19,11123,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-20.krn,krn,"Prelude in C Minor, Op. 28, No. 20",op28-20,prelude,,KernScores terms,False,True,,prelude28-20,1851,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-21.krn,krn,"Prelude in B-flat Major, Op. 28, No. 21",op28-21,prelude,,KernScores terms,False,True,,prelude28-21,7492,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-22.krn,krn,"Prelude in G Minor, Op. 28, No. 22",op28-22,prelude,,KernScores terms,False,True,,prelude28-22,4679,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-23.krn,krn,"Prelude in F Major, Op. 28, No. 23",op28-23,prelude,,KernScores terms,False,True,,prelude28-23,3836,
+sapp_preludes,data/raw/craigsapp_chopin-preludes/kern/prelude28-24.krn,krn,"Prelude in D Minor, Op. 28, No. 24",op28-24,prelude,,KernScores terms,False,True,,prelude28-24,14439,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI105-1op30-1.mscx,mscx,BI105-1op30-1,op30-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI105-1op30-1,195388,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI105-2op30-2.mscx,mscx,BI105-2op30-2,op30-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI105-2op30-2,254163,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI105-3op30-3.mscx,mscx,BI105-3op30-3,op30-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI105-3op30-3,389627,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI105-4op30-4.mscx,mscx,BI105-4op30-4,op30-4,mazurka,,CC BY-NC-SA 4.0,False,True,,BI105-4op30-4,676240,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI115-1op33-1.mscx,mscx,BI115-1op33-1,op33-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI115-1op33-1,196000,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI115-2op33-2.mscx,mscx,BI115-2op33-2,op33-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI115-2op33-2,694417,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI115-3op33-3.mscx,mscx,BI115-3op33-3,op33-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI115-3op33-3,210708,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI115-4op33-4.mscx,mscx,BI115-4op33-4,op33-4,mazurka,,CC BY-NC-SA 4.0,False,True,,BI115-4op33-4,827882,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI122op41-2.mscx,mscx,BI122op41-2,op41-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI122op41-2,347909,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI126-1op41-4.mscx,mscx,BI126-1op41-4,op41-4,mazurka,,CC BY-NC-SA 4.0,False,True,,BI126-1op41-4,342921,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI126-3op41-1.mscx,mscx,BI126-3op41-1,op41-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI126-3op41-1,614554,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI126-4op41-3.mscx,mscx,BI126-4op41-3,op41-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI126-4op41-3,356044,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI134.mscx,mscx,BI134,b134,mazurka,,CC BY-NC-SA 4.0,False,True,,BI134,507943,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI140.mscx,mscx,BI140,b140,mazurka,,CC BY-NC-SA 4.0,False,True,,BI140,510853,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI145-1op50-1.mscx,mscx,BI145-1op50-1,op50-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI145-1op50-1,463765,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI145-2op50-2.mscx,mscx,BI145-2op50-2,op50-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI145-2op50-2,414546,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI145-3op50-3.mscx,mscx,BI145-3op50-3,op50-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI145-3op50-3,711508,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI153-1op56-1.mscx,mscx,BI153-1op56-1,op56-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI153-1op56-1,696803,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI153-2op56-2.mscx,mscx,BI153-2op56-2,op56-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI153-2op56-2,285671,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI153-3op56-3.mscx,mscx,BI153-3op56-3,op56-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI153-3op56-3,755412,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI157-1op59-1.mscx,mscx,BI157-1op59-1,op59-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI157-1op59-1,569167,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI157-2op59-2.mscx,mscx,BI157-2op59-2,op59-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI157-2op59-2,465209,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI157-3op59-3.mscx,mscx,BI157-3op59-3,op59-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI157-3op59-3,713314,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI16-1.mscx,mscx,BI16-1,b16-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI16-1,145068,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI16-2.mscx,mscx,BI16-2,b16-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI16-2,112148,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI162-1op63-1.mscx,mscx,BI162-1op63-1,op63-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI162-1op63-1,417945,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI162-2op63-2.mscx,mscx,BI162-2op63-2,op63-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI162-2op63-2,219163,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI162-3op63-3.mscx,mscx,BI162-3op63-3,op63-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI162-3op63-3,286725,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI163op67-4.mscx,mscx,BI163op67-4,op67-4,mazurka,,CC BY-NC-SA 4.0,False,True,,BI163op67-4,275622,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI167op67-2.mscx,mscx,BI167op67-2,op67-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI167op67-2,206628,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI168op68-4.mscx,mscx,BI168op68-4,op68-4,mazurka,,CC BY-NC-SA 4.0,False,True,,BI168op68-4,145678,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI18op68-2.mscx,mscx,BI18op68-2,op68-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI18op68-2,278411,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI34op68-3.mscx,mscx,BI34op68-3,op68-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI34op68-3,222149,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI38op68-1.mscx,mscx,BI38op68-1,op68-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI38op68-1,355995,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI60-1op06-1.mscx,mscx,BI60-1op06-1,op6-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI60-1op06-1,425262,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI60-2op06-2.mscx,mscx,BI60-2op06-2,op6-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI60-2op06-2,313820,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI60-3op06-3.mscx,mscx,BI60-3op06-3,op6-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI60-3op06-3,401294,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI60-4op06-4.mscx,mscx,BI60-4op06-4,op6-4,mazurka,,CC BY-NC-SA 4.0,False,True,,BI60-4op06-4,140443,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI61-1op07-1.mscx,mscx,BI61-1op07-1,op7-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI61-1op07-1,271583,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI61-2op07-2.mscx,mscx,BI61-2op07-2,op7-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI61-2op07-2,235557,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI61-3op07-3.mscx,mscx,BI61-3op07-3,op7-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI61-3op07-3,423991,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI61-4op07-4.mscx,mscx,BI61-4op07-4,op7-4,mazurka,,CC BY-NC-SA 4.0,False,True,,BI61-4op07-4,224629,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI61-5op07-5.mscx,mscx,BI61-5op07-5,op7-5,mazurka,,CC BY-NC-SA 4.0,False,True,,BI61-5op07-5,104003,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI71.mscx,mscx,BI71,b71,mazurka,,CC BY-NC-SA 4.0,False,True,,BI71,326982,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI73.mscx,mscx,BI73,b73,mazurka,,CC BY-NC-SA 4.0,False,True,,BI73,136722,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI77-1op17-1.mscx,mscx,BI77-1op17-1,op17-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI77-1op17-1,260835,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI77-2op17-2.mscx,mscx,BI77-2op17-2,op17-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI77-2op17-2,307888,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI77-3op17-3.mscx,mscx,BI77-3op17-3,op17-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI77-3op17-3,368668,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI77-4op17-4.mscx,mscx,BI77-4op17-4,op17-4,mazurka,,CC BY-NC-SA 4.0,False,True,,BI77-4op17-4,518890,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI85.mscx,mscx,BI85,b85,mazurka,,CC BY-NC-SA 4.0,False,True,,BI85,248117,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI89-1op24-1.mscx,mscx,BI89-1op24-1,op24-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI89-1op24-1,282424,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI89-2op24-2.mscx,mscx,BI89-2op24-2,op24-2,mazurka,,CC BY-NC-SA 4.0,False,True,,BI89-2op24-2,418825,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI89-3op24-3.mscx,mscx,BI89-3op24-3,op24-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI89-3op24-3,181595,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI89-4op24-4.mscx,mscx,BI89-4op24-4,op24-4,mazurka,,CC BY-NC-SA 4.0,False,True,,BI89-4op24-4,633981,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI93-1op67-1.mscx,mscx,BI93-1op67-1,op67-1,mazurka,,CC BY-NC-SA 4.0,False,True,,BI93-1op67-1,288089,
+dcml,data/raw/DCMLab_chopin_mazurkas/MS3/BI93-2op67-3.mscx,mscx,BI93-2op67-3,op67-3,mazurka,,CC BY-NC-SA 4.0,False,True,,BI93-2op67-3,255973,
+asap,data/raw/asap/Chopin/Ballades/1/xml_score.musicxml,musicxml,Ballades/1,op23,ballade,,CC BY-NC-SA 4.0,False,True,,Ballades/1,2349744,
+asap,data/raw/asap/Chopin/Ballades/2/xml_score.musicxml,musicxml,Ballades/2,op38,ballade,,CC BY-NC-SA 4.0,False,True,,Ballades/2,1587551,
+asap,data/raw/asap/Chopin/Ballades/3/xml_score.musicxml,musicxml,Ballades/3,op47,ballade,,CC BY-NC-SA 4.0,False,True,,Ballades/3,2054937,
+asap,data/raw/asap/Chopin/Ballades/4/xml_score.musicxml,musicxml,Ballades/4,op52,ballade,,CC BY-NC-SA 4.0,False,True,,Ballades/4,2870512,
+asap,data/raw/asap/Chopin/Barcarolle/xml_score.musicxml,musicxml,Barcarolle,op60,barcarolle,,CC BY-NC-SA 4.0,False,True,,Barcarolle,2180666,
+asap,data/raw/asap/Chopin/Berceuse_op_57/xml_score.musicxml,musicxml,Berceuse_op_57,op57,berceuse,,CC BY-NC-SA 4.0,False,True,,Berceuse_op_57,871224,
+asap,data/raw/asap/Chopin/Etudes_op_10/1/xml_score.musicxml,musicxml,Etudes_op_10/1,op10-1,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_10/1,578705,
+asap,data/raw/asap/Chopin/Etudes_op_10/10/xml_score.musicxml,musicxml,Etudes_op_10/10,op10-10,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_10/10,964296,
+asap,data/raw/asap/Chopin/Etudes_op_10/12/xml_score.musicxml,musicxml,Etudes_op_10/12,op10-12,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_10/12,917909,
+asap,data/raw/asap/Chopin/Etudes_op_10/2/xml_score.musicxml,musicxml,Etudes_op_10/2,op10-2,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_10/2,618094,
+asap,data/raw/asap/Chopin/Etudes_op_10/3/xml_score.musicxml,musicxml,Etudes_op_10/3,op10-3,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_10/3,834343,
+asap,data/raw/asap/Chopin/Etudes_op_10/4/xml_score.musicxml,musicxml,Etudes_op_10/4,op10-4,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_10/4,1038444,
+asap,data/raw/asap/Chopin/Etudes_op_10/5/xml_score.musicxml,musicxml,Etudes_op_10/5,op10-5,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_10/5,943527,
+asap,data/raw/asap/Chopin/Etudes_op_10/7/xml_score.musicxml,musicxml,Etudes_op_10/7,op10-7,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_10/7,674718,
+asap,data/raw/asap/Chopin/Etudes_op_10/8/xml_score.musicxml,musicxml,Etudes_op_10/8,op10-8,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_10/8,1025794,
+asap,data/raw/asap/Chopin/Etudes_op_25/1/xml_score.musicxml,musicxml,Etudes_op_25/1,op25-1,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_25/1,1356791,
+asap,data/raw/asap/Chopin/Etudes_op_25/10/xml_score.musicxml,musicxml,Etudes_op_25/10,op25-10,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_25/10,1679641,
+asap,data/raw/asap/Chopin/Etudes_op_25/11/xml_score.musicxml,musicxml,Etudes_op_25/11,op25-11,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_25/11,1727141,
+asap,data/raw/asap/Chopin/Etudes_op_25/12/xml_score.musicxml,musicxml,Etudes_op_25/12,op25-12,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_25/12,1109134,
+asap,data/raw/asap/Chopin/Etudes_op_25/2/xml_score.musicxml,musicxml,Etudes_op_25/2,op25-2,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_25/2,819071,
+asap,data/raw/asap/Chopin/Etudes_op_25/4/xml_score.musicxml,musicxml,Etudes_op_25/4,op25-4,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_25/4,708529,
+asap,data/raw/asap/Chopin/Etudes_op_25/5/xml_score.musicxml,musicxml,Etudes_op_25/5,op25-5,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_25/5,1067010,
+asap,data/raw/asap/Chopin/Etudes_op_25/8/xml_score.musicxml,musicxml,Etudes_op_25/8,op25-8,etude,,CC BY-NC-SA 4.0,False,True,,Etudes_op_25/8,853293,
+asap,data/raw/asap/Chopin/Polonaises/53/xml_score.musicxml,musicxml,Polonaises/53,op53,polonaise,,CC BY-NC-SA 4.0,False,True,,Polonaises/53,2702362,
+asap,data/raw/asap/Chopin/Scherzos/20/xml_score.musicxml,musicxml,Scherzos/20,op20,scherzo,,CC BY-NC-SA 4.0,False,True,,Scherzos/20,2454751,
+asap,data/raw/asap/Chopin/Scherzos/31/xml_score.musicxml,musicxml,Scherzos/31,op31,scherzo,,CC BY-NC-SA 4.0,False,True,,Scherzos/31,3250471,
+asap,data/raw/asap/Chopin/Scherzos/39/xml_score.musicxml,musicxml,Scherzos/39,op39,scherzo,,CC BY-NC-SA 4.0,False,True,,Scherzos/39,2345566,
+asap,data/raw/asap/Chopin/Sonata_2/2nd/xml_score.musicxml,musicxml,Sonata_2/2nd,op35-mvt2,sonata,,CC BY-NC-SA 4.0,False,True,,Sonata_2/2nd,1803548,
+asap,data/raw/asap/Chopin/Sonata_2/3rd/xml_score.musicxml,musicxml,Sonata_2/3rd,op35-mvt3,sonata,,CC BY-NC-SA 4.0,False,True,,Sonata_2/3rd,873250,
+asap,data/raw/asap/Chopin/Sonata_2/4th/xml_score.musicxml,musicxml,Sonata_2/4th,op35-mvt4,sonata,,CC BY-NC-SA 4.0,False,True,,Sonata_2/4th,1035047,
+asap,data/raw/asap/Chopin/Sonata_3/2nd/xml_score.musicxml,musicxml,Sonata_3/2nd,op58-mvt2,sonata,,CC BY-NC-SA 4.0,False,True,,Sonata_3/2nd,706102,
+asap,data/raw/asap/Chopin/Sonata_3/3rd/xml_score.musicxml,musicxml,Sonata_3/3rd,op58-mvt3,sonata,,CC BY-NC-SA 4.0,False,True,,Sonata_3/3rd,1118299,
+asap,data/raw/asap/Chopin/Sonata_3/4th/xml_score.musicxml,musicxml,Sonata_3/4th,op58-mvt4,sonata,,CC BY-NC-SA 4.0,False,True,,Sonata_3/4th,2129924,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Ballade_1.musicxml,musicxml,Ballade_1,op23,ballade,,MuseScore user uploads (unclear),False,True,,Ballade_1,2395952,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Ballade_2.musicxml,musicxml,Ballade_2,op38,ballade,,MuseScore user uploads (unclear),False,True,,Ballade_2,1591017,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Ballade_3.musicxml,musicxml,Ballade_3,op47,ballade,,MuseScore user uploads (unclear),False,True,,Ballade_3,2054937,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Ballade_4.musicxml,musicxml,Ballade_4,op52,ballade,,MuseScore user uploads (unclear),False,True,,Ballade_4,2876291,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Berceuse_op_57.musicxml,musicxml,Berceuse_op_57,op57,berceuse,,MuseScore user uploads (unclear),False,True,,Berceuse_op_57,871229,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_10_1.musicxml,musicxml,Etude_op_10_1,op10-1,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_10_1,578705,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_10_10.musicxml,musicxml,Etude_op_10_10,op10-10,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_10_10,964296,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_10_12.musicxml,musicxml,Etude_op_10_12,op10-12,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_10_12,917908,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_10_2.musicxml,musicxml,Etude_op_10_2,op10-2,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_10_2,618094,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_10_3.musicxml,musicxml,Etude_op_10_3,op10-3,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_10_3,838356,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_10_4.musicxml,musicxml,Etude_op_10_4,op10-4,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_10_4,1038444,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_10_5.musicxml,musicxml,Etude_op_10_5,op10-5,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_10_5,943527,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_10_7.musicxml,musicxml,Etude_op_10_7,op10-7,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_10_7,674718,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_10_8.musicxml,musicxml,Etude_op_10_8,op10-8,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_10_8,1025794,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_25_1.musicxml,musicxml,Etude_op_25_1,op25-1,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_25_1,1356791,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_25_10.musicxml,musicxml,Etude_op_25_10,op25-10,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_25_10,1679641,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_25_11.musicxml,musicxml,Etude_op_25_11,op25-11,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_25_11,1727141,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_25_12.musicxml,musicxml,Etude_op_25_12,op25-12,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_25_12,1109139,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_25_2.musicxml,musicxml,Etude_op_25_2,op25-2,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_25_2,747132,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_25_4.musicxml,musicxml,Etude_op_25_4,op25-4,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_25_4,706125,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_25_5.musicxml,musicxml,Etude_op_25_5,op25-5,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_25_5,1067011,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Etude_op_25_8.musicxml,musicxml,Etude_op_25_8,op25-8,etude,,MuseScore user uploads (unclear),False,True,,Etude_op_25_8,853293,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Polonaises_53.musicxml,musicxml,Polonaises_53,op53,polonaise,,MuseScore user uploads (unclear),False,True,,Polonaises_53,2702368,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Scherzos_20.musicxml,musicxml,Scherzos_20,op20,scherzo,,MuseScore user uploads (unclear),False,True,,Scherzos_20,2676121,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Scherzos_31.musicxml,musicxml,Scherzos_31,op31,scherzo,,MuseScore user uploads (unclear),False,True,,Scherzos_31,3218075,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Sonata_2-1.musicxml,musicxml,Sonata_2-1,op35-mvt1,sonata,,MuseScore user uploads (unclear),False,True,,Sonata_2-1,1886963,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Sonata_2-2.musicxml,musicxml,Sonata_2-2,op35-mvt2,sonata,,MuseScore user uploads (unclear),False,True,,Sonata_2-2,1784125,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Sonata_2-3.musicxml,musicxml,Sonata_2-3,op35-mvt3,sonata,,MuseScore user uploads (unclear),False,True,,Sonata_2-3,829431,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Sonata_2-4.musicxml,musicxml,Sonata_2-4,op35-mvt4,sonata,,MuseScore user uploads (unclear),False,True,,Sonata_2-4,1035047,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Sonata_3-1.musicxml,musicxml,Sonata_3-1,op58-mvt1,sonata,,MuseScore user uploads (unclear),False,True,,Sonata_3-1,2307437,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Sonata_3-2.musicxml,musicxml,Sonata_3-2,op58-mvt2,sonata,,MuseScore user uploads (unclear),False,True,,Sonata_3-2,706102,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Sonata_3-3.musicxml,musicxml,Sonata_3-3,op58-mvt3,sonata,,MuseScore user uploads (unclear),False,True,,Sonata_3-3,1131543,
+macmarg,data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Sonata_3-4.musicxml,musicxml,Sonata_3-4,op58-mvt4,sonata,,MuseScore user uploads (unclear),False,True,,Sonata_3-4,2129924,
+openscore,"data/raw/openscore_lieder/scores/Chopin,_Frédéric/Op.74/1_Życzenie/lc30707789.mxl",mxl,Op.74 1_Życzenie,op74-1,song,,CC0 1.0,True,False,,1_Życzenie,8860,
+openscore,"data/raw/openscore_lieder/scores/Chopin,_Frédéric/Op.74/2_Wiosna/lc30888260.mxl",mxl,Op.74 2_Wiosna,op74-2,song,,CC0 1.0,True,False,,2_Wiosna,13771,
+mutopia,data/raw/mutopia/B130/TroisNouvellesEtudes_Chopin_n1/TroisNouvellesEtudes_Chopin_n1.mid,mid,"Trois Nouvelles Etudes, No. 1 F Minor",b130-1,etude,,Public Domain,True,True,,TroisNouvellesEtudes_Chopin_n1,9890,
+mutopia,data/raw/mutopia/B130/TroisNouvellesEtudes_Chopin_n1/TroisNouvellesEtudes_Chopin_n1.ly,ly,"Trois Nouvelles Etudes, No. 1 F Minor",b130-1,etude,,Public Domain,True,True,,TroisNouvellesEtudes_Chopin_n1,9832,
+mutopia,data/raw/mutopia/O6/Mazurka-Op6-No1/Mazurka-Op6-No1.mid,mid,"Mazurka: Op.6, No.1",op6-1,mazurka,,Creative Commons Attribution 3.0,True,True,,Mazurka-Op6-No1,8359,
+mutopia,data/raw/mutopia/O6/Mazurka-Op6-No1/Mazurka-Op6-No1.ly,ly,"Mazurka: Op.6, No.1",op6-1,mazurka,,Creative Commons Attribution 3.0,True,True,,Mazurka-Op6-No1,18430,
+mutopia,data/raw/mutopia/O9/chopin_nocturne_op9_n2/chopin_nocturne_op9_n2.mid,mid,Nocturne,op9-2,nocturne,,Creative Commons Attribution-ShareAlike 3.0,True,True,,chopin_nocturne_op9_n2,11295,
+mutopia,data/raw/mutopia/O9/chopin_nocturne_op9_n2/chopin_nocturne_op9_n2.ly,ly,Nocturne,op9-2,nocturne,,Creative Commons Attribution-ShareAlike 3.0,True,True,,chopin_nocturne_op9_n2,16266,
+mutopia,data/raw/mutopia/O9/chopin_nocturne_op9_n3/chopin_nocturne_op9_n3.mid,mid,Nocturne No. 3,op9-3,nocturne,,Creative Commons Attribution-ShareAlike 4.0,True,True,,chopin_nocturne_op9_n3,21848,
+mutopia,data/raw/mutopia/O9/chopin_nocturne_op9_n3/chopin_nocturne_op9_n3.ly,ly,Nocturne No. 3,op9-3,nocturne,,Creative Commons Attribution-ShareAlike 4.0,True,True,,chopin_nocturne_op9_n3,29443,
+mutopia,data/raw/mutopia/O9/nocturne_in_b-flat_minor/nocturne_in_b-flat_minor.mid,mid,Nocturne No. 1 in B-flat minor,op9-1,nocturne,,Creative Commons Attribution-ShareAlike 2.5,True,True,,nocturne_in_b-flat_minor,17485,
+mutopia,data/raw/mutopia/O9/nocturne_in_b-flat_minor/nocturne_in_b-flat_minor.ly,ly,Nocturne No. 1 in B-flat minor,op9-1,nocturne,,Creative Commons Attribution-ShareAlike 2.5,True,True,,nocturne_in_b-flat_minor,17660,
+mutopia,data/raw/mutopia/O10/10-02-i/10-02-i.mid,mid,Etüde a-moll,op10-2,etude,,Public Domain,True,True,,10-02-i,12115,
+mutopia,data/raw/mutopia/O10/10-02-i/10-02-i.ly,ly,Etüde a-moll,op10-2,etude,,Public Domain,True,True,,10-02-i,35603,
+mutopia,data/raw/mutopia/O10/chopin-op-10-09-wfi/chopin-op-10-09-wfi.mid,mid,Etüde f-moll,op10-9,etude,,Public Domain,True,True,,chopin-op-10-09-wfi,11093,
+mutopia,data/raw/mutopia/O10/chopin-op-10-09-wfi/chopin-op-10-09-wfi.ly,ly,Etüde f-moll,op10-9,etude,,Public Domain,True,True,,chopin-op-10-09-wfi,36059,
+mutopia,data/raw/mutopia/O10/chp-10-01/chp-10-01.mid,mid,Etüde C-Dur,op10-1,etude,,Public Domain,True,True,,chp-10-01,18677,
+mutopia,data/raw/mutopia/O10/chp-10-01/chp-10-01-lys.zip,ly,Etüde C-Dur,op10-1,etude,,Public Domain,True,True,,chp-10-01-lys,25739,
+mutopia,data/raw/mutopia/O10/chp-10-05/chp-10-05.mid,mid,Etüde Ges-Dur,op10-5,etude,,Public Domain,True,True,,chp-10-05,19185,
+mutopia,data/raw/mutopia/O10/chp-10-05/chp-10-05-lys.zip,ly,Etüde Ges-Dur,op10-5,etude,,Public Domain,True,True,,chp-10-05-lys,27400,
+mutopia,data/raw/mutopia/O10/op-10-12-wfi/op-10-12-wfi.mid,mid,Etüde c-moll,op10-12,etude,,Public Domain,True,True,,op-10-12-wfi,20068,
+mutopia,data/raw/mutopia/O10/op-10-12-wfi/op-10-12-wfi.ly,ly,Etüde c-moll,op10-12,etude,,Public Domain,True,True,,op-10-12-wfi,34041,
+mutopia,data/raw/mutopia/O23/chopin-op23-ballade-1/chopin-op23-ballade-1.mid,mid,Première Ballade,op23,ballade,,Creative Commons Attribution-ShareAlike 4.0,True,True,,chopin-op23-ballade-1,46448,
+mutopia,data/raw/mutopia/O23/chopin-op23-ballade-1/chopin-op23-ballade-1-lys.zip,ly,Première Ballade,op23,ballade,,Creative Commons Attribution-ShareAlike 4.0,True,True,,chopin-op23-ballade-1-lys,35174,
+mutopia,data/raw/mutopia/O25/PS-chopin-25-02/PS-chopin-25-02.mid,mid,Etüde f-moll,op25-2,etude,,Public Domain,True,True,,PS-chopin-25-02,11897,
+mutopia,data/raw/mutopia/O25/PS-chopin-25-02/PS-chopin-25-02-lys.zip,ly,Etüde f-moll,op25-2,etude,,Public Domain,True,True,,PS-chopin-25-02-lys,35622,
+mutopia,data/raw/mutopia/O25/chopin-op-25-01/chopin-op-25-01.mid,mid,Etüde As-Dur,op25-1,etude,,Public Domain,True,True,,chopin-op-25-01,19269,
+mutopia,data/raw/mutopia/O25/chopin-op-25-01/chopin-op-25-01.ly,ly,Etüde As-Dur,op25-1,etude,,Public Domain,True,True,,chopin-op-25-01,40400,
+mutopia,data/raw/mutopia/O27/chopin-nocturne-8/chopin-nocturne-8.mid,mid,Nocturne 8 in Db Major,op27-2,nocturne,,Creative Commons Attribution-ShareAlike 3.0,True,True,,chopin-nocturne-8,15703,
+mutopia,data/raw/mutopia/O27/chopin-nocturne-8/chopin-nocturne-8.ly,ly,Nocturne 8 in Db Major,op27-2,nocturne,,Creative Commons Attribution-ShareAlike 3.0,True,True,,chopin-nocturne-8,28079,
+mutopia,data/raw/mutopia/O28/Chop-28-1/Chop-28-1.mid,mid,"Prelude: Op. 28, No. 1",op28-1,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-1,2876,
+mutopia,data/raw/mutopia/O28/Chop-28-1/Chop-28-1.ly,ly,"Prelude: Op. 28, No. 1",op28-1,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-1,21035,
+mutopia,data/raw/mutopia/O28/Chop-28-2/Chop-28-2.mid,mid,"Prelude: Op. 28, No. 2",op28-2,prelude,,Creative Commons Attribution-ShareAlike 3.0,True,True,,Chop-28-2,3090,
+mutopia,data/raw/mutopia/O28/Chop-28-2/Chop-28-2.ly,ly,"Prelude: Op. 28, No. 2",op28-2,prelude,,Creative Commons Attribution-ShareAlike 3.0,True,True,,Chop-28-2,6470,
+mutopia,data/raw/mutopia/O28/Chop-28-3/Chop-28-3.mid,mid,Prélude 3,op28-3,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-3,5546,
+mutopia,data/raw/mutopia/O28/Chop-28-3/Chop-28-3.ly,ly,Prélude 3,op28-3,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-3,5184,
+mutopia,data/raw/mutopia/O28/Chop-28-4/Chop-28-4.mid,mid,"Prelude: Op. 28, No. 4 ('Suffocation')",op28-4,prelude,,Public Domain,True,True,,Chop-28-4,5444,
+mutopia,data/raw/mutopia/O28/Chop-28-4/Chop-28-4.ly,ly,"Prelude: Op. 28, No. 4 ('Suffocation')",op28-4,prelude,,Public Domain,True,True,,Chop-28-4,9355,
+mutopia,data/raw/mutopia/O28/Chop-28-4a/Chop-28-4a.mid,mid,"Prelude: Op. 28, No. 4 (from Peters source)",op28-4,prelude,,Public Domain,True,True,,Chop-28-4a,7212,
+mutopia,data/raw/mutopia/O28/Chop-28-4a/Chop-28-4a-lys.zip,ly,"Prelude: Op. 28, No. 4 (from Peters source)",op28-4,prelude,,Public Domain,True,True,,Chop-28-4a-lys,11712,
+mutopia,data/raw/mutopia/O28/Chop-28-5/Chop-28-5.mid,mid,Prélude 5,op28-5,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-5,4210,
+mutopia,data/raw/mutopia/O28/Chop-28-5/Chop-28-5.ly,ly,Prélude 5,op28-5,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-5,5966,
+mutopia,data/raw/mutopia/O28/Chop-28-6/Chop-28-6.mid,mid,"Prelude: Op. 28, No. 6",op28-6,prelude,,Public Domain,True,True,,Chop-28-6,4025,
+mutopia,data/raw/mutopia/O28/Chop-28-6/Chop-28-6-lys.zip,ly,"Prelude: Op. 28, No. 6",op28-6,prelude,,Public Domain,True,True,,Chop-28-6-lys,3675,
+mutopia,data/raw/mutopia/O28/Chop-28-7/Chop-28-7.mid,mid,"Prelude: Op. 28, No. 7",op28-7,prelude,,Public Domain,True,True,,Chop-28-7,1759,
+mutopia,data/raw/mutopia/O28/Chop-28-7/Chop-28-7-lys.zip,ly,"Prelude: Op. 28, No. 7",op28-7,prelude,,Public Domain,True,True,,Chop-28-7-lys,3528,
+mutopia,data/raw/mutopia/O28/Chop-28-8/Chop-28-8.mid,mid,Prélude 8,op28-8,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-8,13526,
+mutopia,data/raw/mutopia/O28/Chop-28-8/Chop-28-8.ly,ly,Prélude 8,op28-8,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-8,15012,
+mutopia,data/raw/mutopia/O28/Chop-28-9/Chop-28-9.mid,mid,Prélude 9,op28-9,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-9,3973,
+mutopia,data/raw/mutopia/O28/Chop-28-9/Chop-28-9.ly,ly,Prélude 9,op28-9,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-9,7788,
+mutopia,data/raw/mutopia/O28/Chop-28-10/Chop-28-10.mid,mid,Prélude 10,op28-10,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-10,2930,
+mutopia,data/raw/mutopia/O28/Chop-28-10/Chop-28-10.ly,ly,Prélude 10,op28-10,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-10,7709,
+mutopia,data/raw/mutopia/O28/Chop-28-11/Chop-28-11.mid,mid,Prélude 11,op28-11,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-11,3146,
+mutopia,data/raw/mutopia/O28/Chop-28-11/Chop-28-11.ly,ly,Prélude 11,op28-11,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-11,6325,
+mutopia,data/raw/mutopia/O28/Chop-28-12/Chop-28-12.mid,mid,Prélude 12,op28-12,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-12,11209,
+mutopia,data/raw/mutopia/O28/Chop-28-12/Chop-28-12.ly,ly,Prélude 12,op28-12,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-12,11849,
+mutopia,data/raw/mutopia/O28/Chop-28-13/Chop-28-13.mid,mid,Prélude 13,op28-13,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-13,8217,
+mutopia,data/raw/mutopia/O28/Chop-28-13/Chop-28-13.ly,ly,Prélude 13,op28-13,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-13,10000,
+mutopia,data/raw/mutopia/O28/Chop-28-14/Chop-28-14.mid,mid,Prélude 14,op28-14,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-14,3910,
+mutopia,data/raw/mutopia/O28/Chop-28-14/Chop-28-14.ly,ly,Prélude 14,op28-14,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-14,4768,
+mutopia,data/raw/mutopia/O28/Chop-28-15/Chop-28-15.mid,mid,"Prelude: Op. 28, No. 15",op28-15,prelude,,Public Domain,True,True,,Chop-28-15,14195,
+mutopia,data/raw/mutopia/O28/Chop-28-15/Chop-28-15-lys.zip,ly,"Prelude: Op. 28, No. 15",op28-15,prelude,,Public Domain,True,True,,Chop-28-15-lys,8464,
+mutopia,data/raw/mutopia/O28/Chop-28-16/Chop-28-16.mid,mid,Prélude 16,op28-16,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-16,11366,
+mutopia,data/raw/mutopia/O28/Chop-28-16/Chop-28-16.ly,ly,Prélude 16,op28-16,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-16,10642,
+mutopia,data/raw/mutopia/O28/Chop-28-17/Chop-28-17.mid,mid,Prélude 17,op28-17,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-17,21148,
+mutopia,data/raw/mutopia/O28/Chop-28-17/Chop-28-17-lys.zip,ly,Prélude 17,op28-17,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-17-lys,5939,
+mutopia,data/raw/mutopia/O28/Chop-28-18/Chop-28-18.mid,mid,Prélude 18,op28-18,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-18,5152,
+mutopia,data/raw/mutopia/O28/Chop-28-18/Chop-28-18.ly,ly,Prélude 18,op28-18,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-18,7911,
+mutopia,data/raw/mutopia/O28/Chop-28-19/Chop-28-19.mid,mid,Prélude 19,op28-19,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-19,13312,
+mutopia,data/raw/mutopia/O28/Chop-28-19/Chop-28-19.ly,ly,Prélude 19,op28-19,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-19,13871,
+mutopia,data/raw/mutopia/O28/Chop-28-20/Chop-28-20.mid,mid,"Prelude: Op. 28, No. 20",op28-20,prelude,,Public Domain,True,True,,Chop-28-20,2637,
+mutopia,data/raw/mutopia/O28/Chop-28-20/Chop-28-20.ly,ly,"Prelude: Op. 28, No. 20",op28-20,prelude,,Public Domain,True,True,,Chop-28-20,7474,
+mutopia,data/raw/mutopia/O28/Chop-28-21/Chop-28-21.mid,mid,Prélude 21,op28-21,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-21,8104,
+mutopia,data/raw/mutopia/O28/Chop-28-21/Chop-28-21.ly,ly,Prélude 21,op28-21,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-21,11087,
+mutopia,data/raw/mutopia/O28/Chop-28-22/Chop-28-22.mid,mid,Prélude 22,op28-22,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-22,5972,
+mutopia,data/raw/mutopia/O28/Chop-28-22/Chop-28-22.ly,ly,Prélude 22,op28-22,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-22,13050,
+mutopia,data/raw/mutopia/O28/Chop-28-23/Chop-28-23.mid,mid,Prélude 23,op28-23,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-23,5152,
+mutopia,data/raw/mutopia/O28/Chop-28-23/Chop-28-23.ly,ly,Prélude 23,op28-23,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-23,7767,
+mutopia,data/raw/mutopia/O28/Chop-28-24/Chop-28-24.mid,mid,Prélude 24,op28-24,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-24,13012,
+mutopia,data/raw/mutopia/O28/Chop-28-24/Chop-28-24.ly,ly,Prélude 24,op28-24,prelude,,Creative Commons Attribution-ShareAlike 4.0,True,True,,Chop-28-24,12511,
+mutopia,data/raw/mutopia/O33/Mazurka-Op33-No1/Mazurka-Op33-No1.mid,mid,"Mazurka: Op.33, No.1",op33-1,mazurka,,Creative Commons Attribution 3.0,True,True,,Mazurka-Op33-No1,4542,
+mutopia,data/raw/mutopia/O33/Mazurka-Op33-No1/Mazurka-Op33-No1.ly,ly,"Mazurka: Op.33, No.1",op33-1,mazurka,,Creative Commons Attribution 3.0,True,True,,Mazurka-Op33-No1,11540,
+mutopia,data/raw/mutopia/O35/chp-op-35-4-scholz-fi/chp-op-35-4-scholz-fi.mid,mid,Sonate 2 b-moll,op35,sonata,,Public Domain,True,True,complete-multi-movement,chp-op-35-4-scholz-fi,16436,
+mutopia,data/raw/mutopia/O35/chp-op-35-4-scholz-fi/chp-op-35-4-scholz-fi-lys.zip,ly,Sonate 2 b-moll,op35,sonata,,Public Domain,True,True,complete-multi-movement,chp-op-35-4-scholz-fi-lys,11569,
+mutopia,data/raw/mutopia/O45/chopin_prelude_op45/chopin_prelude_op45.mid,mid,Prelude,op45,prelude,,Public Domain,True,True,,chopin_prelude_op45,11951,
+mutopia,data/raw/mutopia/O45/chopin_prelude_op45/chopin_prelude_op45.ly,ly,Prelude,op45,prelude,,Public Domain,True,True,,chopin_prelude_op45,23768,
+mutopia,data/raw/mutopia/O52/ballade-4/ballade-4.mid,mid,Ballade number 4,op52,ballade,,Public Domain,True,True,,ballade-4,51144,
+mutopia,data/raw/mutopia/O52/ballade-4/ballade-4-lys.zip,ly,Ballade number 4,op52,ballade,,Public Domain,True,True,,ballade-4-lys,18951,
+mutopia,data/raw/mutopia/O64/chopin_valse_op64_no1/chopin_valse_op64_no1.mid,mid,"Valse Op. 64, No. 1 ('Minute Waltz')",op64-1,waltz,,Public Domain,True,True,,chopin_valse_op64_no1,13086,
+mutopia,data/raw/mutopia/O64/chopin_valse_op64_no1/chopin_valse_op64_no1-lys.zip,ly,"Valse Op. 64, No. 1 ('Minute Waltz')",op64-1,waltz,,Public Domain,True,True,,chopin_valse_op64_no1-lys,7967,
+mutopia,data/raw/mutopia/O66/chopin_fantaisie-impromptu/chopin_fantaisie-impromptu.mid,mid,Fantaisie-Impromptu,op66,impromptu,,Public Domain,True,True,,chopin_fantaisie-impromptu,30982,
+mutopia,data/raw/mutopia/O66/chopin_fantaisie-impromptu/chopin_fantaisie-impromptu.ly,ly,Fantaisie-Impromptu,op66,impromptu,,Public Domain,True,True,,chopin_fantaisie-impromptu,15866,
+mutopia,data/raw/mutopia/O69/w10-h-moll-cfi/w10-h-moll-cfi.mid,mid,Walzer h-moll,op69-2,waltz,,Public Domain,True,True,,w10-h-moll-cfi,16038,
+mutopia,data/raw/mutopia/O69/w10-h-moll-cfi/w10-h-moll-cfi.ly,ly,Walzer h-moll,op69-2,waltz,,Public Domain,True,True,,w10-h-moll-cfi,37664,
+mutopia,data/raw/mutopia/O72/nocturne_in_e_minor/nocturne_in_e_minor.mid,mid,Nocturne No. 19 in E minor,op72-1,nocturne,,Creative Commons Attribution-ShareAlike 4.0,True,True,,nocturne_in_e_minor,11541,
+mutopia,data/raw/mutopia/O72/nocturne_in_e_minor/nocturne_in_e_minor.ly,ly,Nocturne No. 19 in E minor,op72-1,nocturne,,Creative Commons Attribution-ShareAlike 4.0,True,True,,nocturne_in_e_minor,13800,
+pdmx,data/raw/pdmx/mxl/1/35/QmboZUNP7P2hZiMEmc5EM39yq1cC1y7gjx3vPjC9gMx2Gf.mxl,mxl,Casta diva,,other,,cc-zero (PDMX),True,False,arrangement-or-complete,QmboZUNP7P2hZiMEmc5EM39yq1cC1y7gjx3vPjC9gMx2Gf,767,4.7
+pdmx,data/raw/pdmx/mxl/1/3/Qmb4mZdUo5xKRvq6GdCM9c3WRqi5txGt6CjzeyNRsfDXHh.mxl,mxl,Nocturne (F.Chopin Op.9. No.1),op9-1,nocturne,,cc-zero (PDMX),True,True,,Qmb4mZdUo5xKRvq6GdCM9c3WRqi5txGt6CjzeyNRsfDXHh,1781,4.62
+pdmx,data/raw/pdmx/mxl/1/3/Qmb4Y5GJS7bNthovYyMzBp1Upktw1Qs89K74zHpBdReXsL.mxl,mxl,Funeral March,op72-2,march,,cc-zero (PDMX),True,True,,Qmb4Y5GJS7bNthovYyMzBp1Upktw1Qs89K74zHpBdReXsL,321,4.85
+pdmx,data/raw/pdmx/mxl/1/6/Qmb7VEw4RqMqTBimwbkhF83eS2RajgZjhSQVrdBLFfAhKj.mxl,mxl,The Minute Waltz Op. 64 No. 1 - Chopin,op64-1,waltz,,cc-zero (PDMX),True,True,,Qmb7VEw4RqMqTBimwbkhF83eS2RajgZjhSQVrdBLFfAhKj,1453,4.71
+pdmx,data/raw/pdmx/mxl/1/6/Qmb7eA2wqqPFTiD6qiUz9J1V1N5R92KcHGHk7rfRXSE5h8.mxl,mxl,Chopin Piano Concerto No.1 in E Minor Op.11 II.Romanze Larghetto,op11-mvt1,concerto,,cc-zero (PDMX),False,False,,Qmb7eA2wqqPFTiD6qiUz9J1V1N5R92KcHGHk7rfRXSE5h8,4212,4.5
+pdmx,data/raw/pdmx/mxl/1/23/QmbhMmMyNWBy78m64CWtuHfjNWA858UCUxf8AeZBpVHXRh.mxl,mxl,Prélude No. 4 in E Minor Op. 28 Frédéric Chopin,op28-4,prelude,,cc-zero (PDMX),False,True,,QmbhMmMyNWBy78m64CWtuHfjNWA858UCUxf8AeZBpVHXRh,605,4.79
+pdmx,data/raw/pdmx/mxl/1/23/Qmbh8CprrpkFTWxkFaQPoHgnxbArKmzZm8Nf132svHijeR.mxl,mxl,Waltz No. 17 in E flat major B.46 - Frédéric Chopin - 1829-1830,b46,waltz,,cc-zero (PDMX),False,True,,Qmbh8CprrpkFTWxkFaQPoHgnxbArKmzZm8Nf132svHijeR,1664,4.69
+pdmx,data/raw/pdmx/mxl/1/52/QmbxABDp7E4R3Z3dtdRsvBz6G3YAZmghkLKdVa2Sw45eKr.mxl,mxl,Ballade No.4 (F.Chopin Op.52),op52,ballade,,cc-zero (PDMX),True,True,,QmbxABDp7E4R3Z3dtdRsvBz6G3YAZmghkLKdVa2Sw45eKr,6322,4.84
+pdmx,data/raw/pdmx/mxl/1/47/QmbUWbruCB3BcMgUVZy8ywncy5JqTF36QavGHyjfYaogdM.mxl,mxl,Nocturne in C Minor posth. - Urtext Edition - Chopin - c.1837,b108,nocturne,,cc-zero (PDMX),False,True,,QmbUWbruCB3BcMgUVZy8ywncy5JqTF36QavGHyjfYaogdM,836,0.0
+pdmx,data/raw/pdmx/mxl/1/41/QmbRBFdyY2xHRESAGizhUSmpV98cKPrj1GrLt3bkAoMk9U.mxl,mxl,Valse Op.69 Nr.2,op69-2,waltz,,cc-zero (PDMX),False,True,,QmbRBFdyY2xHRESAGizhUSmpV98cKPrj1GrLt3bkAoMk9U,1631,4.85
+pdmx,data/raw/pdmx/mxl/1/14/QmbCcVno3eFsJuRY2w1EGxk9cV6uMqQBGe5P7Ltxn6QbEa.mxl,mxl,Frédéric Chopin: Prelude in B major Op.28 No.11,op28-11,prelude,,cc-zero (PDMX),True,True,,QmbCcVno3eFsJuRY2w1EGxk9cV6uMqQBGe5P7Ltxn6QbEa,321,0.0
+pdmx,data/raw/pdmx/mxl/1/53/QmbX3UJ73xNAvhiXjT5hPsfwZbuLRrfzh1mtRCrTHN1spG.mxl,mxl,Mazurkas Op.7 - Frédéric Chopin,,mazurka,,cc-zero (PDMX),True,True,,QmbX3UJ73xNAvhiXjT5hPsfwZbuLRrfzh1mtRCrTHN1spG,1233,4.85
+pdmx,data/raw/pdmx/mxl/2/30/QmcLD5nSpk46FHRpSgh3cnPnKGWqJnARZ9si9ZHMUSrkvT.mxl,mxl,Valse Op 64 No 2,op64-2,waltz,,cc-zero (PDMX),True,True,,QmcLD5nSpk46FHRpSgh3cnPnKGWqJnARZ9si9ZHMUSrkvT,1843,4.77
+pdmx,data/raw/pdmx/mxl/2/44/Qmcts7FEQamQMHpYWF51x1VnhQ8r4Hoy8sR1uTFU3UVYAh.mxl,mxl,Polonaise In G Minor,,polonaise,,cc-zero (PDMX),True,True,,Qmcts7FEQamQMHpYWF51x1VnhQ8r4Hoy8sR1uTFU3UVYAh,1378,0.0
+pdmx,data/raw/pdmx/mxl/2/46/QmcutkSuMS5fQJNTLD3ovRQ67pA2oFit6B4PKTtM9vZDX3.mxl,mxl,Tristesse prelude. Chopin arr. guitar solo G. Dempsey,op10-3,prelude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmcutkSuMS5fQJNTLD3ovRQ67pA2oFit6B4PKTtM9vZDX3,1236,4.58
+pdmx,data/raw/pdmx/mxl/2/13/QmccyTuSVcX3X4QAgMqXVEhXdkGEfEebqXMQpFXYFxqqKk.mxl,mxl,Frédéric Chopin: Prelude in C minor Op.28 No.20,op28-20,prelude,,cc-zero (PDMX),True,True,,QmccyTuSVcX3X4QAgMqXVEhXdkGEfEebqXMQpFXYFxqqKk,286,4.87
+pdmx,data/raw/pdmx/mxl/2/10/QmcAuHtH8ziExxeraVL8tdn5QbDxxoXxng8uKafN9sQrRo.mxl,mxl,Polonaise-Fantasie (F.Chopin Op.61),op61,polonaise,,cc-zero (PDMX),True,True,,QmcAuHtH8ziExxeraVL8tdn5QbDxxoXxng8uKafN9sQrRo,6968,4.86
+pdmx,data/raw/pdmx/mxl/2/24/QmcHP5m4ud9qRBgocUHHsm4TQqRNuHQedwi34cUUAhGSPP.mxl,mxl,Happy Birthday,op23,ballade,,cc-zero (PDMX),True,True,,QmcHP5m4ud9qRBgocUHHsm4TQqRNuHQedwi34cUUAhGSPP,2223,0.0
+pdmx,data/raw/pdmx/mxl/2/55/QmcYEmVC3PYnNyhqesQsTC6mNkwPGjBexsP9xDBg4pU3fW.mxl,mxl,Wolff Hommage A Chopin,,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmcYEmVC3PYnNyhqesQsTC6mNkwPGjBexsP9xDBg4pU3fW,1284,0.0
+pdmx,data/raw/pdmx/mxl/2/55/QmcYXSxYsj8B4kgJX5X7TayL9pXY4fcYNsY4HcQ4pxyD72.mxl,mxl,Mazurka Op.68 No.4 - Chopin - posth.,op68-4,mazurka,,cc-zero (PDMX),False,True,,QmcYXSxYsj8B4kgJX5X7TayL9pXY4fcYNsY4HcQ4pxyD72,674,4.9
+pdmx,data/raw/pdmx/mxl/2/55/QmcYxasH7fxcQvYNuNBjjKor8TGj2VsZFpTfqmfH8JFPYq.mxl,mxl,Fantaisie Impromptu in C Minor - Chopin,op66,impromptu,,cc-zero (PDMX),True,False,,QmcYxasH7fxcQvYNuNBjjKor8TGj2VsZFpTfqmfH8JFPYq,1802,0.0
+pdmx,data/raw/pdmx/mxl/2/31/QmcmmxQz5sW6PLXgUs75A1AuzifsWKwA77C9JykwLcZYyj.mxl,mxl,Waltz Op. 69 No. 2 - Urtext Edition - Frédéric Chopin,op69-2,waltz,,cc-zero (PDMX),False,True,,QmcmmxQz5sW6PLXgUs75A1AuzifsWKwA77C9JykwLcZYyj,1918,4.72
+pdmx,data/raw/pdmx/mxl/2/47/QmcU1jyQdXPE27B47VMzYae71Jm6JBgy9g48tqgt6uShFn.mxl,mxl,Valse en la mineur - Flute solo - Chopin,b150,waltz,,cc-zero (PDMX),False,False,arrangement-or-complete,QmcU1jyQdXPE27B47VMzYae71Jm6JBgy9g48tqgt6uShFn,392,4.77
+pdmx,data/raw/pdmx/mxl/2/17/QmcepMidRgva8Yr2wZJvT91C5g4vgezDW4WJbBrfC55gdd.mxl,mxl,Frédéric Chopin: Prelude in B-flat major Op.28 No.21,op28-21,prelude,,cc-zero (PDMX),True,True,,QmcepMidRgva8Yr2wZJvT91C5g4vgezDW4WJbBrfC55gdd,888,4.88
+pdmx,data/raw/pdmx/mxl/2/39/QmcQoygH7hjNEjjC1zEwfc6AZm9tAGMrb2wbxLiCphymsP.mxl,mxl,Frédéric Chopin: Prelude in B-flat minor Op.28 No.16,op28-16,prelude,,cc-zero (PDMX),True,True,,QmcQoygH7hjNEjjC1zEwfc6AZm9tAGMrb2wbxLiCphymsP,1199,4.93
+pdmx,data/raw/pdmx/mxl/2/21/QmcgjQVzWTS3bA51emSjoVANNB8B6uCZ6mQMA5qG7jbKWD.mxl,mxl,Frédéric Chopin: Étude in A minor Op.25 No.11 Winter Wind,op25-11,etude,,cc-zero (PDMX),True,True,,QmcgjQVzWTS3bA51emSjoVANNB8B6uCZ6mQMA5qG7jbKWD,3181,4.98
+pdmx,data/raw/pdmx/mxl/2/45/QmcT4XJRRw11e565vDSkAVYY4UcJ3QN3h7oATBeXXASwG5.mxl,mxl,Chopin Prélude Op 28 No 4,op28-4,prelude,,publicdomain (PDMX),True,True,,QmcT4XJRRw11e565vDSkAVYY4UcJ3QN3h7oATBeXXASwG5,606,0.0
+pdmx,data/raw/pdmx/mxl/2/49/QmcVfnCm9pkyvx48GZQACf4CYJB46RkFjVNP6SEj4PNyUT.mxl,mxl,Mazurka in C (op.33 No.3) to be read not played,op33-3,mazurka,,cc-zero (PDMX),True,True,,QmcVfnCm9pkyvx48GZQACf4CYJB46RkFjVNP6SEj4PNyUT,554,0.0
+pdmx,data/raw/pdmx/mxl/2/12/QmcBaSHudKKowgpZpEpf57baYWkcGmQFuRSJwNsvjMZdEv.mxl,mxl,Chopin - Prélude opus 18 No 15,,prelude,,cc-zero (PDMX),True,True,,QmcBaSHudKKowgpZpEpf57baYWkcGmQFuRSJwNsvjMZdEv,1602,4.87
+pdmx,data/raw/pdmx/mxl/14/48/QmWvkp1mCnkVA4o9JnFBMjEJfrqnwLiib8mpq2ZvWYsCdu.mxl,mxl,Chopin's most copied tune? Moderato Cantabile from Fantasie Impromptu.,op66,impromptu,,cc-zero (PDMX),True,False,arrangement-or-complete,QmWvkp1mCnkVA4o9JnFBMjEJfrqnwLiib8mpq2ZvWYsCdu,502,0.0
+pdmx,data/raw/pdmx/mxl/14/48/QmWvLCpMM1Lje5Rsap3DUms2tbeqCG8cVsxHwKFC3hrsCw.mxl,mxl,Chopin Nocturne in E Minor Op. 72 No. 1,op72-1,nocturne,,cc-zero (PDMX),True,True,,QmWvLCpMM1Lje5Rsap3DUms2tbeqCG8cVsxHwKFC3hrsCw,1123,4.66
+pdmx,data/raw/pdmx/mxl/14/38/QmWqwAqr8yGcvHzHU6tyLhF2YL6551xx84brEx7uYoK4Z7.mxl,mxl,Waltz in B minor,op69-2,waltz,,cc-zero (PDMX),True,True,,QmWqwAqr8yGcvHzHU6tyLhF2YL6551xx84brEx7uYoK4Z7,1980,4.92
+pdmx,data/raw/pdmx/mxl/14/3/QmW4wY8pYo4Bh7pSLjiXUpRQu9URm1dZSRZ47v4ZmHdRyd.mxl,mxl,Chopin's Ballade No. 1 in G minor,op23,ballade,,cc-zero (PDMX),True,True,,QmW4wY8pYo4Bh7pSLjiXUpRQu9URm1dZSRZ47v4ZmHdRyd,5232,0.0
+pdmx,data/raw/pdmx/mxl/14/24/QmWHJJfQQkrDfgLtMKB9pKXoXCEUb2sBUm8oWi9Hwu4qCm.mxl,mxl,Chopin - Valse op 64 n2 pour Big Band,op64-2,waltz,,cc-zero (PDMX),True,False,arrangement-or-complete,QmWHJJfQQkrDfgLtMKB9pKXoXCEUb2sBUm8oWi9Hwu4qCm,6753,4.24
+pdmx,data/raw/pdmx/mxl/14/54/QmWyGBSGHTxWHLiWdg7xd89cb68bEkdDKyNVmRfjxxWcqg.mxl,mxl,Chopin prelude,,prelude,,cc-zero (PDMX),True,False,,QmWyGBSGHTxWHLiWdg7xd89cb68bEkdDKyNVmRfjxxWcqg,263,0.0
+pdmx,data/raw/pdmx/mxl/14/55/QmWYkgTutTBAvDcTTabyYXHEPWc9xQ47dBpiXoH5afCJPF.mxl,mxl,Chopin Piano Concerto No.1 in E Minor Op.11 I.Allegro Maestoso,op11-mvt1,concerto,,cc-zero (PDMX),False,False,,QmWYkgTutTBAvDcTTabyYXHEPWc9xQ47dBpiXoH5afCJPF,17055,4.89
+pdmx,data/raw/pdmx/mxl/14/36/QmWpsxDR8P2YWkiX8GBFK9nXrnhR9QE8T5mAuXZpymQoMi.mxl,mxl,Chopin Piano Concerto No.1 in E Minor Op.11 III.Rondo Vivace,op11-mvt1,rondo,,cc-zero (PDMX),False,False,,QmWpsxDR8P2YWkiX8GBFK9nXrnhR9QE8T5mAuXZpymQoMi,13381,4.61
+pdmx,data/raw/pdmx/mxl/14/31/QmWmMyfKw9NUYiYJwTqCDkj9S7UtSGsjtKTHWs4dmPBkZ7.mxl,mxl,Frédéric Chopin: Prelude in F-sharp major Op.28 No.13,op28-13,prelude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmWmMyfKw9NUYiYJwTqCDkj9S7UtSGsjtKTHWs4dmPBkZ7,932,4.71
+pdmx,data/raw/pdmx/mxl/14/47/QmWU7Smb3Gvm4qeRGsiHiyC4khGPpnavU8LbDLHNgJLfWb.mxl,mxl,Chopin concerto e minor (only part of),,concerto,,cc-zero (PDMX),True,False,arrangement-or-complete,QmWU7Smb3Gvm4qeRGsiHiyC4khGPpnavU8LbDLHNgJLfWb,1007,0.0
+pdmx,data/raw/pdmx/mxl/14/16/QmWD5Ak7VTNVzgRfbFqQ1HphGo93zhyPWFuTzXtaSJ4DTA.mxl,mxl,F. Chopin Polonaise in A-flat major Op. 53. Heroic,op53,polonaise,,cc-zero (PDMX),True,True,,QmWD5Ak7VTNVzgRfbFqQ1HphGo93zhyPWFuTzXtaSJ4DTA,5935,4.78
+pdmx,data/raw/pdmx/mxl/14/57/QmWZweV4k6AwwCvGXgqWUVJS5wENWfn7SDFPELFhm5e2fg.mxl,mxl,Fantasie Impromptu for Guitalele,op66,impromptu,,cc-zero (PDMX),False,True,,QmWZweV4k6AwwCvGXgqWUVJS5wENWfn7SDFPELFhm5e2fg,510,4.87
+pdmx,data/raw/pdmx/mxl/14/57/QmWZup6ktoRQb3rZCBgY3StrCXq43SshF2QLekRb6SquRs.mxl,mxl,Marche funèbre,op72-2,march,,publicdomain (PDMX),True,True,,QmWZup6ktoRQb3rZCBgY3StrCXq43SshF2QLekRb6SquRs,1461,4.55
+pdmx,data/raw/pdmx/mxl/14/56/QmWzdYRuqYAjtEC5D79a6Dj9KM4Lu3A5YY6Br536XH7S6n.mxl,mxl,Prlude No. 4 in E Minor Op. 28 - Frdric Chopin,op28-4,prelude,,cc-zero (PDMX),False,True,,QmWzdYRuqYAjtEC5D79a6Dj9KM4Lu3A5YY6Br536XH7S6n,605,4.66
+pdmx,data/raw/pdmx/mxl/14/53/QmWXK2X8Dvr5JJ7EM71gc2KwAte8wKRLDCWDD3jTD3NGRq.mxl,mxl,Étude Opus 25 No. 11 Winter Wind in A Minor (a.k.a. Winter Wind),op25-11,etude,,cc-zero (PDMX),False,True,,QmWXK2X8Dvr5JJ7EM71gc2KwAte8wKRLDCWDD3jTD3NGRq,3333,0.0
+pdmx,data/raw/pdmx/mxl/7/32/QmPMz5JDxxaTcP1niToyM4tWFv48S9KV4RdvZa32uGdV1A.mxl,mxl,Frédéric Chopin - Prélude n4 Opus 28 en Mi mineur 'Suffocation',op28-4,prelude,,cc-zero (PDMX),True,True,,QmPMz5JDxxaTcP1niToyM4tWFv48S9KV4RdvZa32uGdV1A,243,4.52
+pdmx,data/raw/pdmx/mxl/7/10/QmPAPGhqRi4DUH6zVttdyuRoTRH7wxzVHRfdtNCVZxfZuA.mxl,mxl,Chopin - Piano Sonata 2 in Bb Minor,op35-mvt2,sonata,,cc-zero (PDMX),True,True,,QmPAPGhqRi4DUH6zVttdyuRoTRH7wxzVHRfdtNCVZxfZuA,14465,4.77
+pdmx,data/raw/pdmx/mxl/7/48/QmPvZwxjZPYnHfdKGZMXBTBdUXnSTg4WhcXgyMx8tPFaPH.mxl,mxl,Waltz in B-flat Major,b46,waltz,,cc-zero (PDMX),False,True,,QmPvZwxjZPYnHfdKGZMXBTBdUXnSTg4WhcXgyMx8tPFaPH,990,0.0
+pdmx,data/raw/pdmx/mxl/7/37/QmPPHKfYExDkGTj8mGtNVP2Vd4xFVsCa6T1PELUjHR9MbF.mxl,mxl,Chopin wannabe,,other,,cc-zero (PDMX),True,False,arrangement-or-complete,QmPPHKfYExDkGTj8mGtNVP2Vd4xFVsCa6T1PELUjHR9MbF,767,0.0
+pdmx,data/raw/pdmx/mxl/7/15/QmPdqsxuBprBRUSz3igmkhup8qYB6xu9pRHvC3EFtcqj18.mxl,mxl,Chopin Douze Etudes Op 25 VII,,etude,,cc-zero (PDMX),True,True,,QmPdqsxuBprBRUSz3igmkhup8qYB6xu9pRHvC3EFtcqj18,1582,0.0
+pdmx,data/raw/pdmx/mxl/7/54/QmPy4hMrAEkCY9X6LaR7EKn4PhhccY5Va2XchRnTEGQpc3.mxl,mxl,Polonaise Heroic in A flat Major,op53,polonaise,,cc-zero (PDMX),True,True,,QmPy4hMrAEkCY9X6LaR7EKn4PhhccY5Va2XchRnTEGQpc3,6084,4.74
+pdmx,data/raw/pdmx/mxl/7/55/QmPYz499tmENyjq6sXyZx7PU85D1xYW13RrNkLLKY2YMpC.mxl,mxl,Tarantelle op 43,op43,tarantella,,cc-zero (PDMX),False,True,,QmPYz499tmENyjq6sXyZx7PU85D1xYW13RrNkLLKY2YMpC,3286,4.88
+pdmx,data/raw/pdmx/mxl/7/36/QmPp4TNCrGtv6FsgCZu87n5ksAzY9oXWXWn78FB4NBm2e6.mxl,mxl,Warschauer Mazurka,,mazurka,,cc-zero (PDMX),True,True,,QmPp4TNCrGtv6FsgCZu87n5ksAzY9oXWXWn78FB4NBm2e6,118,4.77
+pdmx,data/raw/pdmx/mxl/7/47/QmPUpVGDWkXCaAiMJQs2RKKuKUHprSsCskraxNitC3Ut8w.mxl,mxl,Waltz In A Minor Chopin,b150,waltz,,cc-zero (PDMX),True,False,,QmPUpVGDWkXCaAiMJQs2RKKuKUHprSsCskraxNitC3Ut8w,920,0.0
+pdmx,data/raw/pdmx/mxl/7/47/QmPUyKD5Kmw2KAExu3bqXJCffS3UUaPtU1erBRwJZyaRAT.mxl,mxl,Frédéric Chopin: Prelude in F major Op.28 No.23,op28-23,prelude,,cc-zero (PDMX),True,True,,QmPUyKD5Kmw2KAExu3bqXJCffS3UUaPtU1erBRwJZyaRAT,509,4.88
+pdmx,data/raw/pdmx/mxl/7/39/QmPQGNCCTh9ew7qxFnVyM6QTH5i7NVxhTeiwLMzuBgma77.mxl,mxl,Mazurka in B minor Op.33 No.4 Chopin,op33-4,mazurka,,cc-zero (PDMX),True,True,,QmPQGNCCTh9ew7qxFnVyM6QTH5i7NVxhTeiwLMzuBgma77,2085,4.79
+pdmx,data/raw/pdmx/mxl/7/21/QmPgFprxSsW4RuKEDB5rHrHEigDSxRft3HjDiHVnEARFEL.mxl,mxl,F. Chopin - Mazurka in C Minor Op. 30: No. 1,op30-1,mazurka,,cc-zero (PDMX),True,True,,QmPgFprxSsW4RuKEDB5rHrHEigDSxRft3HjDiHVnEARFEL,587,4.74
+pdmx,data/raw/pdmx/mxl/3/30/QmdLc2evqhNAmuyUBAVJMLDiaCgJ3SoyXv6yvkd1wC7JPd.mxl,mxl,Chopin - Nocturne Op. 9 No. 2,op9-2,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmdLc2evqhNAmuyUBAVJMLDiaCgJ3SoyXv6yvkd1wC7JPd,1325,4.87
+pdmx,data/raw/pdmx/mxl/3/5/Qmd67WvFZb7WTWP7zGHcQ3mCJLZEUoiMkqMtvPG8LuMN19.mxl,mxl,Chopin Ballad No. 3 (Piano solo),op47,ballade,,cc-zero (PDMX),True,True,,Qmd67WvFZb7WTWP7zGHcQ3mCJLZEUoiMkqMtvPG8LuMN19,4734,4.98
+pdmx,data/raw/pdmx/mxl/3/29/QmdKexEC1RtbrJmgpxrcWmFau7mp4q3EqCBHfB7KRVfNH9.mxl,mxl,Waltz A Minor (W/Live Recording) Opus Posth. B. 150 - F.F. Chopin,b150,waltz,,cc-zero (PDMX),True,True,,QmdKexEC1RtbrJmgpxrcWmFau7mp4q3EqCBHfB7KRVfNH9,920,4.9
+pdmx,data/raw/pdmx/mxl/3/46/Qmdue6NobHzozLzUbzDdzSZ6Wzqic4hxGHbRbMctzUQdDs.mxl,mxl,Frédéric Chopin: Étude in G-flat major Op.10 No.5 Black Keys,op10-5,etude,,cc-zero (PDMX),True,True,,Qmdue6NobHzozLzUbzDdzSZ6Wzqic4hxGHbRbMctzUQdDs,1629,4.74
+pdmx,data/raw/pdmx/mxl/3/4/Qmd5ipEVB79GcLu47C1xmjg69dBwXjffA4YPFCe3oHLKyc.mxl,mxl,Nocturne No. 2 Opus 9 (Chopin),op9-2,nocturne,,publicdomain (PDMX),True,True,,Qmd5ipEVB79GcLu47C1xmjg69dBwXjffA4YPFCe3oHLKyc,1255,4.83
+pdmx,data/raw/pdmx/mxl/3/35/Qmdo3XrYCTRwohLp6qGm3aLYYhVvcFH2bMmCyDEpiPE8Qc.mxl,mxl,Piano Sonata No.3 (F.Chopin Op.58),op58-mvt3,sonata,,cc-zero (PDMX),True,True,,Qmdo3XrYCTRwohLp6qGm3aLYYhVvcFH2bMmCyDEpiPE8Qc,16132,4.79
+pdmx,data/raw/pdmx/mxl/3/48/QmdvfLtMw5JcHQYoQDkRq3wF239CYVJgxFnCAzn5LrCu86.mxl,mxl,sonata collaboration with Frederic Chopin unfinished,,sonata,,cc-zero (PDMX),True,False,arrangement-or-complete,QmdvfLtMw5JcHQYoQDkRq3wF239CYVJgxFnCAzn5LrCu86,299,0.0
+pdmx,data/raw/pdmx/mxl/3/37/QmdPjReRn2xf8pU9pyEGDf2k3VqmV7jaQEDAxo2E5rAzKD.mxl,mxl,12 ÉTUDES OP 10 NO 4,op10-4,etude,,cc-zero (PDMX),True,True,,QmdPjReRn2xf8pU9pyEGDf2k3VqmV7jaQEDAxo2E5rAzKD,2253,4.87
+pdmx,data/raw/pdmx/mxl/3/6/Qmd7aoydXtcdzS1BHfk7sja3vTs2YavknzLWgcbkXDBxkt.mxl,mxl,Chopin Mazurka Op.Posth.68 No. 4 in F minor,,mazurka,,cc-zero (PDMX),True,False,,Qmd7aoydXtcdzS1BHfk7sja3vTs2YavknzLWgcbkXDBxkt,1713,0.0
+pdmx,data/raw/pdmx/mxl/3/24/QmdHbV5ya1MwSJnJNdSXw4UmKNU4JjtrBpSiFKMRS4F3rc.mxl,mxl,Prélude in C Minor Opus 28 No. 20,op28-20,prelude,,cc-zero (PDMX),True,True,,QmdHbV5ya1MwSJnJNdSXw4UmKNU4JjtrBpSiFKMRS4F3rc,286,4.5
+pdmx,data/raw/pdmx/mxl/3/54/QmdyZ27LcdC89sy9asH8ZoR98nCXSgCrvLrfH7b7EMQYmE.mxl,mxl,Chopin - Trois Valses (Op. 64) - 3. Moderato in Aâ major,op64-3,waltz,,cc-zero (PDMX),False,True,,QmdyZ27LcdC89sy9asH8ZoR98nCXSgCrvLrfH7b7EMQYmE,1943,0.0
+pdmx,data/raw/pdmx/mxl/3/43/QmdS9tXrBcmSafuxWqUfuADjUvG474QRHVohrALiW9SWKH.mxl,mxl,Nocturne (F.ChopinOp.9. No.2),op9-2,nocturne,,cc-zero (PDMX),True,True,,QmdS9tXrBcmSafuxWqUfuADjUvG474QRHVohrALiW9SWKH,1331,4.71
+pdmx,data/raw/pdmx/mxl/3/8/Qmd9krjmxX9dD9aR8S4M2gGMghqyBKFyDGzNgmBvSG7zLU.mxl,mxl,Frédéric Chopin: Étude in F major Op.10 No.8 Sunshine,op10-8,etude,,cc-zero (PDMX),True,True,,Qmd9krjmxX9dD9aR8S4M2gGMghqyBKFyDGzNgmBvSG7zLU,2317,4.95
+pdmx,data/raw/pdmx/mxl/3/39/QmdQgcUE3nWW1Me7dgoyS8bd8RG5isKffWyvF7qLYNGSfp.mxl,mxl,Frédéric Chopin: Prelude in F-sharp minor Op.28 No.8,op28-8,prelude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmdQgcUE3nWW1Me7dgoyS8bd8RG5isKffWyvF7qLYNGSfp,1814,4.74
+pdmx,data/raw/pdmx/mxl/3/34/QmdNrP9hfC1oLck9ZPVcNbvAWcQumSRrAqXuzrXtsYoaw6.mxl,mxl,Prélude No. 4,op28-4,prelude,,publicdomain (PDMX),True,True,,QmdNrP9hfC1oLck9ZPVcNbvAWcQumSRrAqXuzrXtsYoaw6,602,0.0
+pdmx,data/raw/pdmx/mxl/16/5/QmY6mqCKaHEkaxGNsPYpUTmNATKcGFjvN8zVjmmAd5oVZo.mxl,mxl,F. Chopin - Marche funèbre in C Minor Op. 72,op72-2,march,,cc-zero (PDMX),True,True,,QmY6mqCKaHEkaxGNsPYpUTmNATKcGFjvN8zVjmmAd5oVZo,1273,4.87
+pdmx,data/raw/pdmx/mxl/16/5/QmY6GufYLQwCPBNzMQXLJvh392FMu2y1FtH28RqS9CqnZV.mxl,mxl,Chopin - Ballade No. 1 in G Minor - Op. 23,op23,ballade,,cc-zero (PDMX),True,True,,QmY6GufYLQwCPBNzMQXLJvh392FMu2y1FtH28RqS9CqnZV,5240,4.85
+pdmx,data/raw/pdmx/mxl/16/32/QmYM1vdSxgnk7kH6kHbz7aWnfSncdRtCYLaGaVkD6zVrJk.mxl,mxl,Nocturne in E Minor,,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmYM1vdSxgnk7kH6kHbz7aWnfSncdRtCYLaGaVkD6zVrJk,1098,4.33
+pdmx,data/raw/pdmx/mxl/16/10/QmYAaHyJR5KG365fEWPsN6ZsKE3XaagCWNpZphHeNwaTxk.mxl,mxl,Prélude N4 in F minor,,prelude,,cc-zero (PDMX),True,True,,QmYAaHyJR5KG365fEWPsN6ZsKE3XaagCWNpZphHeNwaTxk,602,0.0
+pdmx,data/raw/pdmx/mxl/16/40/QmYrKdbr1Cet2Bk8B1JekVc7Nk7J49qWAxA9zUCG56PYEn.mxl,mxl,Grande Valse brilliante Op.34 No.3 Frédéric Chopin,op34-3,waltz,,cc-zero (PDMX),False,True,,QmYrKdbr1Cet2Bk8B1JekVc7Nk7J49qWAxA9zUCG56PYEn,1782,4.87
+pdmx,data/raw/pdmx/mxl/16/48/QmYvtEvj46KBb8697zTdqdq3pjp6W21CxokSTbuoawB1XU.mxl,mxl,Nocturnes Op.9 - Frédéric Chopin,,nocturne,,cc-zero (PDMX),True,True,,QmYvtEvj46KBb8697zTdqdq3pjp6W21CxokSTbuoawB1XU,202,0.0
+pdmx,data/raw/pdmx/mxl/16/38/QmYq4TPtLqHvSSNJTKRqGvco97CGzAhLNV4X8tySxNNAU2.mxl,mxl,Chopin - Étude Op. 10 No. 3,op10-3,etude,,cc-zero (PDMX),True,True,,QmYq4TPtLqHvSSNJTKRqGvco97CGzAhLNV4X8tySxNNAU2,500,4.66
+pdmx,data/raw/pdmx/mxl/16/26/QmYjdUUpTqFVfu1LJinznWrRhCryfkDk8LPMGtLAnKnEcg.mxl,mxl,Frédéric Chopin: Prelude in F minor Op.28 No.18,op28-18,prelude,,cc-zero (PDMX),True,True,,QmYjdUUpTqFVfu1LJinznWrRhCryfkDk8LPMGtLAnKnEcg,549,4.83
+pdmx,data/raw/pdmx/mxl/16/24/QmYHrEhSqKGvNNwQ6j8M6m39EYp7aUDD6NNRT1FkqZ665e.mxl,mxl,Prélude Opus 28 No. 16 in C Minor (Transposed),op28-16,prelude,,cc-zero (PDMX),True,True,,QmYHrEhSqKGvNNwQ6j8M6m39EYp7aUDD6NNRT1FkqZ665e,1198,0.0
+pdmx,data/raw/pdmx/mxl/16/25/QmYiTeBkrGxGFdPLnMQHeZev6pE2VpEH7zuqDXerHEviv7.mxl,mxl,Frédéric Chopin: Étude in E major Op.10 No.3 Tristesse,op10-3,etude,,cc-zero (PDMX),True,True,,QmYiTeBkrGxGFdPLnMQHeZev6pE2VpEH7zuqDXerHEviv7,1941,4.78
+pdmx,data/raw/pdmx/mxl/16/36/QmYpFcJ2vAEborj9CqHbuuhdp3KA6KfpaMqaQ9eUep73rF.mxl,mxl,Frédéric Chopin - Nocturne n20 (posthume) en Do dièse mineur 'Réminiscence',b49,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmYpFcJ2vAEborj9CqHbuuhdp3KA6KfpaMqaQ9eUep73rF,184,4.92
+pdmx,data/raw/pdmx/mxl/16/36/QmYpAfy9yiFrgXBRNUAPmZL7hNUEHGuzEdE82fKkZeW1gA.mxl,mxl,Chopin Sonata Op.58-3:4 part,op58-mvt3,sonata,,cc-zero (PDMX),True,True,,QmYpAfy9yiFrgXBRNUAPmZL7hNUEHGuzEdE82fKkZeW1gA,962,0.0
+pdmx,data/raw/pdmx/mxl/16/47/QmYUP9ffoRVBVjKUkuEpgqYLFmRgsU4w78GpbKQEeAup4P.mxl,mxl,Frédéric Chopin: Nocturne in C minor Op.48 No.1,op48-1,nocturne,,cc-zero (PDMX),True,True,,QmYUP9ffoRVBVjKUkuEpgqYLFmRgsU4w78GpbKQEeAup4P,3197,4.86
+pdmx,data/raw/pdmx/mxl/16/41/QmYRkChdxsPyL5ZuzZ4Byzkx1ThnqCjFXUHgxR69V8RnKX.mxl,mxl,Frédéric Chopin: Étude in A-flat major Op.10 No.10,op10-10,etude,,cc-zero (PDMX),True,True,,QmYRkChdxsPyL5ZuzZ4Byzkx1ThnqCjFXUHgxR69V8RnKX,2271,4.88
+pdmx,data/raw/pdmx/mxl/16/39/QmYQjd8WWuc9pfxFTpGvS3Ej9QsETbgqvcscaXR1v6Dm9u.mxl,mxl,Chopin Trois Valses Op. 64,,waltz,,cc-zero (PDMX),False,True,,QmYQjd8WWuc9pfxFTpGvS3Ej9QsETbgqvcscaXR1v6Dm9u,5210,4.83
+pdmx,data/raw/pdmx/mxl/16/57/QmYZRnA5dhdLx752wTt8CpcEo5gXcjvwbt4v74BzSh2T7p.mxl,mxl,Chopin Concerto No.1 Mov.3 Bar 144-148,op11-mvt1,concerto,,cc-zero (PDMX),True,False,,QmYZRnA5dhdLx752wTt8CpcEo5gXcjvwbt4v74BzSh2T7p,72,0.0
+pdmx,data/raw/pdmx/mxl/16/21/QmYg5Aw4cC4wQBgTsxe1UqfzSJoMy3UGiTBoeFWqkfHvAq.mxl,mxl,Chopin Nocture opus 9 number2,op9-2,nocturne,,cc-zero (PDMX),True,False,,QmYg5Aw4cC4wQBgTsxe1UqfzSJoMy3UGiTBoeFWqkfHvAq,1370,4.57
+pdmx,data/raw/pdmx/mxl/16/21/QmYg5bwKQbtmMK7Vwvwy5TzhmCe4VdANi4EcLZ2wZsnanA.mxl,mxl,Chopin Etude Op 25 No 12 in C minor,op25-12,etude,,cc-zero (PDMX),True,True,,QmYg5bwKQbtmMK7Vwvwy5TzhmCe4VdANi4EcLZ2wZsnanA,2691,4.81
+pdmx,data/raw/pdmx/mxl/16/21/QmYgtP78cxBzv4eFgaaDVYaiG7fib6Xhcoos45oSFpnbUC.mxl,mxl,Frédéric Chopin: Étude in F major Op.25 No.3 The Horseman,op25-3,etude,,cc-zero (PDMX),True,True,,QmYgtP78cxBzv4eFgaaDVYaiG7fib6Xhcoos45oSFpnbUC,1712,4.81
+pdmx,data/raw/pdmx/mxl/16/45/QmYTLZZbW34zLFKUGM3LW8Vi3HuwSESqfA1pYfB9LH1ipT.mxl,mxl,Polonaise (F.Chopin Op.26.No.1),op26-1,polonaise,,cc-zero (PDMX),True,True,,QmYTLZZbW34zLFKUGM3LW8Vi3HuwSESqfA1pYfB9LH1ipT,3937,4.83
+pdmx,data/raw/pdmx/mxl/16/2/QmY31zbcQUaNEUZH8A5JKxU3JucV4g14cY2NYSbKjqXLFU.mxl,mxl,Frédéric Chopin: Étude in G-sharp minor Op.25 No.6 Thirds,op25-6,etude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmY31zbcQUaNEUZH8A5JKxU3JucV4g14cY2NYSbKjqXLFU,2552,4.8
+pdmx,data/raw/pdmx/mxl/16/7/QmY8MtiKaSPuupKc4Stv5b9KodETtyHTtbGCgXQbVoUbDj.mxl,mxl,The Bus,,other,,cc-zero (PDMX),True,False,arrangement-or-complete,QmY8MtiKaSPuupKc4Stv5b9KodETtyHTtbGCgXQbVoUbDj,956,0.0
+pdmx,data/raw/pdmx/mxl/16/53/QmYXweAByLpL29ZsaqJ3cxT6wNci6pVwuFiaEB6Zejg59c.mxl,mxl,Minute Waltz in Dâ Major Op. 64 No. 1,op64-1,waltz,,cc-zero (PDMX),True,True,,QmYXweAByLpL29ZsaqJ3cxT6wNci6pVwuFiaEB6Zejg59c,1409,4.86
+pdmx,data/raw/pdmx/mxl/16/12/QmYBngV4zd4awuS8XykfyKyewec8iE8i3FYi5JWLT4g9DB.mxl,mxl,Variations on a Theme by Chopin Op. 52,op59-3,mazurka,,cc-zero (PDMX),True,False,,QmYBngV4zd4awuS8XykfyKyewec8iE8i3FYi5JWLT4g9DB,2197,0.0
+pdmx,data/raw/pdmx/mxl/10/30/QmSLWP7sjUP95JdbSqdx6Beek9TZAbdQmNcdqqqbGYSocj.mxl,mxl,Chopin's Ballade No. 1 in G minor,op23,ballade,,publicdomain (PDMX),True,True,,QmSLWP7sjUP95JdbSqdx6Beek9TZAbdQmNcdqqqbGYSocj,5232,4.77
+pdmx,data/raw/pdmx/mxl/10/44/QmStSVYCyZFTckUT8tHmZesbCpVmjNToG9ouCMoT6fJhWd.mxl,mxl,Nocturne in C Minor (posth.) - Urtext Edition - Chopin - c.1837,b108,nocturne,,cc-zero (PDMX),False,True,,QmStSVYCyZFTckUT8tHmZesbCpVmjNToG9ouCMoT6fJhWd,836,4.93
+pdmx,data/raw/pdmx/mxl/10/29/QmSKcxu8qJgHg3TWq4iKpCWbwg881aABMYzq8egJTZeK5n.mxl,mxl,Chopin - Trois Valses (Op. 64) - 1. Molto vivace in Dâ major (Minute Waltz),op64-1,waltz,,cc-zero (PDMX),False,True,,QmSKcxu8qJgHg3TWq4iKpCWbwg881aABMYzq8egJTZeK5n,1375,4.68
+pdmx,data/raw/pdmx/mxl/10/23/QmShpuyg2uJUYLD3ZsdeVrgJrRZFVGjsCg7iWrmpRteaMd.mxl,mxl,Piano Sonata No.2 (F.Chopin Op.35),op35-mvt2,sonata,,cc-zero (PDMX),True,True,,QmShpuyg2uJUYLD3ZsdeVrgJrRZFVGjsCg7iWrmpRteaMd,15024,4.74
+pdmx,data/raw/pdmx/mxl/10/54/QmSyFyHyR7wyybQihCaSFAViRhm4zRVy9WCEXW9ivGa2LK.mxl,mxl,Frédéric Chopin: Prelude in D minor Op.28 No.24,op28-24,prelude,,cc-zero (PDMX),True,True,,QmSyFyHyR7wyybQihCaSFAViRhm4zRVy9WCEXW9ivGa2LK,1340,0.0
+pdmx,data/raw/pdmx/mxl/10/16/QmSDGxRMt2LhJv5veNu9WtNDKmq86NWPtfp8Pehi4rs2Xt.mxl,mxl,Waltz in C Minor Op 64 No 2,op64-2,waltz,,cc-zero (PDMX),True,True,,QmSDGxRMt2LhJv5veNu9WtNDKmq86NWPtfp8Pehi4rs2Xt,1848,4.86
+pdmx,data/raw/pdmx/mxl/10/16/QmSDxPNzWjpaDfL2BFjjJ2gdpA5NQHDBXkvmFKYSxAekXD.mxl,mxl,Frédéric Chopin: Prelude in E-flat major Op.28 No.19,op28-19,prelude,,cc-zero (PDMX),True,True,,QmSDxPNzWjpaDfL2BFjjJ2gdpA5NQHDBXkvmFKYSxAekXD,1165,4.83
+pdmx,data/raw/pdmx/mxl/10/57/QmSZFKxakgyQWpRDACiPuLP3h3RKsVYRSFZQfeUwmrcCef.mxl,mxl,Chopin Nocturne in C Minor (piano solo),op48-1,nocturne,,cc-zero (PDMX),True,True,,QmSZFKxakgyQWpRDACiPuLP3h3RKsVYRSFZQfeUwmrcCef,3198,4.85
+pdmx,data/raw/pdmx/mxl/10/56/QmSz2C2n172TdxVEnWYqqMpkUkrH8xTdwJyXHza8Bq9Drx.mxl,mxl,Valse en la mineur - Urtext - Frédéric Chopin,b150,waltz,,cc-zero (PDMX),False,True,,QmSz2C2n172TdxVEnWYqqMpkUkrH8xTdwJyXHza8Bq9Drx,920,4.76
+pdmx,data/raw/pdmx/mxl/12/6/QmU7DZiYFAAQfxMaHg8ar7VG3oPdcsUkqTNzDGNi8BAWhZ.mxl,mxl,Nocturne in C Minor (posth.) - Paderewski Edition - Chopin - 1938,b108,nocturne,,cc-zero (PDMX),False,True,,QmU7DZiYFAAQfxMaHg8ar7VG3oPdcsUkqTNzDGNi8BAWhZ,837,4.76
+pdmx,data/raw/pdmx/mxl/12/28/QmUkagEb3mJWASbpfehGiouwogp2zz6t6jDRCA3m5qnfdq.mxl,mxl,F. Chopin - Mazurka in D-Flat Major Op. 30: No. 3,op30-3,mazurka,,cc-zero (PDMX),True,True,,QmUkagEb3mJWASbpfehGiouwogp2zz6t6jDRCA3m5qnfdq,1188,4.88
+pdmx,data/raw/pdmx/mxl/12/28/QmUkD6wP1EPZxe1mpMMgQeTVsMi427XzpC1EmKQp828Dpn.mxl,mxl,Chopin Etude Op. 25 No. 2 F MinorThe Bees,op25-2,etude,,cc-zero (PDMX),True,True,,QmUkD6wP1EPZxe1mpMMgQeTVsMi427XzpC1EmKQp828Dpn,2116,0.0
+pdmx,data/raw/pdmx/mxl/12/28/QmUkCd5kX3tLNtrCNzmMgNSLJ7GGFsjfGbMBsNgq7612ox.mxl,mxl,Chopin Ballade No. 4 (Piano solo),op52,ballade,,cc-zero (PDMX),True,True,,QmUkCd5kX3tLNtrCNzmMgNSLJ7GGFsjfGbMBsNgq7612ox,6277,4.86
+pdmx,data/raw/pdmx/mxl/12/47/QmUU21P9rkc5s6oSVUgcs4WmvYjkeUeo2cu4wBu89E8prW.mxl,mxl,Chopin Berceuse (Cradle Song) Piano solo,op57,berceuse,,cc-zero (PDMX),True,True,,QmUU21P9rkc5s6oSVUgcs4WmvYjkeUeo2cu4wBu89E8prW,1760,4.78
+pdmx,data/raw/pdmx/mxl/12/1/QmU2vLUGGu6wVjZrbASyTFM14uZtgPjZnE4UTL4Qs2XuWy.mxl,mxl,Chopin Polonaise Op.3 - Edits (International-Rose),op3,polonaise,,cc-zero (PDMX),True,True,,QmU2vLUGGu6wVjZrbASyTFM14uZtgPjZnE4UTL4Qs2XuWy,215,0.0
+pdmx,data/raw/pdmx/mxl/12/1/QmU2hVFHtCy2aAzg7uD1bADvZrDBQoL15RjmEsHf5qzA7c.mxl,mxl,Étude in E Minor for violin,op25-5,etude,,cc-zero (PDMX),False,False,arrangement-or-complete,QmU2hVFHtCy2aAzg7uD1bADvZrDBQoL15RjmEsHf5qzA7c,632,0.0
+pdmx,data/raw/pdmx/mxl/12/1/QmU2fzKUaqpWSVtDasrnU6mPVuiLiNzJ4oV3nuHqxs6v7A.mxl,mxl,Frédéric Chopin: Nocturne in B-flat minor Op.9 No.1,op9-1,nocturne,,cc-zero (PDMX),True,True,,QmU2fzKUaqpWSVtDasrnU6mPVuiLiNzJ4oV3nuHqxs6v7A,1738,4.86
+pdmx,data/raw/pdmx/mxl/12/39/QmUQ75JcQThntgW5gwKHwZAjR3wVYt7Vi61G2CxFF7UvwM.mxl,mxl,Prelude in E minor (Op 28 N4) - F. Chopin,op28-4,prelude,,cc-zero (PDMX),False,True,,QmUQ75JcQThntgW5gwKHwZAjR3wVYt7Vi61G2CxFF7UvwM,605,4.75
+pdmx,data/raw/pdmx/mxl/12/14/QmUCZacprHobHBkecWFpsv2s4JpqcCcjNj33ASzZqLUzWV.mxl,mxl,Chopin Etude Op 25 No 1 in A,op25-1,etude,,cc-zero (PDMX),True,True,,QmUCZacprHobHBkecWFpsv2s4JpqcCcjNj33ASzZqLUzWV,2219,4.49
+pdmx,data/raw/pdmx/mxl/12/0/QmU1jjDsGnaACX4kdB1mEwi61EhPUVVpwntdt3Hv9Y9Q4U.mxl,mxl,Nocturne Op. 9 No. 2 woodwind duett,op9-2,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmU1jjDsGnaACX4kdB1mEwi61EhPUVVpwntdt3Hv9Y9Q4U,421,4.75
+pdmx,data/raw/pdmx/mxl/12/0/QmU13dY4LN95LiDLQpbPbiJWLak2BWJQvHkqMndQHNsT7M.mxl,mxl,Frédéric Chopin: Étude in E-flat minor Op.10 No.6 Lament,op10-6,etude,,cc-zero (PDMX),True,True,,QmU13dY4LN95LiDLQpbPbiJWLak2BWJQvHkqMndQHNsT7M,994,4.81
+pdmx,data/raw/pdmx/mxl/12/56/QmUzMkyy79v4yH5jzXVaju3qk7tbr7pmuuzUHPTeZuvn8w.mxl,mxl,Introduction and Polonaise Brillante,op3,polonaise,,cc-zero (PDMX),True,False,,QmUzMkyy79v4yH5jzXVaju3qk7tbr7pmuuzUHPTeZuvn8w,7109,4.9
+pdmx,data/raw/pdmx/mxl/9/30/QmRLyhqJS9vLS8hk454j3M74Nv9w5kgZLVedBvXTw5Rj1B.mxl,mxl,Chopin Nocturne Op Posth in C minor,b49,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmRLyhqJS9vLS8hk454j3M74Nv9w5kgZLVedBvXTw5Rj1B,840,4.66
+pdmx,data/raw/pdmx/mxl/9/4/QmR5iZGNBfoWoYmvmxcaaRNKWVWUPbNLviU9F2z9ukbdFG.mxl,mxl,Prelude No. 4 in E Minor for trumpet and piano accompianent,op28-4,prelude,,publicdomain (PDMX),True,False,,QmR5iZGNBfoWoYmvmxcaaRNKWVWUPbNLviU9F2z9ukbdFG,683,4.24
+pdmx,data/raw/pdmx/mxl/9/48/QmRvks9HDbqarYwbzWSwjUo7M7AsWZgpBik988QLyhGCQ8.mxl,mxl,Chopin Ballade No. 1 (Complete) Piano solo,op23,ballade,,cc-zero (PDMX),True,True,,QmRvks9HDbqarYwbzWSwjUo7M7AsWZgpBik988QLyhGCQ8,5259,4.91
+pdmx,data/raw/pdmx/mxl/9/37/QmRP9W9te4eDqVnrabcdgvNuQAkT1A8w2RrAdjJjGuARwd.mxl,mxl,Frédéric Chopin: Prelude in A major Op.28 No.7,op28-7,prelude,,cc-zero (PDMX),True,True,,QmRP9W9te4eDqVnrabcdgvNuQAkT1A8w2RrAdjJjGuARwd,173,4.85
+pdmx,data/raw/pdmx/mxl/9/26/QmRjuxyzdTkc9tYrHhqDMc86gLvSeoRjtXHJHftn2iZA79.mxl,mxl,Chopin - Nocturne Op.9 Nº.2 - F Horn,op9-2,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmRjuxyzdTkc9tYrHhqDMc86gLvSeoRjtXHJHftn2iZA79,252,4.66
+pdmx,data/raw/pdmx/mxl/9/15/QmRdaucqDLh7YrGuyTqA43gnsXeKWpN6dhT177BweZo2qV.mxl,mxl,Prelude No.4 Op.28 F. Choppin E minor,op28-4,prelude,,cc-zero (PDMX),True,True,,QmRdaucqDLh7YrGuyTqA43gnsXeKWpN6dhT177BweZo2qV,601,4.77
+pdmx,data/raw/pdmx/mxl/9/36/QmRpx65z3gP9ri3AC7KP92SjzqPs3hYxWXLEpsncMgtS9E.mxl,mxl,Chopin - Ballade No. 1 in G Minor,op23,ballade,,cc-zero (PDMX),True,True,,QmRpx65z3gP9ri3AC7KP92SjzqPs3hYxWXLEpsncMgtS9E,5209,4.77
+pdmx,data/raw/pdmx/mxl/9/18/QmREo7b484FAJwBHyiu6SGNp2hFtPNSDTyAehmgUef6goy.mxl,mxl,Variations on a Theme by Bach & Chopin,,prelude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmREo7b484FAJwBHyiu6SGNp2hFtPNSDTyAehmgUef6goy,3085,0.0
+pdmx,data/raw/pdmx/mxl/9/8/QmR9uamCGLTop6GLTVCsVF9Cp3CNkC4G3HbTVrbWn5YB1S.mxl,mxl,Grande Valse Brillante Op. 18 Analysis,op18,waltz,,cc-zero (PDMX),True,True,,QmR9uamCGLTop6GLTVCsVF9Cp3CNkC4G3HbTVrbWn5YB1S,4421,4.86
+pdmx,data/raw/pdmx/mxl/9/39/QmRQW5cTfFLWvU7LkhvZ9T5MA7JgCZ2pwWcv5RDyjeujkH.mxl,mxl,inspiration from Chopin Nocturnes No.2,op9-2,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmRQW5cTfFLWvU7LkhvZ9T5MA7JgCZ2pwWcv5RDyjeujkH,281,0.0
+pdmx,data/raw/pdmx/mxl/9/7/QmR85jrhUo2v9QcpHMzENA6z7z3RKb2JkC3Ks2aHe1NCZt.mxl,mxl,Prélude,op28-7,prelude,,publicdomain (PDMX),True,True,,QmR85jrhUo2v9QcpHMzENA6z7z3RKb2JkC3Ks2aHe1NCZt,128,0.0
+pdmx,data/raw/pdmx/mxl/4/11/QmebPfc3inP4vPeMUFJGZ1LCphJsQZV5AE6adARru77uWF.mxl,mxl,Mazurka 23 FR,,mazurka,,cc-zero (PDMX),True,False,arrangement-or-complete,QmebPfc3inP4vPeMUFJGZ1LCphJsQZV5AE6adARru77uWF,1373,0.0
+pdmx,data/raw/pdmx/mxl/4/30/QmeL4DFPXz6yfY3bD9cqVsvqtEPHPFzsRYTVkaF5FFeDLE.mxl,mxl,Chopin Frédéric Études Op. 10 6. Étude in G-sharp minor Thirds,op10-6,etude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmeL4DFPXz6yfY3bD9cqVsvqtEPHPFzsRYTVkaF5FFeDLE,1025,4.85
+pdmx,data/raw/pdmx/mxl/4/35/QmeoQbX6EjVU1nwHU527kQT83kZVxepbGzunnX4BEte2ou.mxl,mxl,Chopin: Etude in e minor Op.25 No.5,op25-5,etude,,cc-zero (PDMX),False,True,,QmeoQbX6EjVU1nwHU527kQT83kZVxepbGzunnX4BEte2ou,2125,4.93
+pdmx,data/raw/pdmx/mxl/4/13/QmecdkkSeqYbyHJYP8m1s2sNV2Un2c5P1kX7D6NR5ykG8z.mxl,mxl,Chopin Prelude in C Major Op. 28 No. 1 (Piano solo),op28-1,prelude,,cc-zero (PDMX),True,True,,QmecdkkSeqYbyHJYP8m1s2sNV2Un2c5P1kX7D6NR5ykG8z,409,4.81
+pdmx,data/raw/pdmx/mxl/4/40/QmerVs9RdDLF7i4AiYCh8FrXb7TK9R6nw6WooKXn8NkyQk.mxl,mxl,Frédéric Chopin: Étude in C-sharp minor Op.25 No.7 Cello,op25-7,etude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmerVs9RdDLF7i4AiYCh8FrXb7TK9R6nw6WooKXn8NkyQk,1565,4.82
+pdmx,data/raw/pdmx/mxl/4/48/QmevtbMwT7dND1tbJCW3WPcHBN14SLcug26pNEUkUkyANp.mxl,mxl,Nocturne No.20 in C-Sharp minor B.49,b49,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmevtbMwT7dND1tbJCW3WPcHBN14SLcug26pNEUkUkyANp,831,4.76
+pdmx,data/raw/pdmx/mxl/4/48/QmevkaJwiqaHn7ytBKBqRPap6Duk1oWd1ErkgzGhEeK6UY.mxl,mxl,Nocturne in C Minor (posth.) - French First Edition - Chopin - 1860,b108,nocturne,,cc-zero (PDMX),False,True,,QmevkaJwiqaHn7ytBKBqRPap6Duk1oWd1ErkgzGhEeK6UY,834,4.83
+pdmx,data/raw/pdmx/mxl/4/20/QmeFZmFin9eqUraBuT4di7b9FRLb5y3Jin1eaNA4WxeG3n.mxl,mxl,Nocturne No. 20 in C minor for Violin,b49,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmeFZmFin9eqUraBuT4di7b9FRLb5y3Jin1eaNA4WxeG3n,363,4.74
+pdmx,data/raw/pdmx/mxl/4/51/QmeWSExm7xLjJi6GvvN8n7JE76UCFpoQhk8cxvbm9kTVcK.mxl,mxl,Scherzo No.4 (F.Chopin Op.54),op54,scherzo,,cc-zero (PDMX),True,True,,QmeWSExm7xLjJi6GvvN8n7JE76UCFpoQhk8cxvbm9kTVcK,6857,4.88
+pdmx,data/raw/pdmx/mxl/4/22/QmeGXMTQpSbJ6jE6ftaE9H18khnx9gf3VqWRREphykRe8V.mxl,mxl,Frédéric Chopin: Étude in C-sharp minor Op.10 No.4 Torrent,op10-4,etude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmeGXMTQpSbJ6jE6ftaE9H18khnx9gf3VqWRREphykRe8V,2230,4.82
+pdmx,data/raw/pdmx/mxl/4/23/Qmehr6M9ymQQ8BU2fywSRD2D6PU7Nvg2jSJeakoQYvErWh.mxl,mxl,Nocturne Op.55 No.1 In F Major,op55-1,nocturne,,cc-zero (PDMX),True,True,,Qmehr6M9ymQQ8BU2fywSRD2D6PU7Nvg2jSJeakoQYvErWh,169,0.0
+pdmx,data/raw/pdmx/mxl/4/54/Qmeyjtu4qdeVj8ZwSCUV847bswqwqxSFVtoDWo1xDuUGwv.mxl,mxl,Chopin - Nocturne Op. 9 No. 2 - Organ,op9-2,nocturne,,cc-zero (PDMX),True,True,,Qmeyjtu4qdeVj8ZwSCUV847bswqwqxSFVtoDWo1xDuUGwv,1471,0.0
+pdmx,data/raw/pdmx/mxl/4/55/QmeYrQDb5hPB7APVYJkWbvePmXykwdFBPMJpEGep22a1vT.mxl,mxl,Prélude No. 4,op28-4,prelude,,publicdomain (PDMX),True,True,,QmeYrQDb5hPB7APVYJkWbvePmXykwdFBPMJpEGep22a1vT,602,0.0
+pdmx,data/raw/pdmx/mxl/4/18/QmeE94j6WFzcwouwfE2LTAgfVMfeS4XM7ZyLtezSmrSLUt.mxl,mxl,Chopin - Nocturne Op 9 No 2 E Flat Major,op9-2,nocturne,,cc-zero (PDMX),True,True,,QmeE94j6WFzcwouwfE2LTAgfVMfeS4XM7ZyLtezSmrSLUt,1253,0.0
+pdmx,data/raw/pdmx/mxl/4/31/Qmemo6TJS7GiQ3HXfNhNgHfS15sw39q8zys6LbKzigsVDg.mxl,mxl,Marche Funèbre Opus 72 Number 2 by Frédéric Chopin,op72-2,march,,cc-zero (PDMX),True,False,arrangement-or-complete,Qmemo6TJS7GiQ3HXfNhNgHfS15sw39q8zys6LbKzigsVDg,3039,0.0
+pdmx,data/raw/pdmx/mxl/4/1/Qme2p6FB8XxVyrWPk4bcggeTNh7QW28tukHSeJGCZaXyZY.mxl,mxl,Frédéric Chopin: Prelude in G-sharp minor Op.28 No.12,op28-12,prelude,,cc-zero (PDMX),True,False,arrangement-or-complete,Qme2p6FB8XxVyrWPk4bcggeTNh7QW28tukHSeJGCZaXyZY,1244,4.94
+pdmx,data/raw/pdmx/mxl/4/39/QmeQyE8NUzNyMcrKGTfXEzXfkMLyjKUVTybvwzyFjDSMdz.mxl,mxl,Minute Waltz,,waltz,,publicdomain (PDMX),True,False,,QmeQyE8NUzNyMcrKGTfXEzXfkMLyjKUVTybvwzyFjDSMdz,1494,0.0
+pdmx,data/raw/pdmx/mxl/4/49/QmeVkP7EWTjxJBHryaXqsMjgTkkjk7Eu1pXYXLGCZ2v48o.mxl,mxl,12 ÉTUDES NO 10 OP 5,op10-5,etude,,cc-zero (PDMX),True,True,,QmeVkP7EWTjxJBHryaXqsMjgTkkjk7Eu1pXYXLGCZ2v48o,1636,0.0
+pdmx,data/raw/pdmx/mxl/4/33/QmengDUW7oQwxtxWJ7BqhuXxp9UU5rKPscy9PNeDD4SfDc.mxl,mxl,Frédéric Chopin: Étude in C minor Op.10 No.12 Revolutionary,op10-12,etude,,cc-zero (PDMX),True,True,,QmengDUW7oQwxtxWJ7BqhuXxp9UU5rKPscy9PNeDD4SfDc,2098,4.92
+pdmx,data/raw/pdmx/mxl/4/7/Qme88a7Fvz73EWc6i6ba61XjfTNxj1cJPeZBRsh1EGqVrC.mxl,mxl,Chopin Ballade No. 2 (Piano solo),op38,ballade,,cc-zero (PDMX),True,True,,Qme88a7Fvz73EWc6i6ba61XjfTNxj1cJPeZBRsh1EGqVrC,4219,4.87
+pdmx,data/raw/pdmx/mxl/0/4/Qma5CGtp3oVooCV4kZYJPmn9NSoZSEDnEWF1gAYiUvtA8U.mxl,mxl,Chopin Nocturne Op.48 No.2,op48-2,nocturne,,cc-zero (PDMX),True,True,,Qma5CGtp3oVooCV4kZYJPmn9NSoZSEDnEWF1gAYiUvtA8U,1399,2.83
+pdmx,data/raw/pdmx/mxl/0/35/QmaofNCunpNWvhr727LVcgRGFugu9H1TWjG6Qwi2GosGff.mxl,mxl,Nocturne in C minor - Flute Solo - Chopin - posth.,b108,nocturne,,cc-zero (PDMX),False,False,arrangement-or-complete,QmaofNCunpNWvhr727LVcgRGFugu9H1TWjG6Qwi2GosGff,412,4.85
+pdmx,data/raw/pdmx/mxl/0/32/QmaMhcvdpMHRuFGipazAVhd9DCR4UxV3vrQXRAH5UGBe8f.mxl,mxl,Mompou Variations on a Theme by Chopin (X Evocation),,etude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmaMhcvdpMHRuFGipazAVhd9DCR4UxV3vrQXRAH5UGBe8f,534,4.78
+pdmx,data/raw/pdmx/mxl/0/38/Qmaq5j8bEeTt2RqjfbM7uCm6MCsCsEHkYwXEJg62xbvWeF.mxl,mxl,Frédéric Chopin - Fantaisie-Impromtu op. 66,op66,impromptu,,publicdomain (PDMX),True,True,,Qmaq5j8bEeTt2RqjfbM7uCm6MCsCsEHkYwXEJg62xbvWeF,3194,4.58
+pdmx,data/raw/pdmx/mxl/0/26/QmajVZQpjcsQkYhjx4mPBmD6K5tdiR1PPsSrWDiTMQS9vi.mxl,mxl,Sinfonia n.1 Op.39,op39,scherzo,,cc-zero (PDMX),True,False,,QmajVZQpjcsQkYhjx4mPBmD6K5tdiR1PPsSrWDiTMQS9vi,19125,0.0
+pdmx,data/raw/pdmx/mxl/0/24/QmaH81WYbe8jvv9ommXhKfdT56Dmn85XsrGBkTTLCpiUge.mxl,mxl,Deux Valses Mélancoliques - Second English Edition - Frédéric Chopin - pub. 1854,,waltz,,publicdomain (PDMX),False,True,,QmaH81WYbe8jvv9ommXhKfdT56Dmn85XsrGBkTTLCpiUge,5360,4.64
+pdmx,data/raw/pdmx/mxl/0/18/QmaEgZXZy9V3eyonPSnvtFCifub5J155xqkyZUU5dRnggY.mxl,mxl,Frédéric Chopin: Étude in E-flat major Op.10 No.11 Arpeggio,op10-11,etude,,cc-zero (PDMX),True,True,,QmaEgZXZy9V3eyonPSnvtFCifub5J155xqkyZUU5dRnggY,1985,4.92
+pdmx,data/raw/pdmx/mxl/0/41/QmaRsE5c9hRzcbbzPKArb2pXW1FXR7qPG4VzF1iTQpteEn.mxl,mxl,Etude Op 25 No12 Ocean Chord Reduction corrected,op25-12,etude,,cc-zero (PDMX),True,True,,QmaRsE5c9hRzcbbzPKArb2pXW1FXR7qPG4VzF1iTQpteEn,854,0.0
+pdmx,data/raw/pdmx/mxl/0/17/Qmaej71cef7XHxx5PtNX1rk3onqMdRojphJhurMPbmE41Z.mxl,mxl,Chopin - Preludio op. 28 nº 22,op28-22,prelude,,cc-zero (PDMX),False,True,,Qmaej71cef7XHxx5PtNX1rk3onqMdRojphJhurMPbmE41Z,713,0.0
+pdmx,data/raw/pdmx/mxl/0/49/QmaV5rqBXD2utFkc2XYtmscsoqxwcdCwQgwxzwrCDjJWxR.mxl,mxl,Etude Op.10 No.11 in e major Arpeggio Chopin,op10-11,etude,,cc-zero (PDMX),True,True,,QmaV5rqBXD2utFkc2XYtmscsoqxwcdCwQgwxzwrCDjJWxR,1984,4.87
+pdmx,data/raw/pdmx/mxl/0/33/QmanzCS7875c3wuXfewZKx3qARMdn6GvcwJfQ15QGmxQ6n.mxl,mxl,Frédéric Chopin: Prelude in E minor Op.28 No.4,op28-4,prelude,,cc-zero (PDMX),True,True,,QmanzCS7875c3wuXfewZKx3qARMdn6GvcwJfQ15QGmxQ6n,605,4.92
+pdmx,data/raw/pdmx/mxl/8/11/QmQb1RdU1FtmmYHbXdfU7YEY8a9nvkJcdBJGRTrSokCCq9.mxl,mxl,Frédéric Chopin - Waltz in A minor B. 150,b150,waltz,,cc-zero (PDMX),True,True,,QmQb1RdU1FtmmYHbXdfU7YEY8a9nvkJcdBJGRTrSokCCq9,920,4.86
+pdmx,data/raw/pdmx/mxl/8/40/QmQrbEvcyDSZJZGGc6SCJyUegaYqmZ1SQSGxv7nC8cFs7V.mxl,mxl,Arrangement nach Chopins Etude Op. 10 Nr. 1,op10-1,etude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmQrbEvcyDSZJZGGc6SCJyUegaYqmZ1SQSGxv7nC8cFs7V,288,4.74
+pdmx,data/raw/pdmx/mxl/8/36/QmQpGh1MfDus4hp2pnx99wLvSvhLPjLTsc5un4K5QVT9T4.mxl,mxl,Marche funebre,op72-2,march,,cc-zero (PDMX),True,True,,QmQpGh1MfDus4hp2pnx99wLvSvhLPjLTsc5un4K5QVT9T4,1274,0.0
+pdmx,data/raw/pdmx/mxl/8/43/QmQS8oWYQTq9VNJFURCVgjhZE993PYK27c8sZK7CVaUXR2.mxl,mxl,Frédéric François Chopin's Warschauer Mazurka (Harp Version),,mazurka,,cc-zero (PDMX),True,False,arrangement-or-complete,QmQS8oWYQTq9VNJFURCVgjhZE993PYK27c8sZK7CVaUXR2,117,0.0
+pdmx,data/raw/pdmx/mxl/8/18/QmQEfnVmc5Poq6YJmLzK2SUVQufQnrMB1QLw7C9VmDGo1M.mxl,mxl,Chopin nocturne op27 no2 D flat major,op27-2,nocturne,,cc-zero (PDMX),True,True,,QmQEfnVmc5Poq6YJmLzK2SUVQufQnrMB1QLw7C9VmDGo1M,1827,4.33
+pdmx,data/raw/pdmx/mxl/8/9/QmQagsBqLF4aH3h6PqPQyphvusDzyvv6WUffymN5mx8MUE.mxl,mxl,Frédéric Chopin: Étude in F minor Op.25 No.2 The Bees,op25-2,etude,,cc-zero (PDMX),True,True,,QmQagsBqLF4aH3h6PqPQyphvusDzyvv6WUffymN5mx8MUE,1203,4.93
+pdmx,data/raw/pdmx/mxl/8/21/QmQgh5FieDx21wumrAaDFSzK6vANwpsT8nQkehcXwWuBDB.mxl,mxl,Nocturne (F.Chopin Op.72. No.1),op72-1,nocturne,,cc-zero (PDMX),True,True,,QmQgh5FieDx21wumrAaDFSzK6vANwpsT8nQkehcXwWuBDB,1235,4.9
+pdmx,data/raw/pdmx/mxl/8/0/QmQ13GYxuQME7iAJQtfKNcgkAyLRzCfChtDGw46JLdbMnZ.mxl,mxl,Waltz in E minor Opus Posthumous,b56,waltz,,cc-zero (PDMX),True,True,,QmQ13GYxuQME7iAJQtfKNcgkAyLRzCfChtDGw46JLdbMnZ,1705,4.84
+pdmx,data/raw/pdmx/mxl/8/49/QmQVqAScLhDB6vr2qT93r9RhUJeEPxnXVfZkWWSAh4Z2H5.mxl,mxl,Variations on a Theme of Chopin Op. 22 Var. 19 (Sergei Rachmaninoff),op22,variations,,cc-zero (PDMX),True,True,,QmQVqAScLhDB6vr2qT93r9RhUJeEPxnXVfZkWWSAh4Z2H5,1468,0.0
+pdmx,data/raw/pdmx/mxl/17/4/QmZ5K3BV9FDRJasv1vK6DqVJi5MWAq2mRnbm49LDtUpPrR.mxl,mxl,Chopin - Berceuse Op. 57,op57,berceuse,,cc-zero (PDMX),True,False,,QmZ5K3BV9FDRJasv1vK6DqVJi5MWAq2mRnbm49LDtUpPrR,445,4.49
+pdmx,data/raw/pdmx/mxl/17/13/QmZcUwdJEKU3DXk6fWYRkzTJ1UCC3JUxpgHymdEa2bYtpW.mxl,mxl,Frédéric Chopin: Fantaisie-impromptu in C-sharp minor Op.66,op66,impromptu,,cc-zero (PDMX),True,False,arrangement-or-complete,QmZcUwdJEKU3DXk6fWYRkzTJ1UCC3JUxpgHymdEa2bYtpW,3056,4.86
+pdmx,data/raw/pdmx/mxl/17/51/QmZWD1K3y36PtELXp5iH5WK8aK7huGazupG7Ne2coFR9Tj.mxl,mxl,Nocturne 1 Op.9,,nocturne,,cc-zero (PDMX),True,True,,QmZWD1K3y36PtELXp5iH5WK8aK7huGazupG7Ne2coFR9Tj,1707,0.0
+pdmx,data/raw/pdmx/mxl/17/37/QmZPydoNzGhD9TTqqsZ4h4f36eR6z2bcokeNu7pG5hUScE.mxl,mxl,Scherzo No.2 (F.Chopin Op.31),op31,scherzo,,cc-zero (PDMX),True,True,,QmZPydoNzGhD9TTqqsZ4h4f36eR6z2bcokeNu7pG5hUScE,6670,4.94
+pdmx,data/raw/pdmx/mxl/17/26/QmZjvcr2jKehXfKzwznakmHNVAdwN2zX86NGYD7DHw4Qgz.mxl,mxl,Chopin Nocturne in E Minor Op. 72 No. 1,op72-1,nocturne,,cc-zero (PDMX),True,True,,QmZjvcr2jKehXfKzwznakmHNVAdwN2zX86NGYD7DHw4Qgz,1125,4.78
+pdmx,data/raw/pdmx/mxl/17/24/QmZHPYkrrioRqc9fR6j9PotC9qhoacwS3DR3m1jMvTosu2.mxl,mxl,Waltz Op.64 No.1 Valse Du Petit Chien Minute Waltz,op64-1,waltz,,cc-zero (PDMX),True,True,,QmZHPYkrrioRqc9fR6j9PotC9qhoacwS3DR3m1jMvTosu2,1382,4.8
+pdmx,data/raw/pdmx/mxl/17/24/QmZHsbKJkzKvFKmcW2BMk1TRGwuU1VpRJvgT9LebzTr63M.mxl,mxl,F. Chopin - Mazurka in C Minor Op. 30: No. 4,op30-4,mazurka,,cc-zero (PDMX),True,True,,QmZHsbKJkzKvFKmcW2BMk1TRGwuU1VpRJvgT9LebzTr63M,1847,4.73
+pdmx,data/raw/pdmx/mxl/17/54/QmZyBexcajmKkFAmNHsN5B2neCd9orpPbmwN6SL9v9Jqos.mxl,mxl,Prelude_in_Em_V_1.0,,prelude,,cc-zero (PDMX),True,False,,QmZyBexcajmKkFAmNHsN5B2neCd9orpPbmwN6SL9v9Jqos,1020,0.0
+pdmx,data/raw/pdmx/mxl/17/54/QmZynAfF8KnCdaum8bxMZLrLA1keF7VEjFEigPhwMux8FC.mxl,mxl,Etude No. 2 Op. 10 Fredric Chopin,op10-2,etude,,cc-zero (PDMX),False,True,,QmZynAfF8KnCdaum8bxMZLrLA1keF7VEjFEigPhwMux8FC,1474,0.0
+pdmx,data/raw/pdmx/mxl/17/36/QmZpiR4dVBt5Wo6p6r3XWL8pSmzZ6bAUF9xfwDJfNHqBur.mxl,mxl,Chopin - Waltz in A Minor (Piano Solo),b150,waltz,,cc-zero (PDMX),True,True,,QmZpiR4dVBt5Wo6p6r3XWL8pSmzZ6bAUF9xfwDJfNHqBur,255,4.88
+pdmx,data/raw/pdmx/mxl/17/50/QmZwC9qKex93RitcGJWA3fZt8dEJze5GEFfukbqpqQcayu.mxl,mxl,Prelude No. 15 in D flat major Op. 28 The Raindrop Prelude,op28-15,prelude,,cc-zero (PDMX),True,True,,QmZwC9qKex93RitcGJWA3fZt8dEJze5GEFfukbqpqQcayu,1506,4.59
+pdmx,data/raw/pdmx/mxl/17/16/QmZDsWUYbQRmtMj4SDNWeb3veK1wnSYok3DMdWeR9zMRhU.mxl,mxl,Chopin Waltz in A- for 2 Guitars,b150,waltz,,cc-zero (PDMX),False,False,arrangement-or-complete,QmZDsWUYbQRmtMj4SDNWeb3veK1wnSYok3DMdWeR9zMRhU,225,4.79
+pdmx,data/raw/pdmx/mxl/17/19/QmZff9fTcDAENh43naGPWS3mKEXGMWprjpmkvmrmiqU8ED.mxl,mxl,Frédéric Chopin: Étude in D-flat major Op.25 No.8 Sixths,op25-8,etude,,cc-zero (PDMX),True,True,,QmZff9fTcDAENh43naGPWS3mKEXGMWprjpmkvmrmiqU8ED,1550,4.96
+pdmx,data/raw/pdmx/mxl/17/34/QmZN6HQ3WbTGAz9sf14BjeBbMxyX1Br9cAAVzRJ8XHZi79.mxl,mxl,Åyczenie - Mädchens Wunsch - Frédéric Chopin,op74,song,,publicdomain (PDMX),False,False,,QmZN6HQ3WbTGAz9sf14BjeBbMxyX1Br9cAAVzRJ8XHZi79,261,4.83
+pdmx,data/raw/pdmx/mxl/17/34/QmZNQx6WUKNaaCzYSmdEbWvmtsTzCM65wqvPhAtJWj1ex3.mxl,mxl,Nocturne 27 2 Chopin arranged Dempsey,,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmZNQx6WUKNaaCzYSmdEbWvmtsTzCM65wqvPhAtJWj1ex3,1707,0.0
+pdmx,data/raw/pdmx/mxl/11/11/QmTbzvgzJabKm3NxVpho5HjX753MfCSrmAfRZXhGo87JLG.mxl,mxl,Valse en fa min - Manuscrit Autographe de Frédéric Chopin,,waltz,,cc-zero (PDMX),False,False,arrangement-or-complete,QmTbzvgzJabKm3NxVpho5HjX753MfCSrmAfRZXhGo87JLG,778,4.74
+pdmx,data/raw/pdmx/mxl/11/5/QmT6K7ER9YD8LgZpsR7NhGM69UpFWwosuv3tdCd5oe8r8p.mxl,mxl,Frédéric Chopin: Prelude in G major Op.28 No.3,op28-3,prelude,,cc-zero (PDMX),True,True,,QmT6K7ER9YD8LgZpsR7NhGM69UpFWwosuv3tdCd5oe8r8p,665,0.0
+pdmx,data/raw/pdmx/mxl/11/46/QmTunBoJKMe6y2dmHMEfHWo3EF4rgXV85XHJ64pjKvSrcC.mxl,mxl,Chopin Ballade No. 1 Excerpts from the movie The Pianist (Piano solo),op23,ballade,,cc-zero (PDMX),True,True,,QmTunBoJKMe6y2dmHMEfHWo3EF4rgXV85XHJ64pjKvSrcC,1951,4.72
+pdmx,data/raw/pdmx/mxl/11/10/QmTAKD3Srv4x1ukkkJQDy5nkbpmP7aQKDbn2GoDdff76Hs.mxl,mxl,Chopin - Ballade no. 1 in G minor Op. 23,op23,ballade,,cc-zero (PDMX),True,True,,QmTAKD3Srv4x1ukkkJQDy5nkbpmP7aQKDbn2GoDdff76Hs,5258,4.82
+pdmx,data/raw/pdmx/mxl/11/26/QmTjD7qrdZCaNYy77zdiBjVy3NKkS1bbyj4LvTyivfZTPW.mxl,mxl,Minute Waltz,op64-1,waltz,,cc-zero (PDMX),True,True,,QmTjD7qrdZCaNYy77zdiBjVy3NKkS1bbyj4LvTyivfZTPW,1371,4.91
+pdmx,data/raw/pdmx/mxl/11/15/QmTdWdv8SDSC62Hnxm4gCoDbFsJ4vcSwnWbEAbnY7f3kvz.mxl,mxl,Chopin Prelude: Op. 28 No. 20,op28-20,prelude,,cc-zero (PDMX),True,True,,QmTdWdv8SDSC62Hnxm4gCoDbFsJ4vcSwnWbEAbnY7f3kvz,286,4.67
+pdmx,data/raw/pdmx/mxl/11/28/QmTkg4GApKDoczqJX974Em18MSVyztv1bdcYhyvHcJZGoi.mxl,mxl,Polonaise (F.Chopin Op.53),op53,polonaise,,cc-zero (PDMX),True,True,,QmTkg4GApKDoczqJX974Em18MSVyztv1bdcYhyvHcJZGoi,6443,4.81
+pdmx,data/raw/pdmx/mxl/11/36/QmTpVDFtEMe5LzKqgSVFCDMDwbqfwBi8EsrqqgdXeZVMjh.mxl,mxl,Frédéric Chopin: Nocturne in F-sharp major Op.15 No.2,op15-2,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmTpVDFtEMe5LzKqgSVFCDMDwbqfwBi8EsrqqgdXeZVMjh,1343,4.83
+pdmx,data/raw/pdmx/mxl/11/39/QmTQAwmp41ZobxsLRs8QphqjhT8w5wDoWYLxLrXZNhwVaL.mxl,mxl,chopin Nocturne Op. 9 No. 2 improved piano,op9-2,nocturne,,cc-zero (PDMX),False,False,arrangement-or-complete,QmTQAwmp41ZobxsLRs8QphqjhT8w5wDoWYLxLrXZNhwVaL,1254,4.78
+pdmx,data/raw/pdmx/mxl/11/39/QmTQrdp4Qbpxz9pV5jcCebAvG1GnFzRKHhYhYwDqiGXG9q.mxl,mxl,Frédéric Chopin: Étude in E minor Op.25 No.5 Wrong Note,op25-5,etude,,cc-zero (PDMX),True,True,,QmTQrdp4Qbpxz9pV5jcCebAvG1GnFzRKHhYhYwDqiGXG9q,2108,4.84
+pdmx,data/raw/pdmx/mxl/11/57/QmTZwZbs21er1ona2DF3BvSqV5wpJbWUTqVSx48BfCUtrA.mxl,mxl,Waltz in A Minor Chopin (violin flute harp),,waltz,,cc-zero (PDMX),True,False,arrangement-or-complete,QmTZwZbs21er1ona2DF3BvSqV5wpJbWUTqVSx48BfCUtrA,1315,4.94
+pdmx,data/raw/pdmx/mxl/11/33/QmTn3PcdAAjdEB4pwpctiGr5FUbkKM3vibaFvkxWgNKx2C.mxl,mxl,Nocturne (F.Chopin Op.Posth),b49,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmTn3PcdAAjdEB4pwpctiGr5FUbkKM3vibaFvkxWgNKx2C,1037,4.28
+pdmx,data/raw/pdmx/mxl/13/11/QmVbjJb6eabFuHsZQMTMwCfWaYgZN53vMjPQHLUVegL27h.mxl,mxl,Fantasie Impromptu (Jazz Frederic Chopin),op66,impromptu,,cc-zero (PDMX),True,True,,QmVbjJb6eabFuHsZQMTMwCfWaYgZN53vMjPQHLUVegL27h,2303,4.71
+pdmx,data/raw/pdmx/mxl/13/30/QmVLgLHeKCSLzfrL4Dtacj9XwRunVHZTTxNobnA5Jzz1gW.mxl,mxl,Waltz in B minor,op69-2,waltz,,cc-zero (PDMX),True,True,,QmVLgLHeKCSLzfrL4Dtacj9XwRunVHZTTxNobnA5Jzz1gW,1980,0.0
+pdmx,data/raw/pdmx/mxl/13/44/QmVtCzoQ8DvvFtnwf4PGJkowjKmRUQF2YtMyqN4SLYbMBC.mxl,mxl,Prélude Opus 28 No. 4 in E Minor,op28-4,prelude,,cc-zero (PDMX),True,True,,QmVtCzoQ8DvvFtnwf4PGJkowjKmRUQF2YtMyqN4SLYbMBC,606,0.0
+pdmx,data/raw/pdmx/mxl/13/46/QmVuJLUUcwV2iHaGU9CFAuduXo9k1NQPQQeHK9LMgfERFq.mxl,mxl,Mazurka Op.7 No.2 - Chopin - Transcription of autograph manuscript,op7-2,mazurka,,cc-zero (PDMX),False,True,,QmVuJLUUcwV2iHaGU9CFAuduXo9k1NQPQQeHK9LMgfERFq,991,4.87
+pdmx,data/raw/pdmx/mxl/13/4/QmV5V9W12c8brbJD256pnnx8nzh8bE1BTyaee4xVxuMNNf.mxl,mxl,Chopin Prelude Op. 28 No. 24,op28-24,prelude,,cc-zero (PDMX),True,True,,QmV5V9W12c8brbJD256pnnx8nzh8bE1BTyaee4xVxuMNNf,1380,4.88
+pdmx,data/raw/pdmx/mxl/13/35/QmVoX6s7CEd7g2Lu1it4wsSSPVCip3vvo9mjxDyWyH6Frf.mxl,mxl,Prelude in C Minor,,prelude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmVoX6s7CEd7g2Lu1it4wsSSPVCip3vvo9mjxDyWyH6Frf,312,0.0
+pdmx,data/raw/pdmx/mxl/13/35/QmVokq4sfnpcNtBWYi4a9bFiGkoVFZf5SwHvk8SgNYboo4.mxl,mxl,Wiosna,op74,song,,cc-zero (PDMX),True,False,,QmVokq4sfnpcNtBWYi4a9bFiGkoVFZf5SwHvk8SgNYboo4,473,0.0
+pdmx,data/raw/pdmx/mxl/13/32/QmVMzhCf6uxFaR7dYp6MN17BPfWf4HcNHYtCUDLut1jWmo.mxl,mxl,Chopin,,etude,,publicdomain (PDMX),True,True,,QmVMzhCf6uxFaR7dYp6MN17BPfWf4HcNHYtCUDLut1jWmo,3047,0.0
+pdmx,data/raw/pdmx/mxl/13/10/QmVAcwUxZrRgFUMQ5U2fHqSAyq7ywgQm42zgkK3rSQVqjR.mxl,mxl,Ballade No.1 (F.Chopin Op.23),op23,ballade,,cc-zero (PDMX),True,True,,QmVAcwUxZrRgFUMQ5U2fHqSAyq7ywgQm42zgkK3rSQVqjR,5268,4.71
+pdmx,data/raw/pdmx/mxl/13/22/QmVGb4n5v8NcEAG8MN6kPgwWobvrWk4hAYevVgoWh4j7Jz.mxl,mxl,Etude Op. 25 No. 4,op25-4,etude,,cc-zero (PDMX),True,True,,QmVGb4n5v8NcEAG8MN6kPgwWobvrWk4hAYevVgoWh4j7Jz,1512,0.0
+pdmx,data/raw/pdmx/mxl/13/25/QmViZKrrZmogpjfxgNEMi2QGhwbrsbBgbfZTr2jQBNfLHh.mxl,mxl,Studies on Frederic Chopin's Op. 25 No. 1 version 1,op25-1,etude,,cc-zero (PDMX),True,True,,QmViZKrrZmogpjfxgNEMi2QGhwbrsbBgbfZTr2jQBNfLHh,1719,4.83
+pdmx,data/raw/pdmx/mxl/13/47/QmVUPitcLnkfSrSixMroyUsa3SxtKzjRAuDzvEdBJeDpsj.mxl,mxl,Prelude in C Minor Op. 28 No. 20 (Chopin) (Band Arrangement),op28-20,prelude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmVUPitcLnkfSrSixMroyUsa3SxtKzjRAuDzvEdBJeDpsj,690,4.87
+pdmx,data/raw/pdmx/mxl/13/34/QmVNPk5kTQna4fCJ7XzRiRhCwT2c5319rMGWtHBAxDiTio.mxl,mxl,Prélude e-moll,,prelude,,cc-zero (PDMX),True,True,,QmVNPk5kTQna4fCJ7XzRiRhCwT2c5319rMGWtHBAxDiTio,548,0.0
+pdmx,data/raw/pdmx/mxl/13/56/QmVzSp4XS2L3hBRbUAjLgD6eKkdRxKbmhMmhqkhDkZGRHe.mxl,mxl,Chopin Funeral March For Piano and Violin,op72-2,march,,cc-zero (PDMX),False,False,arrangement-or-complete,QmVzSp4XS2L3hBRbUAjLgD6eKkdRxKbmhMmhqkhDkZGRHe,2409,4.84
+pdmx,data/raw/pdmx/mxl/13/7/QmV8Ey85rFTZWRwPhyfVWwEGr8sbABtd7a2SPUCMbHV8qH.mxl,mxl,Homage to Chopin,,other,,cc-zero (PDMX),True,False,arrangement-or-complete,QmV8Ey85rFTZWRwPhyfVWwEGr8sbABtd7a2SPUCMbHV8qH,4469,4.83
+pdmx,data/raw/pdmx/mxl/5/30/QmfL5ffiKPto33RkaHmypncAM1cEqtdTVFJv8d9yN6PJMC.mxl,mxl,Schumann Carnaval - No. 12 Chopin (Piano solo),op9-12,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmfL5ffiKPto33RkaHmypncAM1cEqtdTVFJv8d9yN6PJMC,462,4.77
+pdmx,data/raw/pdmx/mxl/5/4/Qmf5D3f34C7Lj8mvguAp8c2CNeW7jNBrt3rLbE2Fsy3oUN.mxl,mxl,Chopin Fugue in A minor; B.144,b144,other,,cc-zero (PDMX),True,True,,Qmf5D3f34C7Lj8mvguAp8c2CNeW7jNBrt3rLbE2Fsy3oUN,756,0.0
+pdmx,data/raw/pdmx/mxl/5/29/QmfKqQVV895cz5Xoji2VvqbP1c1ntsLUZXdDNRs3p6QYXa.mxl,mxl,Chopin's Piano Concerto No.2 i. (complete),op21-mvt2,concerto,,cc-zero (PDMX),True,False,,QmfKqQVV895cz5Xoji2VvqbP1c1ntsLUZXdDNRs3p6QYXa,13310,4.82
+pdmx,data/raw/pdmx/mxl/5/32/QmfM3JtYkeZXaQbaDJrJV3V54mujUrEcGLBEn1djBtaUHM.mxl,mxl,Chopin 24 Préludes Opus 28,,prelude,,cc-zero (PDMX),True,True,,QmfM3JtYkeZXaQbaDJrJV3V54mujUrEcGLBEn1djBtaUHM,19256,4.86
+pdmx,data/raw/pdmx/mxl/5/55/QmfYhkdqC3bvjB8pF4NYQ7LT5GGjf8zLX5eFuS9A7S3s72.mxl,mxl,Chopin Frédéric Études Op. 10 3. Étude in F major The Horseman,op10-3,etude,,cc-zero (PDMX),True,True,,QmfYhkdqC3bvjB8pF4NYQ7LT5GGjf8zLX5eFuS9A7S3s72,1961,4.83
+pdmx,data/raw/pdmx/mxl/5/39/QmfQKXZf9jRfYbvmZU8usVRg2ktCbtqbsJG6inTLH19D6g.mxl,mxl,Revolutionary Etude,op10-12,etude,,cc-zero (PDMX),True,True,,QmfQKXZf9jRfYbvmZU8usVRg2ktCbtqbsJG6inTLH19D6g,2099,4.36
+pdmx,data/raw/pdmx/mxl/5/57/QmfZxcpega4LYA6jQk1aKrzTBV6eU72g6FP35tSwRsne3x.mxl,mxl,A Mazurka in the style of Chopin,,mazurka,,cc-zero (PDMX),True,False,arrangement-or-complete,QmfZxcpega4LYA6jQk1aKrzTBV6eU72g6FP35tSwRsne3x,854,0.0
+pdmx,data/raw/pdmx/mxl/5/34/QmfNseniSwST8r2CM6MKccHfJ4BB5rEu1MiZdmrP9kh2q2.mxl,mxl,Chopin Prélude No. 25 in C Minor Opus 45,op45,prelude,,cc-zero (PDMX),True,True,,QmfNseniSwST8r2CM6MKccHfJ4BB5rEu1MiZdmrP9kh2q2,1392,4.89
+pdmx,data/raw/pdmx/mxl/5/12/QmfBcXne3RYUgUuZPhqQqE4giJfdumupz4r86NE8ZEgdBz.mxl,mxl,Frédéric Chopin: Étude in C major Op.10 No.1 Waterfall,op10-1,etude,,cc-zero (PDMX),True,True,,QmfBcXne3RYUgUuZPhqQqE4giJfdumupz4r86NE8ZEgdBz,1337,4.79
+pdmx,data/raw/pdmx/mxl/5/53/QmfXBRaxJytdeDrGsEYhMvxFGC4rvmsUyD8QPZRmVKyR8Z.mxl,mxl,Ballade No. 1 Op. 23,op23,ballade,,cc-zero (PDMX),False,False,,QmfXBRaxJytdeDrGsEYhMvxFGC4rvmsUyD8QPZRmVKyR8Z,12500,0.0
+pdmx,data/raw/pdmx/mxl/6/44/QmNtuiddqWkrDtTncPH3QwkwLujXWifJQAYixtAguTxawj.mxl,mxl,Waltz in A Minor Chopin,b150,waltz,,cc-zero (PDMX),True,False,,QmNtuiddqWkrDtTncPH3QwkwLujXWifJQAYixtAguTxawj,1293,0.0
+pdmx,data/raw/pdmx/mxl/6/28/QmNkvT8jr5LJPb9Pu9hHsT9CMX1ghW3KAPbrrbuW2nBE7k.mxl,mxl,Bach: Polonaise in g Minor (BWV Anh. 125),,polonaise,,cc-zero (PDMX),False,False,arrangement-or-complete,QmNkvT8jr5LJPb9Pu9hHsT9CMX1ghW3KAPbrrbuW2nBE7k,732,4.84
+pdmx,data/raw/pdmx/mxl/6/36/QmNpeCoTD31owiERoqLHH5WkVv6GyJESZ15HrYuhevfJHV.mxl,mxl,Frederic chopin piano sonata 2 op35 3 funeral march,op72-2,sonata,,cc-zero (PDMX),True,True,,QmNpeCoTD31owiERoqLHH5WkVv6GyJESZ15HrYuhevfJHV,2043,4.16
+pdmx,data/raw/pdmx/mxl/6/43/QmNSn8BBhHpbU6w9fqkp5yCsXVtyY8fwh1BT16SSsZEdBL.mxl,mxl,Valse N 17 op. KKIVb11,,waltz,,publicdomain (PDMX),True,True,,QmNSn8BBhHpbU6w9fqkp5yCsXVtyY8fwh1BT16SSsZEdBL,920,4.83
+pdmx,data/raw/pdmx/mxl/6/31/QmNmv1gnb2tn1o1rQ812nAkorxXv71nN7tBFMvMMDRPaEJ.mxl,mxl,Åyczenie,,mazurka,,cc-zero (PDMX),False,True,,QmNmv1gnb2tn1o1rQ812nAkorxXv71nN7tBFMvMMDRPaEJ,63,0.0
+pdmx,data/raw/pdmx/mxl/6/57/QmNZWiQDkihd6C7DcmUFdeHWdGD3BjsWthdFjmRyWpdibm.mxl,mxl,Valse in B Minor (op. 69 No. 2 Excerpt),op69-2,waltz,,cc-zero (PDMX),True,True,,QmNZWiQDkihd6C7DcmUFdeHWdGD3BjsWthdFjmRyWpdibm,683,4.83
+pdmx,data/raw/pdmx/mxl/6/34/QmNN6zfcoxEFByxwrsrpuVGMBeRZqfMzDq7p3SRKRjcwC7.mxl,mxl,Nocturne Op 9 No 2 (Easy Piano Version),op9-2,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmNN6zfcoxEFByxwrsrpuVGMBeRZqfMzDq7p3SRKRjcwC7,176,4.77
+pdmx,data/raw/pdmx/mxl/15/11/QmXbdBydfoUqDzJHDkGP3DC1LZnZSN5qQRnB8Ldc9JdQr3.mxl,mxl,Chopin Valse_Op._64_No._2 for Viola,,waltz,,cc-zero (PDMX),True,False,arrangement-or-complete,QmXbdBydfoUqDzJHDkGP3DC1LZnZSN5qQRnB8Ldc9JdQr3,369,0.0
+pdmx,data/raw/pdmx/mxl/15/11/QmXbFWcmEEAe6iErN3yVdL21iXXPk6yktQihaoYcjeMW8s.mxl,mxl,Nocturne (F.Chopin Op.55. No.2),op55-2,nocturne,,cc-zero (PDMX),True,True,,QmXbFWcmEEAe6iErN3yVdL21iXXPk6yktQihaoYcjeMW8s,1552,4.91
+pdmx,data/raw/pdmx/mxl/15/30/QmXLvpURSXcYETq2hFDZ84LTiVs8v4jMQbxaarhA5oe8sx.mxl,mxl,Mazurka in D major Op. 33 No. 2 - Frédéric Chopin - 1838,op33-2,mazurka,,cc-zero (PDMX),False,True,,QmXLvpURSXcYETq2hFDZ84LTiVs8v4jMQbxaarhA5oe8sx,2022,4.9
+pdmx,data/raw/pdmx/mxl/15/44/QmXt21bjNX1ZrbfXmNKuDtXNv73njXrYAsadwZNiNSPeva.mxl,mxl,Chopin. Nocturne 0p9:1 arr. guitar solo G Dempsey,,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmXt21bjNX1ZrbfXmNKuDtXNv73njXrYAsadwZNiNSPeva,1054,4.9
+pdmx,data/raw/pdmx/mxl/15/46/QmXuaSpKjt2d9DGbnQ9wX6jnKJVcL2fAXkuKPM89ErM5Zf.mxl,mxl,Chopin: Cantabile in B-flat major,b84,other,,cc-zero (PDMX),False,False,,QmXuaSpKjt2d9DGbnQ9wX6jnKJVcL2fAXkuKPM89ErM5Zf,242,4.84
+pdmx,data/raw/pdmx/mxl/15/10/QmXA5GRZwtu5SHqhpGGfEvnrL9NfnmxoGXuoKRX5EvBGqd.mxl,mxl,Chopin - Trois Valses (Op. 64) - 2. Tempo giusto in Câ minor,op64-2,waltz,,cc-zero (PDMX),False,True,,QmXA5GRZwtu5SHqhpGGfEvnrL9NfnmxoGXuoKRX5EvBGqd,1892,4.66
+pdmx,data/raw/pdmx/mxl/15/3/QmX4y9HqzeCv1rTcbd5dCjkJKEC5yyjNagY3VRm6MPqyHp.mxl,mxl,Fantasie Impromptu (F.Chopin. Op.66.),op66,impromptu,,cc-zero (PDMX),True,True,,QmX4y9HqzeCv1rTcbd5dCjkJKEC5yyjNagY3VRm6MPqyHp,3376,4.84
+pdmx,data/raw/pdmx/mxl/15/6/QmX7FqRKaQ9rxcr6jHhSxUVnvwCPhssmEKuxRu1rmWsoEw.mxl,mxl,Douze Études op. 25 (full),,etude,,cc-zero (PDMX),True,False,arrangement-or-complete,QmX7FqRKaQ9rxcr6jHhSxUVnvwCPhssmEKuxRu1rmWsoEw,24801,4.91
+pdmx,data/raw/pdmx/mxl/15/55/QmXYydsbwhcPbYvpqgM5bz2npx6Jmjamr3Hoccz2geJdLr.mxl,mxl,Nocturne 4 in F major,op15-1,nocturne,,cc-zero (PDMX),True,True,,QmXYydsbwhcPbYvpqgM5bz2npx6Jmjamr3Hoccz2geJdLr,1822,0.0
+pdmx,data/raw/pdmx/mxl/15/36/QmXp4fxJiRP6dU5uYHgZd5FourTmjd4yPjkg6o5Zp5kR9s.mxl,mxl,Waltz in E-flat major B.133 Posthumous - Frédéric Chopin,b133,waltz,,cc-zero (PDMX),False,True,,QmXp4fxJiRP6dU5uYHgZd5FourTmjd4yPjkg6o5Zp5kR9s,492,4.81
+pdmx,data/raw/pdmx/mxl/15/43/QmXSKixSsPLd7Cbgzey15tWvc8vq3sD6FwFMdjsgUzJmkE.mxl,mxl,Nocturne (Short Version),op9-2,nocturne,,cc-zero (PDMX),True,True,,QmXSKixSsPLd7Cbgzey15tWvc8vq3sD6FwFMdjsgUzJmkE,262,4.85
+pdmx,data/raw/pdmx/mxl/15/31/QmXmyTwDEw3ffw6L3Bf7ijfGTCcsSDQPh1WD4s4LZQ57XS.mxl,mxl,Secret - Piano battle part one,,etude,,cc-zero (PDMX),False,False,arrangement-or-complete,QmXmyTwDEw3ffw6L3Bf7ijfGTCcsSDQPh1WD4s4LZQ57XS,463,4.62
+pdmx,data/raw/pdmx/mxl/15/42/QmXswqaKg3zooREQM5Tb9J64SegsnmPJUU1p5HwG1ACmMR.mxl,mxl,Nocturne Op.9 No.2,op9-2,nocturne,,cc-zero (PDMX),True,True,,QmXswqaKg3zooREQM5Tb9J64SegsnmPJUU1p5HwG1ACmMR,1316,0.0
+pdmx,data/raw/pdmx/mxl/15/27/QmXJWWYERVS7xV3NiNahPD9VRTw1pMcawAPuBMnXRC1FAp.mxl,mxl,Nocturne Opus 27:2 Chopin arr. Dempsey (simpler version),,nocturne,,cc-zero (PDMX),True,False,arrangement-or-complete,QmXJWWYERVS7xV3NiNahPD9VRTw1pMcawAPuBMnXRC1FAp,1644,0.0
+pdmx,data/raw/pdmx/mxl/15/39/QmXQrHJn5HY6pFY2jYeaKp4idtbn5pFKiTWSF6gfUG6nBG.mxl,mxl,Nocturne in E flat Op. 9 No. 2 with variants transmitted by Mikuli,op9-2,nocturne,,cc-zero (PDMX),False,True,,QmXQrHJn5HY6pFY2jYeaKp4idtbn5pFKiTWSF6gfUG6nBG,1419,4.69
+pdmx,data/raw/pdmx/mxl/15/14/QmXCWe8Hz8rLRPM9iVDWHHgRsfdoCXqupuXt95nsAm7dTs.mxl,mxl,Nocturne in C Minor (posth.) - B108 - Comparative Analysis of Editions,b108,nocturne,,cc-zero (PDMX),False,False,,QmXCWe8Hz8rLRPM9iVDWHHgRsfdoCXqupuXt95nsAm7dTs,2507,4.85
+pdmx,data/raw/pdmx/mxl/15/49/QmXVU4qUGq4J2q3q6Qe67fxxrkCa1pugvxo83R3vi3KjRZ.mxl,mxl,Prelude Op.28 No.4 in E Minor,op28-4,prelude,,cc-zero (PDMX),True,False,,QmXVU4qUGq4J2q3q6Qe67fxxrkCa1pugvxo83R3vi3KjRZ,668,0.0
+pdmx,data/raw/pdmx/mxl/15/19/QmXfsufN6c4bKT27xkebfWYrhuHspwYwV9ysUphZTqppdR.mxl,mxl,Chopin Frédéric Études Op. 10 4. Étude in A minor Paganini,op10-4,etude,,cc-zero (PDMX),True,True,,QmXfsufN6c4bKT27xkebfWYrhuHspwYwV9ysUphZTqppdR,2253,0.0
+pdmx,data/raw/pdmx/mxl/15/33/QmXnhQJy7fQLcWkcmFj1kGJtgEZrmCWgc4pHsFrFUd5xb9.mxl,mxl,Chopin Nocturne in D-Flat Major Op. 27 No. 2,op27-2,nocturne,,cc-zero (PDMX),True,True,,QmXnhQJy7fQLcWkcmFj1kGJtgEZrmCWgc4pHsFrFUd5xb9,1872,4.87
+pdmx,data/raw/pdmx/mxl/15/56/QmXznLkdqCM1MdhRK1bcbKNfGmVDEC8ea4SRjHCzhZQae1.mxl,mxl,Valse de Chopin en La majeur / Chopin Waltz but in A Major,b150,waltz,,cc-zero (PDMX),True,True,,QmXznLkdqCM1MdhRK1bcbKNfGmVDEC8ea4SRjHCzhZQae1,920,0.0
+pdmx,data/raw/pdmx/mxl/15/7/QmX8vPWgtgQapKMw2n1EkUJ8Y6ir21WPKuKB5pFCpdHD3b.mxl,mxl,Prélude No. 3 In G Major Op. 28 - Frédéric Chopin,op28-3,prelude,,cc-zero (PDMX),False,True,,QmX8vPWgtgQapKMw2n1EkUJ8Y6ir21WPKuKB5pFCpdHD3b,669,4.87
+pdmx,data/raw/pdmx/mxl/15/12/QmXBJamX5wY9UYT9FiFwspcgFa7gBbL2GN4zdHFJLagS4X.mxl,mxl,Nocturne but it's jazz,op9-2,nocturne,,cc-zero (PDMX),True,False,,QmXBJamX5wY9UYT9FiFwspcgFa7gBbL2GN4zdHFJLagS4X,311,4.69
+music21,data/raw/music21_corpus/mazurka06-2.krn,krn,mazurka06-2,op6-2,mazurka,,music21 corpus (KernScores),False,True,,mazurka06-2,7983,

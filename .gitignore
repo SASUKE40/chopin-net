@@ -1,2 +1,6 @@
 _site/
 node_modules/
+.venv/
+data/
+tools/
+__pycache__/
