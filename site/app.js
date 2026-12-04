@@ -417,15 +417,42 @@ class AbcPlayer extends BasePlayer {
   }
 }
 
+// Tone.js makes its audio context when the bundle loads, with the "interactive"
+// latency hint. On phones the small output buffer can underrun in dense
+// passages, which gives crackle. Request the "playback" hint for that context.
+function withPlaybackLatency(load) {
+  const Native = window.AudioContext;
+  if (!Native) return load();
+  window.AudioContext = class extends Native {
+    constructor(options = {}) {
+      super({ ...options, latencyHint: "playback" });
+    }
+  };
+  return load().finally(() => (window.AudioContext = Native));
+}
+
+// Magenta sends all voices to the Tone.js output at full level. A loud chord
+// goes above full scale and clips. Lower the output and limit the peaks.
+const MIDI_OUTPUT_DB = -4;
+const MIDI_LIMIT_DB = -1;
+function configureMidiOutput() {
+  const out = window.Tone.getDestination();
+  out.volume.value = MIDI_OUTPUT_DB;
+  out.chain(new window.Tone.Limiter(MIDI_LIMIT_DB));
+}
+
 let midiBundle;
 function loadMidiBundle() {
-  midiBundle ??= new Promise((resolve, reject) => {
-    const s = document.createElement("script");
-    s.src = MIDI_PLAYER_BUNDLE;
-    s.onload = resolve;
-    s.onerror = reject;
-    document.head.appendChild(s);
-  });
+  midiBundle ??= withPlaybackLatency(
+    () =>
+      new Promise((resolve, reject) => {
+        const s = document.createElement("script");
+        s.src = MIDI_PLAYER_BUNDLE;
+        s.onload = resolve;
+        s.onerror = reject;
+        document.head.appendChild(s);
+      }),
+  ).then(configureMidiOutput);
   return midiBundle;
 }
 
