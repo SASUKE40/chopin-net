@@ -39,14 +39,99 @@ body {
   line-height: 1;
 }
 
+.masthead h1 a { color: inherit; text-decoration: none; }
 .masthead h1 span { color: var(--accent); }
 
+body.detail .masthead { padding-block: clamp(20px, 4vw, 36px) clamp(14px, 3vw, 24px); }
+body.detail .masthead h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); }
+
 main {
-  width: min(980px, 100% - 24px);
+  position: relative;
+  width: min(1080px, 100% - 24px);
   margin: 0 auto;
   padding-bottom: calc(64px + env(safe-area-inset-bottom));
+}
+
+/* ---------- grid ---------- */
+
+.grid {
   display: grid;
-  gap: clamp(20px, 4vw, 36px);
+  grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+  gap: clamp(14px, 2.5vw, 24px);
+}
+
+body.detail .grid { display: none; }
+
+.card {
+  position: relative;
+  min-width: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02), 0 14px 30px -24px rgba(60, 40, 20, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  overflow: clip;
+}
+
+.card:hover { transform: translateY(-2px); box-shadow: 0 1px 0 rgba(0, 0, 0, 0.02), 0 22px 40px -26px rgba(60, 40, 20, 0.5); }
+
+.card > a { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+.card > a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: var(--radius); }
+
+.thumb {
+  aspect-ratio: 16 / 10;
+  display: grid;
+  place-items: center;
+  padding: 14px 16px;
+  background: linear-gradient(180deg, #fffefb, #faf5ea);
+  border-top: 1px solid var(--line);
+}
+
+.thumb { position: relative; overflow: hidden; margin-top: auto; }
+.thumb > div { position: absolute; inset: 14px 16px; }
+.thumb svg { display: block; width: 100%; height: 100%; }
+.thumb svg.roll rect { fill: var(--ink); opacity: 0.75; }
+
+.card h2 {
+  margin: 0;
+  padding: 16px 18px 14px;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1.3rem;
+  line-height: 1.15;
+}
+
+.play.mini {
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+  width: 38px;
+  height: 38px;
+}
+
+.play.mini svg { width: 16px; height: 16px; }
+.card.playing .play.mini { background: var(--accent); }
+
+@media (max-width: 560px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .card { border-radius: 14px; }
+  .card h2 { font-size: 1.05rem; padding: 12px 12px 10px; }
+  .thumb { aspect-ratio: 4 / 3; }
+  .thumb > div { inset: 8px; }
+  .play.mini { right: 8px; bottom: 8px; width: 34px; height: 34px; }
+  .play.mini svg { width: 14px; height: 14px; }
+}
+
+/* ---------- detail ---------- */
+
+body:not(.detail) .stage,
+.stage > .piece:not(.current) {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .piece {
@@ -57,9 +142,31 @@ main {
   overflow: clip;
 }
 
+.piece-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: clamp(16px, 3.5vw, 28px) clamp(14px, 4vw, 36px) 0;
+}
+
+.back {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  margin-left: -8px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--ink);
+  transition: background 0.2s ease;
+}
+
+.back:hover { background: var(--accent-soft); }
+.back:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.back svg { width: 22px; height: 22px; }
+
 .piece h2 {
   margin: 0;
-  padding: clamp(20px, 4vw, 32px) clamp(18px, 4vw, 36px) 0;
   font-family: var(--serif);
   font-weight: 600;
   font-size: clamp(1.6rem, 4.5vw, 2.2rem);
@@ -99,10 +206,10 @@ main {
 .play:focus-visible, .progress:focus-visible, .tempo input:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .play svg { width: 20px; height: 20px; }
 .play .i-pause, .play .i-spin { display: none; }
-.piece.playing .play .i-play { display: none; }
-.piece.playing .play .i-pause { display: block; }
-.piece.loading .play .i-play, .piece.loading .play .i-pause { display: none; }
-.piece.loading .play .i-spin { display: block; animation: spin 0.9s linear infinite; }
+:is(.piece, .card).playing .play .i-play { display: none; }
+:is(.piece, .card).playing .play .i-pause { display: block; }
+:is(.piece, .card).loading .play .i-play, :is(.piece, .card).loading .play .i-pause { display: none; }
+:is(.piece, .card).loading .play .i-spin { display: block; animation: spin 0.9s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
 .progress {
