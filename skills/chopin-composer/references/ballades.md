@@ -3,9 +3,11 @@
 This file gives an analysis of the four Ballades and a procedure to compose a ballade-like piece.
 The data comes from `scripts/analyze_ballades.py` (output: `results/analysis/ballades.json`).
 The scores are the NIFC first-edition encodings in `scores/nifc/` (op23, op38, op47, op52).
+For proportions, golden section, joins, phrase irregularity, tempo freedom and ABC freedom markers, read `ballade-freedom-and-structure.md`.
 
-The bar numbers are the bar numbers of these encodings.
-Op. 38 starts at bar 0 (a pickup bar). Some bar numbers are different from modern editions by one bar (for example, the Op. 23 coda starts at bar 207 here and at bar 208 in modern editions).
+All bar numbers are modern bar numbers (Henle and PWM). Op. 38 starts at bar 0 (a pickup bar).
+`scores/nifc/op47.krn` is the Breitkopf first edition. It has one bar less near bar 137. Thus, from bar 138, its numbers are one less than the numbers in this file.
+`scripts/collect_ballades.py` aligns all encodings and writes the offsets (`results/analysis/ballade_encodings.json`).
 "Density" is the mean number of notes in each bar, in a window of 4 bars.
 The key names come from a key tracker that uses windows of 6 bars. Short tonicizations can show as key areas.
 
@@ -13,14 +15,14 @@ The key names come from a key tracker that uses windows of 6 bars. Short toniciz
 
 | Feature | Op. 23 G minor | Op. 38 F major | Op. 47 A-flat major | Op. 52 F minor |
 | --- | --- | --- | --- | --- |
-| Bars | 264 | 204 | 240 | 239 |
+| Bars | 264 | pickup + 203 | 241 | 239 |
 | Meter | 4/4 intro, 6/4, 2/2 coda | 6/8 | 6/8 | 6/8 |
 | Introduction | 7 bars, Largo, unison from A-flat (N of G minor) | T1 starts at once on one repeated note | none (T1 is the start) | 7 bars, Andante con moto, on V (C major) |
 | T1 | G minor waltz-song (bar 8) | F major siciliano (bar 2) | A-flat dialogue (bar 1) | F minor waltz-song (bar 8) |
 | T2 | E-flat major (VI), bar 68 | A minor (iii), Presto con fuoco, bar 46 | F major (VI), bar 52 | B-flat major (IV), bar 84 |
-| T2 apotheosis | A major and E major, ff, bars 106-124 | T2 in D minor and A minor, bars 138-166 | C-sharp minor, ff 172 | D-flat major, bars 168-194 |
-| Coda | Presto con fuoco 2/2, bars 207-264 | Agitato in A minor, bars 167-203 | A-flat apotheosis, bars 210-240 | F minor, bars 211-239, density 43 |
-| Loudest marks (ff/fff) | 106, 124, 154, 257, 258 | 46, 68, 110, 135, 164 | 81, 172 | 71, 223, 231 |
+| T2 apotheosis | A major and E major, ff, bars 106-125 | T2 in D minor and A minor, bars 140-166 | C-sharp minor, ff 173 | D-flat major, bars 168-194 |
+| Coda | Presto con fuoco 2/2, bars 208-264 | Agitato in A minor, bars 167-203 | A-flat apotheosis, bars 213-241 | F minor, bars 211-239, density 37 |
+| Loudest marks (ff/fff) | 106, 124, 154, 257, 258 | 46, 68, 110, 135, 164 | 81, 173, 213 | 70-71, 201-202, 223, 231 |
 | Melody range | MIDI 26-95 (full piece) | 26-93 | 24-96 | 24-95 |
 
 Rules from this table:
@@ -28,14 +30,14 @@ Rules from this table:
 - Use two contrasting themes. T1 is a lyrical theme in a dance meter. T2 is a contrast in a third-related key (VI, III, iii or IV).
 - Bring back T2 in a new key, louder, with a fuller texture (an apotheosis).
 - Make the reprise shorter than the exposition. Change the order or the key of the themes in the reprise.
-- Put the strongest climax in the coda. The coda is the densest section (Op. 52: 43 notes in each bar; Op. 23: fff at bars 257-258).
+- Put the strongest climax in the coda. The coda is the densest section (Op. 52: 37 notes in each bar; Op. 23: fff at bar 258).
 - Ballades have more pedal points (7 in 100 bars) and dim7 chords (11 in 100 bars) than the small genres. They have a wide melody range (57 semitones).
 
 ## Ballade No. 1 in G minor, Op. 23
 
 | Bars | Section | Key | Texture and marks |
 | --- | --- | --- | --- |
-| 1-7 | Introduction, Largo, pesante, 4/4 | A-flat (Neapolitan) to the unresolved "question" chord | unison octaves that go up, then a dissonant chord with a fermata |
+| 1-7 | Introduction, Lento (modern editions: Largo), pesante, 4/4 | A-flat (Neapolitan) to the unresolved "question" chord | unison octaves that go up, then a held dissonant chord (no fermata) |
 | 8-35 | T1, Moderato, 6/4 | G minor | wide broken chords and sustained bass; density 18; ritenuto at 31 |
 | 36-67 | Transition | G minor to F major (V of E-flat) | agitato at 40, sempre più mosso at 45; density 21; calando and smorzando at 63-64 |
 | 68-93 | T2, Meno mosso, sotto voce | E-flat major (VI) | wide broken chords; density 10-14; T2 returns exactly at 68 and 76 |
@@ -43,12 +45,12 @@ Rules from this table:
 | 106-125 | T2 apotheosis | A major (ff at 106), then E major (fff at 124) | bass and chords; density 23-26; climax windows 105-108 and 121-124 |
 | 126-165 | Episode (più animato at 126) | E-flat major, waltz-like; F-sharp minor at 152-157 | ff at 154; density 27 |
 | 166-193 | T2 in the reprise | E-flat major | wide broken chords |
-| 194-206 | T1 in the reprise (shortened) | G minor | the reprise has the themes in the reverse sequence (T2, then T1) |
-| 207-264 | Coda, Presto con fuoco, 2/2 | G minor (C minor at 217-221) | ff/fff at 257-258; the end has chromatic scales in octaves and tonic chords |
+| 194-207 | T1 in the reprise (shortened) | G minor | the reprise has the themes in the reverse sequence (T2, then T1) |
+| 208-264 | Coda, Presto con fuoco, 2/2 | G minor (C minor at 217-221) | ff/fff at 257-258; the end has chromatic scales in octaves and tonic chords |
 
 Notes:
 
-- **Introduction.** The unison line starts on the Neapolitan chord (A-flat). It goes up through two octaves. It stops on a dissonant chord with a fermata. Thus the first sound of the piece is a question, not the tonic.
+- **Introduction.** The unison line starts on the Neapolitan chord (A-flat). It goes up through two octaves. It stops on a held dissonant chord. Neither the first edition nor the modern edition has a fermata there. Thus the first sound of the piece is a question, not the tonic.
 - **Theme transformation.** T2 is soft in E-flat major (density 10). It comes back ff in A major and E major (density 23-26), with the bass and chords pattern in place of wide broken chords.
 - **Meter.** The 6/4 bar is two beats of three quarter notes. In T1, the LH has a rest on each main beat and plays short notes on the second and third quarter notes (see `excerpts/ballade-op23-theme.abc`). This off-beat accompaniment gives a hesitant waltz. The coda changes to 2/2 for more drive.
 - **Coda.** The coda is a new theme. It does not use T1 or T2. It has a strong rhythm, many chords, a final run in octaves, and loud tonic chords.
@@ -62,7 +64,8 @@ Notes:
 | 82-106 | T1, Tempo primo | F major, then A minor, E-flat minor, B major | T1 develops in far keys |
 | 107-139 | Development, stretto più mosso | E minor, C major, F major, G minor | ff at 110 and 135; octaves in the LH |
 | 140-166 | T2 again, Presto con fuoco | D minor to A minor | density 24-28; ff at 164 |
-| 167-203 | Coda | A minor (the key signature changes at 167) | agitato, then a quiet reminiscence of T1 in A minor (188-203) |
+| 167-195 | Coda, Agitato | A minor (the key signature changes at 167) | density 33 |
+| 196-203 | T1 reminiscence, Tempo primo | A minor | pp; slow and thin (density 10) |
 
 Notes:
 
@@ -78,11 +81,11 @@ Notes:
 | 52-64 | T2, mezza voce | F major (with its dominant C) | a dance theme with repeated notes and an upbeat |
 | 65-101 | Episode | F minor and C minor | ff at 81; climax window 81-84 (density 25) |
 | 102-115 | T2 again | C major (exact return at 105) | T1 fragments at 102 and 111 |
-| 116-144 | Development | E-flat, A-flat, then D-flat (C-sharp) major | wide broken chords |
-| 145-153 | T1 and T2 together | A-flat major | the two themes combine |
-| 154-191 | T2 in minor | C-sharp minor (key signature of four sharps at 155); B major at 180-184 | ff at 172; density 24; broken chords |
-| 192-209 | Dominant preparation | F minor, G minor areas over E-flat | key signature of A-flat at 192 |
-| 210-240 | T1 apotheosis and coda | A-flat major | ff; density 28.5 (bars 210-220) |
+| 116-145 | Development | E-flat, A-flat, then D-flat (C-sharp) major | wide broken chords; sostenuto at 136 |
+| 146-156 | T1 and T2 together | A-flat major | the two themes combine |
+| 157-193 | T2 in minor | C-sharp minor (key signature of four sharps at 157); B major at 181-185 | ff at 173; density 24; broken chords |
+| 194-212 | Dominant preparation | F minor, G minor areas over E-flat | key signature of A-flat at 194 |
+| 213-241 | T1 apotheosis and coda | A-flat major | ff at 213; density 24 |
 
 Notes:
 
@@ -99,25 +102,25 @@ Notes:
 | 58-75 | T1 variation 1 | F minor area | counterpoint; density 41; ff at 71; climax window 69-72 |
 | 76-99 | Transition and T2 | B-flat major (T2 at 84 and 92), E-flat at 95-99 | soft chorale-like theme |
 | 100-127 | Development | A minor at 104-107, A-flat at 112-120 | |
-| 128-135 | Introduction motif | A major (C-sharp minor at 126-129) | a false reprise in a far key |
-| 136-151 | T1 in the reprise | F minor (B-flat minor colour) | canonic entries |
+| 129-134 | Introduction motif | A major (C-sharp minor at 126-129) | a false reprise in a far key; cadenza at 134 (72 grace notes, fermatas) |
+| 135-151 | T1 in the reprise | F minor (B-flat minor colour) | canonic entries |
 | 152-167 | T1 variation 2 | F minor area | wide broken chords; density 25-27 |
 | 168-194 | T2 apotheosis | D-flat major | wide broken chords; density 33 |
-| 195-200 | Build-up | F minor | density 34 |
-| 201-210 | Pause before the coda | soft chords on V (C major) | density 8 |
-| 211-239 | Coda | F minor | density 43; ff at 223 and 231; climax window 221-224 |
+| 195-202 | Build-up | F minor | density 29; fff at 201-202; fermata at 202 |
+| 203-210 | Pause before the coda | soft chords on V (C major) | density 6 |
+| 211-239 | Coda | F minor | density 37; ff at 223 and 231; climax window 221-224 |
 
 Notes:
 
-- **Variation form inside sonata form.** T1 comes back as variations with more notes each time (density 20, then 41, then 25-33).
-- **Pause before the coda.** Very soft chords (density 8) come just before the densest music of the piece (density 43). The contrast makes the coda stronger.
+- **Variation form inside sonata form.** T1 comes back as variations with more notes each time (density 20, then 41, then 26-31).
+- **Pause before the coda.** Very soft chords (density 6) come just before the densest music of the piece (density 37). The contrast makes the coda stronger.
 
 ## Meter
 
 - **6/8 and 6/4.** Count two beats in each bar. Each beat has three parts.
   Most frequent beat-1 patterns: six sixteenths (300 bars), quarter and eighth (168), three eighths (160).
 - **LH.** Put a bass note on the first part of each beat. Put two chords on the other parts (bass and chords 27%). Or use wide broken chords (24%).
-- **Hemiola.** Before a cadence, group the six eighths as three quarter notes.
+- **Off-beat accompaniment and syncopation.** The analysis found no strict hemiola. Chopin uses an LH off the beat (Op. 23 T1) and syncopated melody notes (Op. 47).
 - **Tempo, not meter.** Make contrast with a new tempo in the same meter (Op. 38: Andantino, then Presto con fuoco). Change the meter only for the introduction or the coda (Op. 23: 4/4, 6/4, 2/2).
 
 ## Harmonic signatures
@@ -174,19 +177,20 @@ For a full ballade, multiply each section length by about 2.5.
    - The loudest dynamic is in the coda or the apotheosis.
    - The density is highest in the coda.
    - Each theme comes back in a transformed version (new key, new texture, new tempo or new ornaments).
-9. **Validate.** Run `scripts/check_abc.py`. Do the self-check list in `SKILL.md`.
+9. **Add the freedom.** Do the recipe and the checklist in `ballade-freedom-and-structure.md`.
+10. **Validate.** Run `scripts/check_abc.py`. Do the self-check list in `SKILL.md`.
 
 ## Example
 
-`examples/chopin-composer-ballade-in-d-minor.abc` uses this procedure (89 bars, about 3 minutes):
+`examples/chopin-composer-ballade-in-d-minor.abc` uses this procedure and the freedom recipe (89 bars, about 3 minutes 25 seconds):
 
 | Bars | Section | Key | Model |
 | --- | --- | --- | --- |
 | 1-4 | Introduction, Largo 4/4, unison octaves from E-flat to a fermata chord | E-flat (N) to V | Op. 23 bars 1-7 |
 | 5-20 | T1, Moderato 6/8, sotto voce, bass and two chords | D minor | Op. 52 T1 |
-| 21-28 | Transition, agitato, lament bass D-C#-C-B-Bb-A, then C7 | D minor to F | Op. 23 bars 36-67 |
+| 21-28 | Transition, agitato (direct join), lament bass D-C#-C-B-Bb-A, then C7; rit. and smorz. into T2 | D minor to F | Op. 23 bars 36-67 |
 | 29-44 | T2, meno mosso, wide broken chords; elision at bar 37 | F major (III) | Op. 23 T2 |
-| 45-56 | Development: T1 head in octaves (G minor, A minor), stretto over an A pedal, E7 arpeggios | iv, v, V/V | Op. 23 bars 94-105 |
-| 57-65 | T2 apotheosis, ff, con forza, octaves and full chords | A major (V) | Op. 23 bars 106-125 |
-| 66-73 | T1 reprise, p, fioriture, grace notes, trill | D minor | Op. 52 T1 variations |
-| 74-89 | Coda, Presto con fuoco 2/2: i-iv-V7-i, Neapolitan, German sixth, lament bass, fff, chromatic octaves | D minor | Op. 23 coda |
+| 45-56 | Development: T1 head in octaves (G minor, A minor), stretto over an A pedal, E7 arpeggios; no rit. into the apotheosis | iv, v, V/V | Op. 23 bars 94-105 |
+| 57-65 | T2 apotheosis, ff, con forza, octaves and full chords; bar 65 is a free 9/8 bar with a run of 7 and a fermata on A7 | A major (V) | Op. 23 bars 106-125; Op. 38 bar 45 |
+| 66-73 | T1 reprise, a tempo, p, fioriture, grace notes, trill | D minor | Op. 52 T1 variations |
+| 74-89 | Coda, Presto con fuoco 2/2: i-iv-V7-i, Neapolitan, German sixth, lament bass, fff, riten. and accel., chromatic octaves | D minor | Op. 23 coda (bars 252-259) |

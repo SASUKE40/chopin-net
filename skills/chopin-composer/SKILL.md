@@ -16,6 +16,7 @@ Each number is a median or a rate per 100 bars, unless the text gives a differen
 | `references/genre-patterns.md` | Form, meter, tempo, texture and rhythm targets for each genre |
 | `references/harmony.md` | Harmonic recipes: progressions, applied dominants, Neapolitan, augmented sixths, dim7, pedal points, cadences |
 | `references/ballades.md` | Section maps of the four Ballades and a step procedure for a ballade-like piece |
+| `references/ballade-freedom-and-structure.md` | Ballade proportions, climax placement, section joins, phrase and tempo freedom, a recipe, ABC freedom markers, and a checklist |
 | `references/annotated-excerpts.md` | Short Chopin excerpts in ABC, with notes |
 | `references/abc-piano.md` | ABC rules for two-staff piano music, and a list of decorations |
 | `references/existing-skills.md` | Other music-composition skills and tools, and the parts that this skill uses |
@@ -39,6 +40,7 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
    Add one or two irregular phrases. Use a 1-bar extension, or an elision where a cadence bar also starts the next phrase.
    For small genres, use ternary form A B A' (the reprise of the opening occurs in 70 of 190 works).
    For a ballade, use the section plan in `references/ballades.md`.
+   Then do the recipe in `references/ballade-freedom-and-structure.md`: proportions, climaxes, join types and the place of each free bar.
 3. **Make a key plan.**
    Select the second key area. The most frequent targets are III, V and vi (relative to the home key).
    In minor keys, use III (the relative major) or VI. In major keys, use V, vi or a third relation (bVI, III).
@@ -60,6 +62,8 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
 7. **Add ornaments, dynamics and pedal.**
    Add grace notes (about 20 in 100 bars; 47 in nocturnes) and trills (polonaises: 11 in 100 bars).
    In nocturnes and ballades, add fioriture: tuplets of 5 or more notes, for example `(7:4:7`.
+   Write each tuplet with three numbers, and use only one digit for each number. Divide a longer run into two tuplets.
+   For a ballade, write the tempo freedom with the markers in `references/ballade-freedom-and-structure.md` ("rit.", "a tempo", `!fermata!`, `||` at each join).
    Add a hairpin about every 5 bars and a dynamic mark about every 17 bars.
    Pedal marks are frequent in the corpus (54 in 100 bars; nocturnes 115).
    The performance renderer adds the pedal at each change of harmony. Thus, you do not have to write pedal marks.
@@ -111,6 +115,7 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
 - [ ] The melody is not doubled in parallel octaves or fifths with the bass, except in unison passages for effect.
 - [ ] The right hand has ornaments, and the reprise has more ornaments than the first statement.
 - [ ] Dynamics and hairpins show the shape of each phrase. The climax of the piece has the loudest dynamic.
+- [ ] For a ballade, the checklist in `references/ballade-freedom-and-structure.md` is complete.
 - [ ] The `.mid` file comes from `scripts/perform/perform.py` and is newer than the `.abc` file.
 - [ ] The `.abc` and `.mid` files have the same base name and are in a folder that the site scans (`pieces/`, `examples/`, `skills/*/examples/`, `skills/*/pieces/`).
 
@@ -118,10 +123,11 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
 
 - `examples/chopin-composer-mazurka-in-a-minor.abc`: a 32-bar mazurka in A minor (A B A'), about 50 seconds.
   It has a dotted figure on beat 1, agogic and accent marks on beats 2 and 3, a V7/iv, an N6 cadence, and a B section in F major with a Lydian B natural over a drone fifth.
-- `examples/chopin-composer-ballade-in-d-minor.abc`: an 89-bar condensed ballade in D minor, about 3 minutes 20 seconds.
+- `examples/chopin-composer-ballade-in-d-minor.abc`: an 89-bar condensed ballade in D minor, about 3 minutes 25 seconds.
   It has a Largo introduction in 4/4, T1 in 6/8, T2 in F major (III), a development over a dominant pedal, a T2 apotheosis in A major, a varied reprise, and a Presto con fuoco coda in 2/2.
+  The tempo words, the fermatas and the free 9/8 bar are at the section joins, as in `references/ballade-freedom-and-structure.md`.
 
 ## Limits
 
 - The chord numbers come from a heuristic chord labeller. It agrees well with expert labels for dim7 (r = 0.88) and applied dominants (r = 0.64). It counts too few augmented sixths and too many modulations. For those devices, use the DCML numbers in `references/harmony.md`.
-- The bar numbers of the Ballades come from the first editions (NIFC). They can be different from modern editions by one bar.
+- The Ballade references use modern bar numbers. `scripts/collect_ballades.py` gives the offsets of the other encodings.

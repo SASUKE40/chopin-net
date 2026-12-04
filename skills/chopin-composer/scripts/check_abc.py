@@ -167,6 +167,14 @@ def main() -> int:
             (errors if f in "XMLK" else warns).append(f"missing header field {f}:")
     for m in re.finditer(r"\(\d+(?::\d*){0,2}\)", text):
         errors.append(f"tuplet opener followed by ')': {m.group(0)} (write '(7:4:7abc', not '(7:4:7)abc')")
+    body_lines = "\n".join(l for l in text.splitlines() if not re.match(r"^[A-Za-z]:|^%", l))
+    body_lines = re.sub(r'"[^"]*"|![^!\s]*!', "", body_lines)
+    for m in re.finditer(r"\((\d{2,})(?::\d*){0,2}", body_lines):
+        errors.append(f"tuplet number with two digits: {m.group(0)} (perform.py reads one digit only; "
+                      "divide the run, for example '(6:4:6' and '(5:4:5')")
+    for m in re.finditer(r"\(([579])(?![:\d])", body_lines):
+        warns.append(f"tuplet '{m.group(0)}' without ':q:r'; its length depends on the meter "
+                     f"(write for example '({m.group(1)}:4:{m.group(1)}')")
     if "!ped!" in text or "!ped-up!" in text:
         warns.append("abcjs (the site renderer) does not know !ped! and !ped-up!; it ignores them")
     if len(voices) < 2:
