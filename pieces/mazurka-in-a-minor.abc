@@ -9,11 +9,19 @@ K:Am
 %%score {1 2}
 V:1 clef=treble
 V:2 clef=bass
-[V:1] !p! e>d c2 B2 | B2 ^G2 E2 | c>B A2 e2 | d4 c2 |
-[V:2] A,,2 [E,A,C]2 [E,A,C]2 | E,,2 [E,^G,B,]2 [E,^G,B,]2 | A,,2 [E,A,C]2 [E,A,C]2 | D,,2 [D,F,A,]2 [D,F,A,]2 |
-[V:1] B>c d2 f2 | e2 ^d2 e2 | a>g f2 e2 | ^G4 B2 |
-[V:2] G,,2 [D,F,B,]2 [D,F,B,]2 | C,2 [E,G,C]2 [E,G,C]2 | F,,2 [F,A,C]2 [F,A,C]2 | E,,2 [D,^G,B,]2 [D,^G,B,]2 |
-[V:1] !f! c'>b a2 e2 | f>e d2 A2 | B>c d2 ^G2 | A3 B c2 |
-[V:2] A,,2 [E,A,C]2 [E,A,C]2 | D,,2 [D,F,A,]2 [D,F,A,]2 | E,,2 [D,^G,B,]2 [D,^G,B,]2 | A,,2 [E,A,C]2 [E,A,C]2 |
-[V:1] !p! e>d c2 A2 | B>A ^G2 E2 | A>B c2 B2 | !fermata![Ac]6 |]
-[V:2] F,,2 [F,A,C]2 [F,A,C]2 | E,,2 [E,^G,B,]2 [E,^G,B,]2 | D,,2 [D,F,B,]2 [E,^G,B,]2 | !fermata![A,,E,A,]6 |]
+V:1
+!p! e>d c2 B2 | B2 ^G2 E2 | c>B A2 e2 | d4 c2 |
+V:2
+A,,2 [E,A,C]2 [E,A,C]2 | E,,2 [E,^G,B,]2 [E,^G,B,]2 | A,,2 [E,A,C]2 [E,A,C]2 | D,,2 [D,F,A,]2 [D,F,A,]2 |
+V:1
+B>c d2 f2 | e2 ^d2 e2 | a>g f2 e2 | ^G4 B2 |
+V:2
+G,,2 [D,F,B,]2 [D,F,B,]2 | C,2 [E,G,C]2 [E,G,C]2 | F,,2 [F,A,C]2 [F,A,C]2 | E,,2 [D,^G,B,]2 [D,^G,B,]2 |
+V:1
+!f! c'>b a2 e2 | f>e d2 A2 | B>c d2 ^G2 | A3 B c2 |
+V:2
+A,,2 [E,A,C]2 [E,A,C]2 | D,,2 [D,F,A,]2 [D,F,A,]2 | E,,2 [D,^G,B,]2 [D,^G,B,]2 | A,,2 [E,A,C]2 [E,A,C]2 |
+V:1
+!p! e>d c2 A2 | B>A ^G2 E2 | A>B c2 B2 | !fermata![Ac]6 |]
+V:2
+F,,2 [F,A,C]2 [F,A,C]2 | E,,2 [E,^G,B,]2 [E,^G,B,]2 | D,,2 [D,F,B,]2 [E,^G,B,]2 | !fermata![A,,E,A,]6 |]

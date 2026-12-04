@@ -13,16 +13,16 @@ V:2 clef=bass
 % A (bars 1-16): 8-bar antecedent ending on a beat-2 feminine cadence, 8-bar consequent
 % modulating to C (III) and back, closing with N6 - V7 - i.
 V:1
-"^Moderato"!p! E3/2F/ !>!E2 ^D2 | E3/2A/ !tenuto!c3 B | A3/2B/ !>!c2 e2 | d3/2c/ !tenuto!B4 |
-E3/2F/ !>!E2 ^D2 | E3/2a/ !tenuto!a3 g | f3/2e/ d2 {e}d B | B2 !tenuto!A4 |
-!mf! G3/2A/ !>!G2 ^F2 | G3/2c/ !tenuto!e3 d | c3/2d/ !>!e2 g2 | f3/2e/ !tenuto!d4 |
-!p! E3/2F/ !>!E2 ^D2 | E3/2c/ !tenuto!e3 d | !<(!d3/2c/ B2 ^G2!<)! | A4 z2 |
+"^Moderato"!p! E3/2F/ !>!E2 ^D2 | E3/2d/ !tenuto!c3 B | A3/2B/ !>!c2 e2 | d3/2c/ !tenuto!B4 |
+E3/2F/ !>!E2 ^D2 | E3/2b/ !tenuto!a3 g | f3/2e/ d2 {e}d B | B2 !tenuto!A4 |
+!mf! G3/2A/ !>!G2 ^F2 | G3/2f/ !tenuto!e3 d | c3/2d/ !>!e2 g2 | f3/2e/ !tenuto!d4 |
+!p! E3/2F/ !>!E2 ^D2 | E3/2f/ !tenuto!e3 d | !<(!d3/2c/ B2 ^G2!<)! | A4 z2 |
 % B (bars 17-24): F major over a drone fifth, Lydian B natural, accent on beat 3.
-"^dolce"!pp! c3/2d/ c2 !>!=B2 | c3/2f/ !tenuto!a3 g | f3/2g/ a2 !>!=b2 | c'3/2b/ !tenuto!a4 |
-c3/2d/ c2 !>!=B2 | c3/2f/ !tenuto!a3 g | !>(!d3/2c/ =B2 ^G2!>)! | B2 !fermata!E4 |
-% A' (bars 25-32): opening phrase, then the cadence of bars 13-16 under a ritardando.
-!p! E3/2F/ !>!E2 ^D2 | E3/2A/ !tenuto!c3 B | A3/2B/ !>!c2 e2 | d3/2c/ !tenuto!B4 |
-E3/2F/ !>!E2 ^D2 | E3/2c/ !tenuto!e3 d | "^rit."d3/2c/ B2 ^G2 | !pp!A4 z2 |]
+"^dolce"!pp! c3/2d/ c2 !>!=B2 | c3/2b/ !tenuto!a3 g | f3/2g/ a2 !>!=b2 | c'3/2b/ !tenuto!a4 |
+c3/2d/ c2 !>!=B2 | c3/2b/ !tenuto!a3 g | !>(!d3/2c/ =B2 ^G2!>)! | B2 !fermata!E4 |
+% A' (bars 25-32): opening phrase with ornaments, then the cadence of bars 13-16 under a ritardando.
+!p! E3/2F/ !>!!mordent!E2 ^D2 | E3/2d/ !tenuto!c3 B | {B}A3/2B/ !>!c2 !turn!e2 | d3/2c/ (3:2:3B/c/B/ A/B/ B2 |
+E3/2F/ !>!E2 ^D2 | E3/2f/ !tenuto!e3 d | "^rit."d3/2c/ B2 ^G2 | !pp!A4 z2 |]
 V:2
 A,,2 [E,A,C]2 [E,A,C]2 | A,,2 [E,A,C]2 [E,A,C]2 | A,,2 [E,A,C]2 [E,A,C]2 | E,,2 [E,^G,B,]2 [E,^G,B,D]2 |
 A,,2 [E,A,C]2 [E,A,C]2 | ^C,2 [E,G,A,]2 [E,G,A,]2 | D,2 [F,A,D]2 [E,^G,B,D]2 | A,,2 [E,A,C]2 [E,A,C]2 |

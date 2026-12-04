@@ -24,36 +24,37 @@ V:2 clef=bass
 %   66-73  T1 reprise, D minor, a tempo, p, fioriture (7 and 5 notes), grace notes, trill
 %   74-89  Coda, Presto con fuoco 2/2 (dominant join): i-iv-V7-i, Neapolitan, German sixth, lament
 %          bass, fff, riten. and accel. before the chromatic octave run, final i-V-i
-% Freedom: tempo words and fermatas only at joins and in the coda; the themes are strict.
+% Freedom: tempo words and fermatas are at joins and in the coda. The melody is free over a strict
+% bass (late starts, ties, dotted pairs, turns, fioriture), and each return has new bar rhythms.
 V:1
 "^Largo"!f! _E2 G2 _B2 d2 | _e2 g2 _b3 a | !>(!g2 _e2 c2 A2!>)! | !arpeggio![EG_B^c]4 !fermata![EGA^c]4 |
-% T1
-[M:6/8][Q:3/8=56] "^Moderato"!p!"_sotto voce" A3 d2 e | f3 e2 d | ^c2 d e2 g | f3 e3 |
-A3 d2 e | f3 g2 a | _b3 a2 g | f2 e d2 ^c |
-!<(!d3 a3!<)! | _b2 a g2 f | !>(!e2 f g2 e!>)! | ^c3 A3 |
-A3 d2 e | f3 g2 a | _b2 g e2 ^c | d3 z3 ||
+% T1: late starts, held notes and a fioritura in bar 7 of the second phrase
+[M:6/8][Q:3/8=56] "^Moderato"!p!"_sotto voce" z A d2 ^c/d/ e | f3- f/e/ d/^c/d/e/ | {f}e3/2^c/ d/e/ g3- | g/f/ e/f/e/d/ e3 |
+z/ A/ d3 ^c/d/ e | f3- f/g/ !turn!a3/2 _b/ | _b3 (7:6:7d'/_b/a/g/f/e/^c/ | f3/2 e/ f/e/ d2 ^c |
+!<(!d2 e/f/ a3-!<)! | a/_b/ a/g/ f/g/ _b2 f | !>(!e2 f/g/ (5:4:5_b/a/g/f/e/ ^c!>)! | ^c3/2 d/ ^c/=B/ A3 |
+{^c}A2 d/^c/ f3/2 e/ d | f2- f/g/ a3/2 g/ _b | _b3/2 g/ e/f/ e3/2 ^c/ e | d3 z3 ||
 % transition
-"^agitato"!mf! d e f a2 g | e g _b a2 g | ^f a c' a2 ^f | !<(!g =b d' f'2 d'!<)! |
-!f! e g c' _b2 g | a c' f' e'2 d' | "^rit."c' _b g e2 c | "^smorz."!>(!_B2 A G2 E!>)! ||
-% T2
-[Q:3/8=50] "^meno mosso"!pp!"_sotto voce" c'3 a2 f | g3 f2 e | f2 g a2 c' | _b3 g3 |
-c'3 a2 f | g3 f2 e | !<(!d2 e f2 _b!<)! | a3 g3 |
-!p! f3 a2 c' | f'3 e'2 d' | c'2 _b a2 g | a3 ^f3 |
-!<(!g3 _b2 d'!<)! | c'3 _e'2 c' | !>(!_b2 a g2 c'!>)! | f3 z3 ||
+"^agitato"!mf! d e f a2 g | e g _b a2- a/g/ | ^f3/2 a/ c' a2 ^f | !<(!g =b d' f'3-!<)! |
+!f! f'/e'/ c'/_b/ g e2 c | a c' f' e'2 d' | "^rit."c'3/2 _b/ g e2 c | "^smorz."!>(!_B2 A G2 E!>)! ||
+% T2: a bel canto line with held notes, turns and chromatic neighbours
+[Q:3/8=50] "^meno mosso"!pp!"_sotto voce" c'3- c'/a/ (3:2:3_b/a/g/ f | {a}g3/2 f/ e/f/ g/_b/ a/g/ f | z f/g/ a/=b/ d'2 c' | _b3- _b/a/ g/e/ g |
+c'3/2 a/ f/a/ c'/f'/ e'/d'/ c' | g3 f/e/ ^d/e/ g/f/ | !<(!d2 e/f/ (5:4:5g/f/e/f/a/ _b!<)! | a3- a/^g/ a/g/ e/g/ |
+!p! f2 a/c'/ f'3- | f'/e'/ d'/c'/ !turn!d'2 =b/d'/ c' | c'3/2 _b/ a/g/ a/_b/ g2 | a3 c'/_b/a/g/=f/^f/ |
+!<(!g3/2 a/ _b/c'/ d'3-!<)! | d'/c'/ =b/c'/ c' _e'2 c' | !>(!_b2 a/g/ g3/2 e/ c'!>)! | f3 z3 ||
 % development
-[Q:3/8=63] "^agitato"!mf! [Dd]3 [Gg]2 [Aa] | [_B_b]3 [Aa]2 [Gg] | [Ee]3 [Aa]2 [=B=b] | [cc']3 [=B=b]2 [Aa] |
-"^cresc."[_B_b]2 [Aa] [Gg]2 [Ee] | [_B_b]2 [Aa] [Gg]2 [Ee] | [dd']2 [^c^c'] [_B_b]2 [Gg] | [ff']2 [ee'] [dd']2 [^c^c'] |
+[Q:3/8=63] "^agitato"!mf! z [Dd] [Gg]3 [^F^f] | [_B_b]3/2 [Aa]/ [Gg] [^F^f]2 [Gg] | z [Ee] [Aa]3 [^G^g] | [cc']2- [cc']/[=B=b]/ [Aa] [^G^g] [Aa] |
+"^cresc."[_B_b]2 [Aa] [Gg]2 [Ee] | [_B_b]3/2 [Aa]/ [Gg] [Ee]2 [^C^c] | [dd']2 [^c^c'] [_B_b]2 [Gg] | [ff']2- [ff']/[ee']/ [dd']/[ee']/ [ff'] [^c^c'] |
 "^stretto"!f! E/^G/=B/d/ e/^g/=b/d'/ e'/d'/=b/^g/ | F/A/c/d/ f/a/c'/d'/ f'/d'/c'/a/ | ^D/^F/A/c/ ^d/^f/a/c'/ ^d'/c'/a/^f/ | E/^G/=B/d/ e/^g/=b/d'/ !ff!e'2 |
 % T2 apotheosis
-[K:A] "^con forza"[ee']3 [cc']2 [Aa] | [Bb]3 [Aa]2 [Gg] | [Aa]2 [Bb] [cc']2 [ee'] | [dd']3 [Bb]3 |
-[ee']3 [cc']2 [Aa] | [Bb]3 [Aa]2 [Gg] | [Ff]2 [Gg] [Aa]2 [dd'] | [cc']3 [Bb]3 |
+[K:A] "^con forza"[ee']3 [cc']2 [Aa] | [Bb]3/2 [cc']/ [Bb] [Aa]2 [Gg] | [Aa]2 [Bb] [cc']2 [ee'] | [dd']3- [dd']/[cc']/ [Bb]2 |
+z [ee'] [ee']/[dd']/ [cc']2 [Aa] | [Bb]2- [Bb]/[Aa]/ [Gg]/[Aa]/ [Bb] [Gg] | [Ff]2 [Gg] [Aa]2 [dd'] | [cc']3/2 [dd']/ [cc'] [Bb]3 |
 [M:9/8] "^rit."!>(![Ac=ga]3 (7:6:7=g'/e'/c'/a/=g/e/c/!>)! !fermata![^ce=g]3 ||
-% reprise
-[K:Dm][M:6/8][Q:3/8=56] "^a tempo"!p!{^c}A3 d2 e | f2 (7:4:7g/f/e/f/a/g/f/ e d | ^c2 d {f}e2 g | f3 !trill!e3 |
-A3 d2 e | f3 g2 a | _b (5:4:5a/g/f/e/g/ e2 ^c | d3 z3 ||
+% reprise: the T1 skeleton with new rhythms and more ornaments
+[K:Dm][M:6/8][Q:3/8=56] "^a tempo"!p! z/ {_B}A/ d2- d/^c/ (3:2:3d/e/d/ e | f2 (7:4:7g/f/e/f/a/g/f/ e d | ^c3/2 d/ {f}e/d/ e2 g- | g/f/ e/f/ d/f/ !trill!e3 |
+A/ z/ {^c}d3/2 ^c/ (5:4:5d/f/e/d/^c/ d | f2- f/g/ a/_b/ (3:2:3c'/_b/a/ _b/d'/ | d'3 (9:6:9c'/_b/a/g/f/e/d/e/^c/ | d3 z3 ||
 % coda
-[M:2/2][Q:1/2=104] "^Presto con fuoco"!f! A d f a d' a f d | _B d g _b d' _b g d | A ^c e g a g e ^c | d f a d' f' d' a f |
-_e g _b _e' g' _e' _b g | _B d f ^g _b ^g f d | A ^c e a ^c' a e ^c | !ff![dd']2 [Aa]2 [Ff]2 [Dd]2 |
+[M:2/2][Q:1/2=104] "^Presto con fuoco"!f! A d f a d' a f d | _B d g _b d'3 _b | A ^c e g a g e ^c | d f a d' f'2- f'/e'/ d'/a/ |
+_e g _b _e' g' _e' _b g | _B d f ^g _b3 ^g | A ^c e a ^c' a e ^c | !ff![dd']2 [Aa]2 [Ff]2 [Dd]2 |
 [fad']2 [g_b^c']2 [^fad']2 [=f_ad']2 | [dg_b]2 [dfa]2 [^ceg]2 [^cea]2 | "^riten."!fff![dfad']4 [d'f'a'd'']4 | z2 [A^ceg]2 z2 [A^cea]2 |
 [dfad']2 z2 [^ce=ga]2 z2 | "^accel."d'/^c'/=c'/=b/ _b/=a/_a/=g/ ^f/=f/=e/_e/ =d/^c/=c/=B/ | [dfad']2 z2 [^ce=ga]2 z2 | !fermata![dfad']8 |]
 V:2
