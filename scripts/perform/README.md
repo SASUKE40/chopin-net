@@ -50,6 +50,7 @@ Dynamics:
 - Each phrase gets an arch. The level increases to the phrase peak and decreases at the cadence.
 - High melody notes are louder. Dissonant chords (dominant sevenths, diminished chords) and appoggiaturas are louder.
 - The melody (the top line of the right hand) is louder than the accompaniment. Inner voices are softer than the melody.
+- A middle voice (an alto or tenor melody) is between the melody and the accompaniment. See [Middle voices](#middle-voices).
 
 Time:
 
@@ -83,6 +84,28 @@ Genre:
 
 Small random changes to time (about 6 ms) and velocity (about 2) make each note less exact. A fixed seed makes the output the same each time.
 
+### Middle voices
+
+A middle voice is a melody between the top line and the bass: an alto line on the upper staff or a tenor line on the lower staff. Write it as a separate voice on the same staff, for example `%%score { 1 | (2 4) }`.
+
+The renderer finds a middle voice in one of two ways:
+
+- The `V:` line has `perform=mid`, for example `V:4 clef=bass perform=mid`. Use `perform=accomp` to stop the automatic detection for a voice.
+- The voice is not the first voice of its staff and:
+  - it has notes in half of the bars or fewer (use `x` rests in the other bars),
+  - 80% or more of its notes are single notes (not chords),
+  - its median note is an eighth or longer,
+  - it is lower than the first voice (upper staff) or higher than the first voice (lower staff).
+
+Do not write the word `middle` on a `V:` line. abcjs reads `middle` as the clef property `middle=` and stops with an error. abc2midi also gives an error.
+
+Rules for a middle voice:
+
+- Its level is between the melody and the accompaniment of the same hand. It is 0.515 of that gap below the melody (calibration value `middle_gap_frac`).
+- It is 3 or more below the melody note that sounds at the same time. The accompaniment notes in the same hand that start with it are 2 or more below it.
+- The first note after a rest of one beat or more (an entry) is louder by 2. You do not need an accent mark (`!>!`) on an entry.
+- It has its own phrase arch and its own legato line. Its rubato is half of the melody rubato. It starts a little before the accompaniment (half of the melody lead).
+
 ## Calibration
 
 `calibrate.py` measures real Chopin performances and writes `calibration.json`. The renderer reads this file. The script does not train a model. It calculates medians.
@@ -91,6 +114,8 @@ Small random changes to time (about 6 ms) and velocity (about 2) make each note 
 | --- | --- | --- |
 | [ASAP](https://github.com/fosfrancesco/asap-dataset) | 285 Chopin performances, aligned with the score by beat | Phrase and beat tempo variation, final ritardando, tempo profile in the bar, accent on the downbeat |
 | [MAESTRO v3](https://magenta.tensorflow.org/datasets/maestro) | 201 Chopin performances (MIDI) | Velocity range, melody velocity gap, inner voice level, chord spread, melody lead, legato overlap, pedal use and timing, una corda use |
+
+`calibrate_middle.py` measures middle voices in the ASAP scores. It finds alto and tenor segments in the MusicXML voices, aligns the score notes with each performance by the beat annotations, and compares the velocities in each bar. The medians over 22 pieces (33 piece and staff groups) are: middle voice 8.5 below the melody and 6.6 above the accompaniment, 0.515 of the gap below the melody. To calculate the values again, run `python3 scripts/perform/calibrate_middle.py --asap path/to/asap-dataset --write`. This script needs `music21`.
 
 The values are calculated for each genre. If a genre has no data (for example, waltz), the renderer uses the values for all pieces. The mazurka and waltz beat profiles come from published studies (the CHARM Mazurka Project).
 
@@ -106,5 +131,6 @@ python3 scripts/perform/calibrate.py --asap path/to/asap-dataset --maestro path/
 - `performer.py`: the performance rules.
 - `abcparse.py`: the ABC parser (voices, chords, ties, tuplets, ornaments, decorations, repeats).
 - `calibrate.py` and `calibration.json`: the calibration.
+- `calibrate_middle.py`: the middle-voice calibration.
 - `render_audio.sh`: MIDI to MP3.
 - `test_perform.py`: the tests. To run them, use `python3 -m unittest discover -s scripts/perform`.

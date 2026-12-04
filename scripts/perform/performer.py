@@ -13,7 +13,7 @@ import math
 import os
 import random
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 
 import abcparse
@@ -154,13 +154,19 @@ class Performer:
         rh = [v for v in voices if hand[v] == 0]
         self.top_voice = max(rh, key=lambda v: means[v]) if rh else None
         single = len(voices) == 1
+        self.middle_voices = self._middle_voices(staves, means)
 
         # Melody = the top line of the right hand (highest note at an onset, if
         # no higher right-hand note still sounds); bass = the same for the
         # lowest left-hand note. Single-staff scores split by register.
+        # Middle voices (an alto or tenor line) keep the role "middle".
         self.role = {}
+        for n in self.notes:
+            if not n.grace and n.voice.split("&")[0] in self.middle_voices:
+                self.role[n.idx] = "middle"
         for h in (0, 1):
-            ns = [n for n in self.notes if not n.grace and (single or hand.get(n.voice.split("&")[0], 0) == h)]
+            ns = [n for n in self.notes if not n.grace and n.idx not in self.role
+                  and (single or hand.get(n.voice.split("&")[0], 0) == h)]
             by_t = defaultdict(list)
             for n in ns:
                 by_t[round(n.onset, 6)].append(n)
@@ -187,10 +193,62 @@ class Performer:
 
         self.bars = sc.bars or [(0.0, sc.end, 4, 4)]
         self.bar_starts = [b[0] for b in self.bars]
+        # Middle lines: top note per onset, entries after a rest of a beat or more.
+        self.middle_mean, self.middle_entries, self.middle_next = {}, set(), {}
+        for v in self.middle_voices:
+            tops = {}
+            for n in self.notes:
+                if self.role.get(n.idx) == "middle" and n.voice.split("&")[0] == v:
+                    k = round(n.onset, 6)
+                    if k not in tops or n.pitch > tops[k].pitch:
+                        tops[k] = n
+            line = [tops[k] for k in sorted(tops)]
+            if not line:
+                continue
+            self.middle_mean[v] = sum(n.pitch for n in line) / len(line)
+            end = None
+            for a in line:
+                if end is None or a.onset - end >= self.beat_len(self.bar_at(a.onset)) - 1e-6:
+                    self.middle_entries.add(a.idx)
+                end = max(end or 0.0, a.onset + a.dur)
+            for a, b in zip(line, line[1:]):
+                self.middle_next[a.idx] = b
         self._beats()
         self._harmony()
         self._phrases()
         self._levels()
+
+    def _middle_voices(self, staves, means) -> set:
+        """Voices that carry a middle melody (alto on the upper staff, tenor on
+        the lower staff). `perform=mid` on the V: line sets the role and
+        `perform=accomp` stops it. (abcjs reads the word `middle` as the clef
+        property `middle=`, so the flag cannot use it.) Otherwise a voice is a
+        middle voice if it is not the first voice of its staff, plays in at
+        most half of the bars, is mostly single notes of an eighth or longer,
+        and is below the first voice (upper staff) or above it (lower staff)."""
+        sc = self.sc
+        starts = [b[0] for b in sc.bars] or [0.0]
+        by_voice = defaultdict(list)
+        for n in self.notes:
+            if not n.grace:
+                by_voice[n.voice.split("&")[0]].append(n)
+        flags = {v: re.findall(r"\bperform\s*=\s*(\w+)", p) for v, p in sc.voice_props.items()}
+        res = {v for v, f in flags.items() if "mid" in f and v in means}
+        for staff in staves if len(staves) >= 2 else []:
+            for v in staff[1:]:
+                ns = by_voice.get(v, [])
+                if v in res or "accomp" in flags.get(v, []) or len(ns) < 4:
+                    continue
+                bars = {bisect.bisect_right(starts, n.onset + 1e-9) for n in ns}
+                size = Counter(n.chord for n in ns)
+                chord_notes = sum(1 for n in ns if size[n.chord] > 1)
+                durs = sorted(n.dur for n in ns)
+                upper = self.hand.get(v, 0) == 0
+                side = means[v] < means[staff[0]] if upper else means[v] > means[staff[0]]
+                if len(bars) <= 0.5 * max(1, len(sc.bars)) and chord_notes <= 0.2 * len(ns) \
+                        and durs[len(durs) // 2] >= 0.5 - 1e-6 and side:
+                    res.add(v)
+        return res
 
     def bar_at(self, q: float) -> int:
         return max(0, bisect.bisect_right(self.bar_starts, q + 1e-9) - 1)
@@ -644,9 +702,18 @@ class Performer:
         if not self.expressive:
             return self.melody_vel(lv) - gap * 0.5
         v = self.melody_vel(lv)
-        if role != "melody":
+        upper = self.hand.get(n.voice.split("&")[0], 0) == 0
+        if role == "middle":
+            # Between the melody and the accompaniment of the same hand (calib
+            # middle_gap_frac: share of that gap below the melody).
+            acc = cal.get("inner_vs_top_vel", -9) - (3 if upper else 0) + st.get("accomp", 0.0)
+            v += cal.get("middle_gap_frac", 0.5) * acc
+            if n.idx in self.middle_entries:
+                v += 2
+            v += max(-3, min(3, 0.3 * (n.pitch - self.middle_mean[n.voice.split("&")[0]])))
+        elif role != "melody":
             v += cal.get("inner_vs_top_vel", -9)
-            if role == "inner" and self.hand.get(n.voice.split("&")[0], 0) == 0:
+            if role == "inner" and upper:
                 v -= 3      # inner voices under the melody in the same hand
             if role == "bass":
                 v += max(cal.get("bass_vs_inner_vel", -4), -2) + 2
@@ -656,7 +723,7 @@ class Performer:
             s, e, pk = ph["start"], ph["end"], ph["peak"]
             u = (n.onset - s) / max(pk - s, 1e-6) if n.onset < pk else 1 - (n.onset - pk) / max(e - pk, 1e-6)
             arch = -0.4 + 1.4 * smoothstep(u) if n.onset < pk else -0.5 + 1.5 * smoothstep(u)
-            v += 5.0 * arch * (1 if role == "melody" else 0.6)
+            v += 5.0 * arch * {"melody": 1.0, "middle": 0.7}.get(role, 0.6)
             if role == "melody":
                 v += max(-6, min(6, 0.5 * (n.pitch - ph["mean_pitch"])))
             if n.onset >= e - self.beat_len(self.bar_at(n.onset)) - 1e-6 and ph["strength"] > 0.5:
@@ -681,7 +748,7 @@ class Performer:
         elif g == "waltz" and on_beat and nbeats == 3:
             if k == 0 and role == "bass":
                 v += 7
-            elif k > 0 and role != "melody":
+            elif k > 0 and role not in ("melody", "middle"):
                 v -= 5
         elif g == "polonaise" and on_beat:
             v += {0: 5, 1: 2}.get(k, 0)
@@ -810,6 +877,12 @@ class Performer:
                 # melody_lead_ms) and the bass tends to sound first.
                 if role == "melody":
                     t0 += mel_offset(n) - lead + rng.uniform(0, 0.6 * spread)
+                elif role == "middle":
+                    # Half the bar rubato and half the lead of the melody:
+                    # the lead grows with the velocity difference.
+                    b_ = self.bar_at(n.onset)
+                    u_ = (n.onset - self.bars[b_][0]) / max(self.bars[b_][1], 1e-6)
+                    t0 += 0.5 * bar_rub[b_] * math.sin(math.pi * u_) - 0.5 * lead + rng.uniform(0, 0.4 * spread)
                 elif role == "bass":
                     t0 += rng.uniform(0, 0.3 * spread)
                 else:
@@ -825,8 +898,8 @@ class Performer:
                 t1 = t0 + max(0.06, dur * 0.45)
             elif "staccatissimo" in n.decos:
                 t1 = t0 + max(0.05, dur * 0.3)
-            elif exp and role == "melody" and n.idx in next_mel:
-                nx = next_mel[n.idx]
+            elif exp and ((role == "melody" and n.idx in next_mel) or (role == "middle" and n.idx in self.middle_next)):
+                nx = next_mel[n.idx] if role == "melody" else self.middle_next[n.idx]
                 nx_t = self.sec(nx.onset)
                 legato = n.slur or st["cantabile"] or abs(nx.pitch - n.pitch) <= 2
                 if abs(nx.onset - q1) < 1e-6 and legato and nx.pitch != n.pitch:
@@ -876,6 +949,34 @@ class Performer:
                     mv = mel_by_t.get(round(p.start, 2))
                     if mv is not None and p.vel > mv - 4:
                         p.vel = max(10, mv - 4)
+            # Middle lines: below the melody note that sounds (struck at the
+            # same time or held), above the accompaniment struck with them.
+            if self.middle_voices:
+                src = {n.idx: n for n in self.notes}
+                onset = {n.idx: round(n.onset, 6) for n in self.notes}
+                mel_vel = {}
+                for p in out:
+                    if p.role == "melody":
+                        mel_vel[p.src] = max(mel_vel.get(p.src, 0), p.vel)
+                mel_on = [n.onset for n in self.melody]
+                mid_q = {}
+                for p in out:
+                    if p.role != "middle":
+                        continue
+                    n = src[p.src]
+                    i = bisect.bisect_right(mel_on, n.onset + 1e-6) - 1
+                    if i >= 0:
+                        m = self.melody[i]
+                        hold = max(m.dur, self.beat_len(self.bar_at(m.onset)))
+                        mv = mel_vel.get(m.idx)
+                        if mv is not None and n.onset < m.onset + hold + 1e-6 and p.vel > mv - 3:
+                            p.vel = max(10, mv - 3)
+                    q = onset[p.src]
+                    mid_q[q, p.track] = max(mid_q.get((q, p.track), 0), p.vel)
+                for p in out:
+                    mv = mid_q.get((onset.get(p.src), p.track))
+                    if p.role in ("inner", "bass") and mv is not None and p.vel > mv - 2:
+                        p.vel = max(10, mv - 2)
         out.sort(key=lambda p: (p.start, p.pitch))
         perf.notes = out
         perf.cc = self._pedal(out) if exp else []

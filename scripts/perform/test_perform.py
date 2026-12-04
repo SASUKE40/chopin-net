@@ -72,5 +72,50 @@ class FiorituraTest(unittest.TestCase):
         self.assertEqual([(p.start, p.vel) for p in a], [(p.start, p.vel) for p in b])
 
 
+TENOR = ("X:1\nT:Test\nM:4/4\nL:1/8\nQ:1/4=60\n%%score {1 | (2 4)}\nK:C\nV:1\nV:2 clef=bass\nV:4 clef=bass{flag}\n"
+         "[V:1] " + "e2 g2 c'2 g2 | " * 4 + "\n"
+         "[V:2] " + "C,2 [G,C]2 G,,2 [G,C]2 | " * 4 + "\n"
+         "[V:4] x8 | x8 | E4 F2 G2 | A4 G4 |\n")
+ALTO = ("X:1\nT:Test\nM:4/4\nL:1/8\nQ:1/4=60\n%%score {(1 3) | 2}\nK:C\nV:1\nV:3\nV:2 clef=bass\n"
+        "[V:1] " + "c'4 d'4 | " * 4 + "\n"
+        "[V:3] x8 | x8 | e4 f4 | g4 f4 |\n"
+        "[V:2] " + "C,2 [G,C]2 G,,2 [G,C]2 | " * 4 + "\n")
+
+
+class MiddleVoiceTest(unittest.TestCase):
+    def roles(self, abc):
+        p = Performer(abcparse.parse(abc), "ballade")
+        perf = p.render()
+        by_voice = {}
+        for pn in perf.notes:
+            by_voice.setdefault(p.notes[pn.src].voice, []).append(pn)
+        return p, by_voice
+
+    def test_heuristic_finds_tenor(self):
+        p, _ = self.roles(TENOR.replace("{flag}", ""))
+        self.assertEqual(p.middle_voices, {"4"})
+
+    def test_flag_and_opt_out(self):
+        p, _ = self.roles(TENOR.replace("{flag}", " perform=accomp"))
+        self.assertEqual(p.middle_voices, set())
+        sc = HEAD.replace("V:2 clef=bass", "V:2 clef=bass perform=mid") + "[V:1] c8 |\n[V:2] C,8 |\n"
+        p, _ = self.roles(sc)
+        self.assertEqual(p.middle_voices, {"2"})
+
+    def test_heuristic_finds_alto(self):
+        p, _ = self.roles(ALTO)
+        self.assertEqual(p.middle_voices, {"3"})
+
+    def test_order_melody_middle_accompaniment(self):
+        for abc, mid, acc in ((TENOR.replace("{flag}", ""), "4", "2"), (ALTO, "3", "2")):
+            p, v = self.roles(abc)
+            bars = {2, 3}
+            mean = lambda ps: sum(x.vel for x in ps) / len(ps)
+            sel = lambda k: [x for x in v[k] if p.bar_at(p.notes[x.src].onset) in bars]
+            self.assertTrue(all(x.role == "middle" for x in v[mid]))
+            self.assertGreater(mean(sel("1")), mean(sel(mid)) + 2)
+            self.assertGreater(mean(sel(mid)), mean(sel(acc)) + 3)
+
+
 if __name__ == "__main__":
     unittest.main()
