@@ -456,44 +456,108 @@ function loadMidiBundle() {
   return midiBundle;
 }
 
-// Find the MIDI onset time (in seconds) for each score event. Then the highlight
-// follows the rubato of the performance. The match uses the pitch and the order
-// of the events. If an event has no match, interpolate its time from the
-// matched events before and after it.
-function alignScoreToMidi(events, notes) {
-  const sorted = [...notes].sort((a, b) => a.startTime - b.startTime);
-  const clusters = [];
-  for (const n of sorted) {
-    const last = clusters[clusters.length - 1];
-    if (last && n.startTime - last.time < 0.06) last.pitches.add(n.pitch);
-    else clusters.push({ time: n.startTime, pitches: new Set([n.pitch]) });
-  }
-  const times = new Array(events.length).fill(null);
-  let c = 0;
-  events.forEach((ev, i) => {
-    const pitches = ev.midiPitches.map((p) => p.pitch);
-    for (let k = c; k < Math.min(clusters.length, c + 8); k++) {
-      if (pitches.some((p) => clusters[k].pitches.has(p))) {
-        times[i] = clusters[k].time;
-        c = k + 1;
-        return;
+// Align the score events to the MIDI notes globally, with dynamic
+// programming. Each event takes a short run of MIDI notes, in any order, so
+// the spread of a chord and the lead of the melody do not change the match. A
+// local error cannot pull the rest of the piece off its position. Trills,
+// turns and grace notes add MIDI notes, so a skipped MIDI note costs less
+// than a missing score pitch. Long pieces use a band around the diagonal, so
+// that the memory stays small. The result gives the time of the first
+// matched note for each event, or null.
+const ALIGN_MATCH = 2;
+const ALIGN_MISS = -1;
+const ALIGN_EXTRA = -0.5;
+const ALIGN_SLACK = 3;
+const ALIGN_SKIP_EVENT = 255;
+function alignEvents(sets, notes) {
+  const n = sets.length, m = notes.length;
+  const w = Math.min(m, Math.max(Math.abs(m - n) + 256, Math.floor(4e6 / Math.max(n, 1))));
+  const width = Math.min(2 * w + 1, m + 1);
+  const lo = (i) => Math.max(0, Math.min(m + 1 - width, Math.round((i * m) / Math.max(n, 1)) - w));
+  const score = new Float32Array((n + 1) * width).fill(-Infinity);
+  const back = new Uint8Array((n + 1) * width);
+  for (let k = 0; k < width; k++) score[k] = k * ALIGN_EXTRA;
+  for (let i = 1; i <= n; i++) {
+    const pitches = sets[i - 1];
+    const l = lo(i), pl = lo(i - 1), row = i * width, prow = (i - 1) * width;
+    const up = (k) => (k >= pl && k < pl + width ? score[prow + k - pl] : -Infinity);
+    const maxRun = Math.min(254, pitches.length + ALIGN_SLACK);
+    for (let k = l; k < l + width; k++) {
+      let best = up(k) + ALIGN_MISS * pitches.length, step = ALIGN_SKIP_EVENT;
+      if (k > l && score[row + k - 1 - l] + ALIGN_EXTRA > best) {
+        best = score[row + k - 1 - l] + ALIGN_EXTRA;
+        step = 0;
       }
+      const used = [];
+      let gain = 0;
+      for (let r = 1; r <= Math.min(maxRun, k); r++) {
+        const p = notes[k - r].pitch;
+        if (pitches.includes(p) && !used.includes(p)) {
+          used.push(p);
+          gain += ALIGN_MATCH;
+        } else gain += ALIGN_EXTRA;
+        const total = up(k - r) + gain + ALIGN_MISS * (pitches.length - used.length);
+        if (used.length && total > best) {
+          best = total;
+          step = r;
+        }
+      }
+      score[row + k - l] = best;
+      back[row + k - l] = step;
     }
-  });
+  }
+  const times = new Array(n).fill(null);
+  for (let i = n, k = m; i > 0 || k > 0; ) {
+    const step = i > 0 ? back[i * width + k - lo(i)] : 0;
+    if (step === 0) k--;
+    else if (step === ALIGN_SKIP_EVENT) i--;
+    else {
+      i--;
+      for (let j = k - step; j < k; j++) {
+        if (sets[i].includes(notes[j].pitch)) times[i] = Math.min(times[i] ?? Infinity, notes[j].startTime);
+      }
+      k -= step;
+    }
+  }
+  return times;
+}
+
+// Find the MIDI onset time (in seconds) for each score event. Then the highlight
+// follows the rubato of the performance. If an event has no match, interpolate
+// its time from the matched events before and after it.
+function alignScoreToMidi(events, notes) {
+  const midi = [...notes].sort((a, b) => a.startTime - b.startTime || a.pitch - b.pitch);
+  const times = alignEvents(events.map((ev) => [...new Set(ev.midiPitches.map((p) => p.pitch))]), midi);
   const anchors = times.flatMap((t, i) => (t === null ? [] : [i]));
   const totalMs = events.length ? events[events.length - 1].milliseconds || 1 : 1;
-  const totalS = sorted.length ? sorted[sorted.length - 1].startTime : 0;
+  const totalS = midi.length ? midi[midi.length - 1].startTime : 0;
+  const msOf = (j) => events[j].milliseconds;
+  let a = -1, last = 0;
   return events.map((ev, i) => {
-    if (times[i] !== null) return { ev, time: times[i] };
-    if (!anchors.length) return { ev, time: (ev.milliseconds / totalMs) * totalS };
-    const prev = [...anchors].reverse().find((a) => a < i);
-    const next = anchors.find((a) => a > i);
-    const msOf = (j) => events[j].milliseconds;
-    if (prev === undefined) return { ev, time: Math.max(0, times[next] - (msOf(next) - ev.milliseconds) / 1000) };
-    if (next === undefined) return { ev, time: times[prev] + (ev.milliseconds - msOf(prev)) / 1000 };
-    const f = (ev.milliseconds - msOf(prev)) / (msOf(next) - msOf(prev) || 1);
-    return { ev, time: times[prev] + f * (times[next] - times[prev]) };
+    while (a + 1 < anchors.length && anchors[a + 1] <= i) a++;
+    const prev = anchors[a], next = anchors[a + 1];
+    let time;
+    if (!anchors.length) time = (ev.milliseconds / totalMs) * totalS;
+    else if (prev === i) time = times[i];
+    else if (prev === undefined) time = Math.max(0, times[next] - (msOf(next) - ev.milliseconds) / 1000);
+    else if (next === undefined) time = times[prev] + (ev.milliseconds - msOf(prev)) / 1000;
+    else {
+      const f = (ev.milliseconds - msOf(prev)) / (msOf(next) - msOf(prev) || 1);
+      time = times[prev] + f * (times[next] - times[prev]);
+    }
+    last = Math.max(last, time);
+    return { ev, time: last };
   });
+}
+
+// Magenta sends the note event when the audio context starts the note. The
+// sound comes out later, by the output latency (large on phones and Bluetooth
+// devices). Tone.js wraps the context and does not show outputLatency, so read
+// it from the native context.
+function outputLatencyMs() {
+  const raw = window.Tone?.getContext().rawContext;
+  const native = raw?._nativeContext ?? raw;
+  return 1000 * ((native?.baseLatency || 0) + (native?.outputLatency || 0));
 }
 
 // If a sample buffer is not loaded, Magenta drops the note with an error. Use
@@ -527,6 +591,7 @@ class MidiPlayer extends BasePlayer {
     this.warp = 100;
     this.timeline = [];
     this.litIndex = -1;
+    this.followGeneration = 0;
     this.player = document.createElement("midi-player");
     this.player.setAttribute("sound-font", MIDI_SOUNDFONT);
     if (entry.abcText) {
@@ -542,11 +607,12 @@ class MidiPlayer extends BasePlayer {
     this.player.addEventListener("start", () => { this.updateState(); this.tick(); });
     this.player.addEventListener("stop", (e) => {
       this.updateState();
+      this.followGeneration++;
+      this.litIndex = -1;
       if (e.detail?.finished) {
         this.player.currentTime = 0;
         setProgress(ui, 0);
         this.score?.clear();
-        this.litIndex = -1;
       }
     });
     this.player.addEventListener("note", (e) => this.follow(e.detail.note));
@@ -589,18 +655,29 @@ class MidiPlayer extends BasePlayer {
     this.showTempo();
   }
 
-  follow(note) {
-    if (!this.score || !this.timeline.length) return;
-    const t = (note.startTime * this.warp) / 100 + 0.02;
+  // Find the last score event that starts at or before the time t (in seconds
+  // of the original MIDI file).
+  eventAt(t) {
     let lo = 0, hi = this.timeline.length - 1, idx = -1;
     while (lo <= hi) {
       const mid = (lo + hi) >> 1;
       if (this.timeline[mid].time <= t) { idx = mid; lo = mid + 1; } else hi = mid - 1;
     }
-    if (idx >= 0 && idx !== this.litIndex) {
-      this.litIndex = idx;
-      this.score.highlight(this.timeline[idx].ev);
-    }
+    return idx;
+  }
+
+  follow(note) {
+    if (!this.score || !this.timeline.length) return;
+    const idx = this.eventAt((note.startTime * this.warp) / 100 + 0.02);
+    if (idx < 0 || idx === this.litIndex) return;
+    this.litIndex = idx;
+    const ev = this.timeline[idx].ev;
+    const delay = outputLatencyMs();
+    if (delay < 10) return this.score.highlight(ev);
+    const generation = this.followGeneration;
+    setTimeout(() => {
+      if (generation === this.followGeneration && this.player.playing) this.score.highlight(ev);
+    }, delay);
   }
 
   tick() {
@@ -650,7 +727,13 @@ class MidiPlayer extends BasePlayer {
     const f = Math.max(0, Math.min(1, fraction));
     setProgress(this.ui, f);
     if (this.player.duration) this.player.currentTime = f * this.player.duration;
+    this.followGeneration++;
     this.litIndex = -1;
+    if (!this.score || !this.timeline.length || !this.player.duration) return;
+    const idx = this.eventAt((f * this.player.duration * this.warp) / 100);
+    if (idx < 0) return this.score.clear();
+    this.litIndex = idx;
+    this.score.highlight(this.timeline[idx].ev);
   }
 
   async applyTempo(warp) {
