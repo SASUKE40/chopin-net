@@ -17,6 +17,14 @@ The last column tells which part this skill uses.
 | [ZongziForu/lilypond-score-editor](https://github.com/ZongziForu/lilypond-score-editor) | see repository | A skill that edits LilyPond scores. | Not used. |
 | [bitwize-music-studio/claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills) | CC0 | A song workflow for an audio generator (Suno). | Not used (audio, not notation). |
 | [EtienneLescot/claude-music-skill](https://github.com/EtienneLescot/claude-music-skill) | see repository | A skill for live-coded music in Strudel. | Not used. |
+| [PhotonCombiner/CoComposer](https://github.com/PhotonCombiner/CoComposer) ([paper](https://arxiv.org/abs/2509.00132)) | none | Five agents: leader, melody, accompaniment, revision, review. The revision agent corrects format and rhythm errors and does not change the music. | The idea only: write the RH, then the LH, then correct the validator errors without a rewrite. |
+| [soliblue/songGPT](https://github.com/soliblue/songGPT) | MIT | Runs Claude Code or Codex with a JSON schema for the answer, the ABC and a score. Then it runs abc2midi. | The idea that converter warnings go back to the model as errors. |
+| [AlomoesDataScience abc-notation skill](https://github.com/AlomoesDataScience/claude-skills/blob/HEAD/.claude/skills/abc-notation/SKILL.md) | none | A Claude skill for ABC with a header cheat sheet and a bar-length checker. | The idea only. `check_abc.py` is a new implementation. |
+| [modelcontextprotocol/ext-apps sheet-music-server](https://github.com/modelcontextprotocol/ext-apps/tree/main/examples/sheet-music-server) | see repository | A minimal MCP example that shows ABC with abcjs. | A possible preview tool. |
+| [voho/midi-composer-mcp](https://github.com/voho/midi-composer-mcp) | see repository | Deterministic tools for voice leading, counterpoint and reharmonization. | The rule: the tools hold the rules, the model makes the music. |
+| [hf-lin/ChatMusician](https://github.com/hf-lin/ChatMusician) | see repository | A music language model with ABC prompts and MusicTheoryBench (372 questions). | A possible test set for music theory. |
+| [kennethreitz/pytheory-skill](https://github.com/kennethreitz/pytheory-skill) | MIT | Skills for the PyTheory library: keys, Roman numerals, secondary dominants. | A model for the SKILL.md layout. A possible harmony checker. |
+| [giodl73-repo/SCORE](https://github.com/giodl73-repo/SCORE) | see repository | A brief, a composition specification, then a panel review with a rubric. | The plan headings: form, harmonic language, texture. |
 
 ## What is new in this skill
 
