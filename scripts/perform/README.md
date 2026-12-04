@@ -107,3 +107,4 @@ python3 scripts/perform/calibrate.py --asap path/to/asap-dataset --maestro path/
 - `abcparse.py`: the ABC parser (voices, chords, ties, tuplets, ornaments, decorations, repeats).
 - `calibrate.py` and `calibration.json`: the calibration.
 - `render_audio.sh`: MIDI to MP3.
+- `test_perform.py`: the tests. To run them, use `python3 -m unittest discover -s scripts/perform`.

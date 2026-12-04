@@ -184,7 +184,7 @@ TOKEN_RE = re.compile(r"""
  |(?P<note>(?:\^\^|__|\^|_|=)?[A-Ga-g][,']*\d*/*\d*-?)
  |(?P<rest>[zx]\d*/*\d*)
  |(?P<mrest>[ZX]\d*)
- |(?P<tuplet>\(\d(?::\d?)?(?::\d?)?)
+ |(?P<tuplet>\(\d+(?::\d*)?(?::\d*)?)
  |(?P<slur>\.?\(|\))
  |(?P<broken>>{1,3}|<{1,3})
  |(?P<short>[.~HLMOPSTuv])
@@ -564,6 +564,12 @@ def parse_voice(sc: Score, vid, vi, bars, unit0, meter0, key0, header, chord_id,
                     if q is None:
                         compound = meter[0] % 3 == 0 and meter[0] > 3
                         q = {2: 3, 3: 2, 4: 3, 6: 2, 8: 3}.get(p, 3 if compound else 2)
+                        if p > 9:
+                            # ABC 2.1 gives no default above 9. Use the
+                            # largest 2^k (3 * 2^k in compound meter) below p.
+                            q = 3 if compound else 2
+                            while q * 2 < p:
+                                q *= 2
                     tup_left, tup_factor = r, F(q, p)
                     continue
                 if kind == "slur":

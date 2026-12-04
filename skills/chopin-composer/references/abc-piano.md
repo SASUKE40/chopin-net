@@ -56,7 +56,8 @@ V:2 clef=bass
 | `x2` | invisible quarter rest |
 
 - Write all three tuplet numbers (`(p:q:r`). In 6/8, `(7` means 7 in the time of 3.
-- Use only one digit for each tuplet number. `perform.py` does not read `(11:6:11`. Divide a long run into two tuplets.
+- Use only one digit for each tuplet number. The site renderer (abcjs 6.7.3) does not read `(11:6:11`. It shows the notes without the tuplet. `perform.py` reads tuplet numbers with more digits.
+- To write a long run, divide it into tuplets with one digit. For example, write 11 notes in 6 eighths as `(6:3:6` and `(5:3:5`. `perform.py` plays adjacent fast tuplets as one fioritura.
 - Do not put `)` after a tuplet opener. `(7:4:7)abc` is wrong; abc2midi accepts it, but abcjs does not.
 - A chord is `[CEG]2`. Put the duration after the closing bracket.
 - A tie is `c2-c`. A slur is `(cde)`.

@@ -341,7 +341,7 @@ Use this recipe with the procedure in `ballades.md`. The shares are shares of al
 Obey these rules:
 
 - Write tuplets with all three numbers: `(p:q:r`. In 6/8, `(7` means 7 in the time of 3, not 7 in the time of 6.
-- Use only one digit for each tuplet number. `perform.py` and the validator do not read `(11:6:11`. Divide a long run into two tuplets, for example `(6:4:6` and `(5:4:5`.
+- Use only one digit for each tuplet number. The site renderer (abcjs 6.7.3) does not read `(11:6:11`, so the validator stops it. Divide a long run into tuplets with one digit, for example `(6:3:6` and `(5:3:5` for 11 notes in 6 eighths. `perform.py` plays adjacent fast tuplets as one fioritura.
 - Put `||` at each section join. Then the renderer stops the old tempo word and adds a breath.
 - Put the tempo word above the RH voice (`"^rit."`). Put the same inline field (`[Q:]`, `[M:]`) in both voices.
 - Put a fermata in both voices on the same beat. Otherwise the hands do not stay together.

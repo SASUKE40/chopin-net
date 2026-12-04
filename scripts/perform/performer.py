@@ -511,6 +511,14 @@ class Performer:
             b, k, frac, nbeats = self.metric(q)
             if prof and nbeats == len(prof):
                 L[i] += math.log2(prof[k])
+        # Long fioriture (9 or more notes) take more time as a whole.
+        spans = defaultdict(int)
+        for r0, r1, _ in self._runs().values():
+            spans[(r0, r1)] += 1
+        for (r0, r1), count in spans.items():
+            if count >= 9:
+                for i in range(int(r0 / step), min(n, int(r1 / step))):
+                    L[i] += (0.04 + 0.004 * min(count, 28)) * st["mel_rubato"]
         for n_ in self.melody:
             ch = self.chord_at(n_.onset)
             if ch and self._is_appoggiatura(n_, ch):
@@ -752,7 +760,9 @@ class Performer:
             if n.idx in runs:
                 r0, r1, u2 = runs[n.idx]
                 D = self.sec(r1) - self.sec(r0)
-                off += 0.4 * mel_rub * D * math.sin(2 * math.pi * u2) / (2 * math.pi) * -1
+                # Time warp w(u) = u + a sin(2 pi u) / 2 pi: local speed 1 + a cos(2 pi u).
+                a = min(0.45, 0.25 * mel_rub)
+                off += a * D * math.sin(2 * math.pi * u2) / (2 * math.pi)
             return off
 
         # Overdotting for dotted figures in polonaise/mazurka: the short note

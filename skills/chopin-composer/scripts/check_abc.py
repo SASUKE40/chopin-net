@@ -170,8 +170,9 @@ def main() -> int:
     body_lines = "\n".join(l for l in text.splitlines() if not re.match(r"^[A-Za-z]:|^%", l))
     body_lines = re.sub(r'"[^"]*"|![^!\s]*!', "", body_lines)
     for m in re.finditer(r"\((\d{2,})(?::\d*){0,2}", body_lines):
-        errors.append(f"tuplet number with two digits: {m.group(0)} (perform.py reads one digit only; "
-                      "divide the run, for example '(6:4:6' and '(5:4:5')")
+        errors.append(f"tuplet number with two digits: {m.group(0)} (abcjs, the site renderer, reads one digit "
+                      "only and shows the notes without the tuplet; divide the run, for example "
+                      "'(6:3:6' and '(5:3:5' for 11 notes in 6 eighths)")
     for m in re.finditer(r"\(([579])(?![:\d])", body_lines):
         warns.append(f"tuplet '{m.group(0)}' without ':q:r'; its length depends on the meter "
                      f"(write for example '({m.group(1)}:4:{m.group(1)}')")
