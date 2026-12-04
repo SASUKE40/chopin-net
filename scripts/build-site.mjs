@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Builds the static GitHub Pages site into _site/: copies site/ and every
 // discovered piece, and writes pieces/manifest.json for the front end.
+import { createHash } from "node:crypto";
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { basename, extname, join, relative } from "node:path";
 
@@ -36,6 +37,13 @@ function walk(dir) {
     const p = join(dir, name);
     return statSync(p).isDirectory() ? walk(p) : [p];
   });
+}
+
+// The CDN in front of Pages keeps JS, CSS and piece files for hours. Add a
+// content hash to each URL so that a new index.html never loads old files.
+function versioned(url) {
+  const hash = createHash("sha256").update(readFileSync(join(out, url))).digest("hex").slice(0, 10);
+  return `${url}?v=${hash}`;
 }
 
 function slugify(s) {
@@ -83,6 +91,7 @@ for (const { slug, sources } of bySlug.values()) {
   if (mid) {
     midUrl = `pieces/${slug}.mid`;
     cpSync(mid, join(out, midUrl));
+    midUrl = versioned(midUrl);
   }
   if (abc) {
     const tunes = splitTunes(readFileSync(abc, "utf8"));
@@ -95,7 +104,7 @@ for (const { slug, sources } of bySlug.values()) {
         title: header(tune, "T") ?? titleFromFile(abc),
         genre: header(tune, "R"),
         key: header(tune, "K"),
-        abc: abcUrl,
+        abc: versioned(abcUrl),
         midi: tunes.length === 1 ? midUrl : undefined,
         source: relative(root, abc),
       });
@@ -108,5 +117,14 @@ for (const { slug, sources } of bySlug.values()) {
 pieces.sort((a, b) => a.title.localeCompare(b.title));
 writeFileSync(join(out, "pieces", "manifest.json"), JSON.stringify({ pieces }, null, 2) + "\n");
 writeFileSync(join(out, ".nojekyll"), "");
+
+const indexFile = join(out, "index.html");
+let index = readFileSync(indexFile, "utf8");
+for (const asset of ["styles.css", "app.js"]) {
+  const pattern = new RegExp(`(href|src)="${asset.replace(".", "\\.")}"`);
+  if (!pattern.test(index)) throw new Error(`index.html has no reference to ${asset}`);
+  index = index.replace(pattern, `$1="${versioned(asset)}"`);
+}
+writeFileSync(indexFile, index);
 console.log(`Built _site with ${pieces.length} piece(s):`);
 for (const p of pieces) console.log(`  ${p.id}  ←  ${p.source}`);

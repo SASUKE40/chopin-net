@@ -1,3 +1,7 @@
+// Log errors to the console only. The page shows no error text.
+window.addEventListener("error", (e) => console.error("chopin-net:", e.error ?? e.message));
+window.addEventListener("unhandledrejection", (e) => console.error("chopin-net:", e.reason));
+
 const ABCJS = window.ABCJS;
 const PIANO_SOUNDFONT = "https://paulrosen.github.io/midi-js-soundfonts/FluidR3_GM/";
 const MIDI_PLAYER_BUNDLE =
@@ -707,7 +711,7 @@ async function route() {
 
 async function main() {
   const { pieces } = await fetch("pieces/manifest.json", { cache: "no-cache" }).then((r) => r.json());
-  if (pieces.some((p) => p.midi)) loadMidiBundle();
+  if (pieces.some((p) => p.midi)) loadMidiBundle().catch((error) => console.error("chopin-net: MIDI player", error));
 
   for (const piece of pieces) {
     const card = gridCard(piece);
@@ -739,12 +743,18 @@ async function main() {
   );
   route();
 
+  // A thumbnail that fails must not stop the other thumbnails or the cards.
   for (const entry of entries.values()) {
     const { piece, card } = entry;
-    if (piece.abc) {
-      abcThumbnail(card.thumb, await loadAbcText(entry));
-    } else if (piece.midi) {
-      loadMidiBundle().then(() => midiThumbnail(card.thumb, piece.midi)).catch(() => {});
+    try {
+      if (piece.abc) {
+        abcThumbnail(card.thumb, await loadAbcText(entry));
+      } else if (piece.midi) {
+        await loadMidiBundle();
+        await midiThumbnail(card.thumb, piece.midi);
+      }
+    } catch (error) {
+      console.error("chopin-net: thumbnail", piece.id, error);
     }
   }
 }
