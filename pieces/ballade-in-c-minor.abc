@@ -3,13 +3,14 @@ T:Ballade in C minor
 T:(in the style of Chopin's Ballades)
 C:chopin-composer skill
 R:Ballade
-%%score { 1 | 2 }
+%%score { 1 | (2 4) }
 M:6/8
 L:1/8
 Q:3/8=50
 K:Cm
 V:1 clef=treble name="Piano"
 V:2 clef=bass
+V:4 clef=bass
 % Plan (bar numbers, shares of 124 bars). Model: Op. 52 (introduction on V, variation reprise,
 % pause before the coda), with the Op. 23 off-beat LH in T1 and the Op. 23 stop-and-go coda.
 %   1-7     Introduction, Andante, sotto voce: bell chords on V (G), 7 bars, fermata (pause join)
@@ -34,6 +35,11 @@ V:2 clef=bass
 % Freedom: tempo words, fermatas and the free bar are at joins and in the coda. The melody is free
 % inside a strict bass: late entries, held notes, dotted figures, appoggiaturas, chromatic neighbours,
 % and a fioritura near the end of each phrase. Each return of a theme has new rhythms and ornaments.
+% Left hand: a new figure in each section, chromatic bass lines (bars 9-10, 23-27), wide deep
+% arpeggios in the apotheosis, and a LH recitative under soft RH chords (bars 95-98).
+% Middle melody (V:4, tenor): T1 second phrase (16-22), development canon (46-48), apotheosis
+% (59-67), coda (99-106). None in T2 or in the reprise (see references/free-left-hand.md).
+% Harmony: V/V at 17, N6 at 20, D-flat after C7 at 28 and 45, dim7 chain at 55-56, reprise on VI.
 V:1
 % Introduction
 "^Andante"!p!"_sotto voce" [G=Bd]3 [G=Bd]2 [Ac] | [G=Bd]3 z2 {e}d | [=Bdg]3 [=Bdg]2 [cea] | [=Bdg]3 z2 {a}g |
@@ -86,51 +92,101 @@ c/e/a/c'/a/e/ c/e/a/c'/a/e/ | _d/f/a/_d'/a/f/ _d'3/2 c'/ _d' | c/e/^f/a/^f/e/ c/
 !ff! [cegc']3 [=Bdg]3 | [cegc']3 [=Bdg]3 | [cegc']2 z [cegc']2 z | !fermata![CEGc]6 |]
 V:2
 % Introduction
-G,,3 [G,,D,]3 | G,,3 [G,,D,]3 | G,,3 [G,,D,F,]3 | G,,3 [G,,D,]3 |
-G,,3 [G,,C,E,]3 | G,,6 | !fermata![G,,D,]6 ||
-% T1
-E,,[G,C][G,C] z[G,C][G,C] | F,,[A,C][A,C] z[=B,D][=B,D] | G,,[=B,F][=B,F] z[=B,F][=B,F] | E,,[G,C][G,C] z[G,=B,D][G,=B,D] |
-E,,[G,C][G,C] z[G,C][G,C] | A,,[C,E,][C,E,] z[C,F,][C,F,] | F,,[A,C][A,C] z[=B,F][=B,F] | G,,[=B,F][=B,F] C,,[E,G,][E,G,] |
-C,,[=E,G,B,][=E,G,B,] z[=E,G,B,][=E,G,B,] | F,,[A,C][A,C] z[A,B,D][A,B,D] | E,,[G,B,][G,B,] z[G,C][G,C] | G,,[=B,D][=B,D] z[=B,D][=B,D] |
-A,,[C,F,][C,F,] z[C,F,][C,F,] | F,,[A,=B,D][A,=B,D] G,,[=B,DF][=B,DF] | C,,[E,G,C][E,G,C] z3 |
+G,,3 [G,,D,]2 [G,,E,] | G,,3 [G,,D,]3 | G,,3 [G,,D,F,]2 [G,,E,A,] | G,,3 [G,,D,]3 |
+G,,3 [G,,=B,,D,]2 [G,,C,E,] | G,,3 [G,,=B,,F,]3 | !fermata![G,,D,]6 ||
+% T1: late entries, held notes, a fioritura in bar 7 of the phrase
+E,,[G,C][G,C] z[G,C][G,=B,] | F,,[A,C][A,C] ^F,,[=A,C][=A,C] | G,,[=B,F][=B,F] z[=B,D][=B,F] | E,,[G,C][G,C] D,,[F,=B,][F,=B,] |
+E,,[G,C][G,C] z[A,C][G,=B,] | F,,[A,C][A,C] A,,[C,E,][C,F,] | D,,[A,C][A,C] G,,[=B,F][=B,F] | G,,[=B,F][=B,D] [C,,,C,,][E,G,C][E,G,] |
+C,,G,,=E, =E,,G,,C, | F,,C,F, =A,,D,^F, | G,,E,B,, A,,E,C, | G,,D,=B,, G,,=B,,D, |
+A,,F,C, F,,_D,A,, | F,,=B,,D, G,,=B,,F, | [C,,,C,,]G,,E, z3 ||
 % transition
-C,,[E,G,][E,G,] C,[E,G,][E,G,] | ^C,,[=E,G,B,][=E,G,B,] ^C,[=E,G,B,][=E,G,B,] | D,,[F,A,C][F,A,C] D,[F,A,C][F,A,C] | E,,[G,B,][G,B,] E,[G,B,][G,B,] |
-=E,,[G,B,C][G,B,C] =E,[G,B,C][G,B,C] | F,,[A,C][A,C] F,[A,C][A,C] | D,,[F,A,B,][F,A,B,] D,[F,A,B,][F,A,B,] | E,,[G,B,_D][G,B,_D] E,,3 ||
-% T2
-A,,E,C A,,E,C | A,,E,C _D,,A,,F, | B,,F,_D, E,,B,,G, | A,,E,C A,,E,A, |
-F,,C,A, F,,C,A, | _D,,A,,F, B,,F,_D, | E,,B,,G, E,,B,,_D, | A,,E,C A,,E,C |
-A,,E,C A,,E,C | _D,,A,,F, E,,B,,G, | B,,F,_D, B,,F,_D, | E,,C,A, E,,B,,_D, | A,,E,C A,,E,C |
-C,,G,,=E, C,,G,,B, |
+C,,G,,E, C,,G,E | ^C,,G,,=E, ^C,,B,=E | D,,A,,F, D,,CF | E,,B,,E, E,,B,E |
+[=E,,=E,]2 [G,B,C] [=E,,=E,][G,B,C][G,B,C] | [_D,,_D,]2 [F,A,_D] [_D,,_D,][F,A,][F,A,_D] | D,,F,A, B,3 | E,,B,,_D, G,3 ||
+% T2: bel canto line, the second half of the theme is more ornamented
+A,,E,C A,,E,C | G,,E,B, F,,_D,A, | F,,B,,_D, E,,B,,G, | A,,E,C A,B,C |
+F,,C,A, F,C,A, | _D,,A,,F, B,,F,_D, | E,,B,,G, _D,B,,G,, | A,,E,A, C2 z |
+A,,E,C A,E,C, | _D,,A,,F, E,,G,B, | B,,F,_D, _D,F,B, | E,,C,A, E,,G,_D | A,,E,C A,E,C, |
+C,,G,,=E, B,,=E,G, |
 % development
-F,,[A,C][A,C] F,,[A,C][A,C] | F,,[A,C][A,C] C,,[=E,G,B,][=E,G,B,] | G,,[B,D][B,D] G,,[B,D][B,D] | G,,[B,D][B,D] D,,[^F,=A,C][^F,=A,C] |
-A,,[C,F,][C,F,] B,,[D,G,][D,G,] | C,[E,A,][E,A,] D,[F,B,][F,B,] |
-E,[G,C][G,C] F,[A,_D][A,_D] | G,,[=B,D][=B,D] G,,[=B,DF][=B,DF] |
-G,,[=B,DF][=B,DF] G,,[=B,DF][=B,DF] | G,,[=B,DF][=B,DF] G,,[=B,DF][=B,DF] | G,,[=B,DF][=B,DF] G,,[=B,DF][=B,DF] |
-G,,[=B,DF][=B,DF] ^F,,[=A,C^D][=A,C^D] |
-[=B,,,=B,,][^D,^F,=A,][^D,^F,=A,] [=B,,,=B,,][^D,^F,=A,][^D,^F,=A,] | [=B,,,=B,,][^D,^F,=A,][^D,^F,=A,] [=B,,,=B,,][^D,^F,=A,][^D,^F,=A,] |
-% T2 apotheosis
-[K:E] [E,,E,][G,B,E][G,B,E] [E,,E,][G,B,E][G,B,E] | [E,,E,][G,B,E][G,B,E] [A,,,A,,][A,CE][A,CE] | [F,,F,][A,C][A,C] [B,,,B,,][D,F,A,][D,F,A,] | [E,,E,][G,B,E][G,B,E] [E,,E,][G,B,E][G,B,E] |
-[C,,C,][E,G,C][E,G,C] [C,,C,][E,G,C][E,G,C] | [A,,,A,,][A,CE][A,CE] [F,,F,][A,CF][A,CF] | [B,,,B,,][E,G,B,][E,G,B,] [B,,,B,,][D,F,A,][D,F,A,] | [E,,E,][G,B,E][G,B,E] [E,,E,][G,B,E][G,B,E] |
-[=C,,=C,]3 [=G,,=G,]3 |
+[_D,,_D,]3 C,F,A, | [F,,F,]3 [C,,C,]3 | [G,,G,]3 D,G,B, | [G,,G,]3 [D,,D,]3 |
+A,,[C,F,][C,=E,] B,,[D,G,][D,^F,] | C,[E,A,][F,A,] D,[F,B,][G,B,] |
+E,[G,C][G,C] F,[A,_D][A,_D] | G,,=B,,D, F,=B,D |
+G,,[=B,DF][=B,DF] G,,[=B,DF][=B,DF] | G,,=B,,D, F,=B,D | [A,,A,]2 [=B,DF] [A,,A,]2 [=B,DF] |
+A,,=B,,F, ^F,,=A,,^D, |
+=B,,,^F,,^D, =A,^F,^D, | [=B,,,=B,,]2 [^D,=A,] [=B,,,=B,,]2 [^D,^F,=A,] |
+% T2 apotheosis: the T2 line in octaves, with new rhythms
+[K:E] E,,,B,,,E,, G,,B,,E, | E,,,B,,,E,, A,,,E,,C, | F,,,C,,A,, B,,,F,,D, | E,,,B,,,G,, E,,B,,E, |
+C,,G,,E, B,,,G,,E, | A,,,E,,C, F,,,C,,A,, | B,,,E,,G,, B,,,F,,A,, | E,,,B,,,G,, E,,G,,B,, |
+=C,,=G,,E, =G,,,=D,,B,, |
 [M:9/8][K:Cm] [G,,G,]3 z3 !fermata![G,,D,F,]3 ||
-% T1 reprise
-[M:6/8] E,,[G,C][G,C] z[G,C][G,C] | F,,[A,C][A,C] z[=B,D][=B,D] | G,,[=B,F][=B,F] z[=B,F][=B,F] | E,,[G,C][G,C] z[G,=B,D][G,=B,D] |
-E,,[G,C][G,C] z[G,C][G,C] | A,,[C,E,][C,E,] z[C,F,][C,F,] | F,,[A,C][A,C] z[=B,F][=B,F] | G,,[=B,F][=B,F] C,,[E,G,][E,G,] |
-C,,[=E,G,B,][=E,G,B,] z[=E,G,B,][=E,G,B,] | E,,[G,B,][G,B,] z[G,C][G,C] | G,,[=B,D][=B,D] z[=B,F][=B,F] | G,,[=B,DF][=B,DF] G,,3 ||
-% T2 in C major
-[K:C] C,,G,,E, C,,G,,E, | C,,G,,E, F,,C,A, | D,,A,,F, G,,D,B, | C,,G,,E, C,,G,,E, |
-A,,E,C A,,E,C | F,,C,A, D,,A,,F, | G,,E,C G,,D,F, |
+% T1 reprise: the same skeleton, new ornaments in each bar
+[M:6/8] A,,[C,E,][C,E,] A,,[=B,,D,][=B,,F,] | G,,[C,E,][C,E,] G,,[=B,,F,][=B,,D,] | G,,[=B,,F,][=B,,F,] F,,[=B,,D,][G,=B,] | E,,[G,C][G,C] D,,[F,=B,][G,=B,] |
+E,,G,,C, C,,G,,E, | F,,C,F, E,,C,E, | D,,A,,F, G,,D,F, | G,,D,=B,, C,,G,,E, |
+C,,G,,=E, C,,G,,_B,, | A,,E,C, E,,G,,C, | G,,D,=B,, G,,=B,,F, | G,,D,F, G,,3 ||
+% T2 in C major, in thirds
+[K:C] C,,G,,E, G,E,C, | C,,G,,E, F,,C,A, | D,,A,,F, G,,D,B, | C,,G,,E, _B,,,G,,E, |
+A,,E,C =A,,,E,,C, | F,,C,A, D,,A,,F, | G,,E,C G,,D,F, |
 % build-up
-[K:Cm] [A,,A,][C,E,][C,E,] [A,,A,][C,E,A,][C,E,A,] | [F,,F,][A,C][A,C] [F,,F,][A,C][A,C] | [_D,,_D,][F,A,][F,A,] [_D,,_D,][F,A,][F,A,] |
-[A,,A,][C,E,^F,][C,E,^F,] [G,,G,][=B,D][=B,D] | [G,,G,][=B,DF][=B,DF] [G,,G,][=B,DF][=B,DF] | [G,,G,][=B,DF][=B,DF] [G,,G,][=B,DF][=B,DF] |
+[K:Cm] [A,,A,]2 [C,E,] [A,,A,]2 [C,E,A,] | [F,,F,]2 [A,C] F,,C,A, | _D,,A,,F, _D,F,A, |
+[A,,A,][C,E,^F,]2 [G,,G,][=B,D]2 | G,,=B,,D, F,=B,D | [G,,G,]2 [=B,DF] [G,,,G,,]2 [=B,DF] |
 !fermata![G,,D,F,]6 ||
 % pause before the coda
-G,,3 z3 | G,,3 z3 | G,,3 z3 | G,,3 z3 |
+G,,3 =B,,/C,/ D,/E,/ D,/C,/ | [G,,E,]3 F,/E,/ D,/C,/ =B,, | [G,,D,]3 ^F,,/G,,/ A,,/=B,,/ C, | [G,,=B,,]3 D,/C,/ =B,,/A,,/ G,, |
 % coda
-[C,,C,][E,G,C][E,G,C] [C,,C,][E,G,C][E,G,C] | [F,,F,][A,C][A,C] [F,,F,][A,C][A,C] | [G,,G,][=B,DF][=B,DF] [G,,G,][=B,DF][=B,DF] | [C,,C,][E,G,C][E,G,C] [C,,C,][E,G,C][E,G,C] |
-[A,,A,][C,E,][C,E,] [A,,A,][C,E,][C,E,] | [_D,,_D,][F,A,][F,A,] [_D,,_D,][F,A,][F,A,] | [A,,A,][C,E,^F,][C,E,^F,] [A,,A,][C,E,^F,][C,E,^F,] | [G,,G,][=B,DG][=B,DG] [G,,G,][=B,DG][=B,DG] |
-[C,,C,][E,G,C][E,G,C] [B,,B,][E,G,C][E,G,C] | [A,,A,][C,E,A,][C,E,A,] [G,,G,][=B,D][=B,D] | [F,,F,][A,C][A,C] [F,,F,][A,C][A,C] | [G,,G,][=B,DF][=B,DF] [G,,G,][=B,DF][=B,DF] |
+[C,,C,]3 [C,,C,]2 G,, | [F,,F,]2 C, [A,,A,]2 F, | [G,,G,]3 [G,,G,]2 D, | [C,,C,]2 G,, [E,,E,]2 C, |
+[A,,A,]2 C, [A,,A,]2 C, | [F,,F,]2 A,, [F,,F,]2 A,, | [A,,A,]2 C, [A,,A,]2 C, | [G,,G,]2 D, [G,,G,]2 =B,, |
+[C,,C,]2 [E,G,C] [B,,,B,,]2 [E,G,C] | [A,,,A,,]2 [C,E,A,] [G,,,G,,]2 [=B,,D,G,] | _D,,A,,F, F,C,A,, | G,,D,=B,, F,=B,,G,, |
 [C,,C,]3 [F,,F,]3 | [A,,A,]3 [G,,G,]3 | [C,,C,]3 [F,,F,]3 | [G,,G,]3 [G,,G,]3 |
-[G,,G,]3 [G,,G,]3 | [C,,C,][E,G,C][E,G,C] [C,,C,][E,G,C][E,G,C] | [F,,F,]3 [G,,G,]3 | [G,,G,][=B,DF][=B,DF] [G,,G,][=B,DF][=B,DF] |
+[G,,G,]3 [G,,G,]3 | C,,G,,E, C,E,G, | [F,,F,]3 [G,,G,]3 | G,,D,F, G,,=B,,F, |
 (9:6:9C/=B,/_B,/=A,/_A,/=G,/^F,/=F,/=E,/ (7:6:7_E,/=D,/_D,/C,/=B,,/_B,,/=A,,/ | (9:6:9_A,,/=G,,/^F,,/=F,,/=E,,/_E,,/=D,,/_D,,/C,,/ =B,,3 |
 [C,,C,]3 [G,,G,]3 | [C,,C,]3 [G,,G,]3 | [C,,C,]2 z [C,,C,]2 z | !fermata![C,,C,]6 |]
+V:4
+% Introduction
+x6 | x6 | x6 | x6 |
+x6 | x6 | x6 ||
+% T1: late entries, held notes, a fioritura in bar 7 of the phrase
+x6 | x6 | x6 | x6 |
+x6 | x6 | x6 | x6 |
+!>!G,3 B,3 | A,2 A,/G,/ ^F,3 | B,2 A,/G,/ A,3 | F,2 G, A,=B, D |
+C3- C/=B,/ C/B,/ A, | A,2 F, D3 | C3 z3 ||
+% transition
+x6 | x6 | x6 | x6 |
+x6 | x6 | x6 | x6 ||
+% T2: bel canto line, the second half of the theme is more ornamented
+x6 | x6 | x6 | x6 |
+x6 | x6 | x6 | x6 |
+x6 | x6 | x6 | x6 | x6 |
+x6 |
+% development
+x6 | z !>!C, F,3 =E, | B,3/2 =A,/ G, ^F,2 =A, | z !>!D, G,3 ^F, |
+x6 | x6 |
+x6 | x6 |
+x6 | x6 | x6 |
+x6 |
+x6 | x6 |
+% T2 apotheosis: the T2 line in octaves, with new rhythms
+[K:E] !>!B,3- B,/A,/ G,2 | A,2 G, E,3 | F,3/2 G,/ A, B,2 A, | G,3 B,3 |
+!>!C3 B,2 A, | A,2 G, F,3 | E,3 D,2 F, | E,3 G,3 |
+=G,3 =G,3 |
+[M:9/8][K:Cm] x9 ||
+% T1 reprise: the same skeleton, new ornaments in each bar
+[M:6/8] x6 | x6 | x6 | x6 |
+x6 | x6 | x6 | x6 |
+x6 | x6 | x6 | x6 ||
+% T2 in C major, in thirds
+[K:C] x6 | x6 | x6 | x6 |
+x6 | x6 | x6 |
+% build-up
+[K:Cm] x6 | x6 | x6 |
+x6 | x6 | x6 |
+x6 ||
+% pause before the coda
+x6 | x6 | x6 | x6 |
+% coda
+!>!G,3 C3- | C2 =B,/C/ A,3 | G,2 A,/G,/ F,3 | E,6 |
+!>!E,3 F,2 E, | _D,3 C,2 _D, | E,3 ^F,2 G, | G,3 F,3 |
+x6 | x6 | x6 | x6 |
+x6 | x6 | x6 | x6 |
+x6 | x6 | x6 | x6 |
+x6 | x6 |
+x6 | x6 | x6 | x6 |]
