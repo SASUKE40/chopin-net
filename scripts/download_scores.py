@@ -109,6 +109,20 @@ SOURCES: dict[str, dict] = {
         "kind": "music21",
         "dir": "music21_corpus",
     },
+    "ballades_extra": {
+        "name": "Extra encodings of Ballade Op. 23 (cross-check of bar numbers)",
+        "url": "https://github.com/musetrainer/library; https://noctavepiano.com; https://gttm.jp/gttm/database/",
+        "license": "musetrainer: public domain; Noctave: CC BY 4.0; GTTM: research use",
+        "redistributable": False,
+        "kind": "files",
+        "dir": "ballades_extra",
+        "files": {
+            "musetrainer-op23.mxl": "https://raw.githubusercontent.com/musetrainer/library/master/scores/Chopin_-_Ballade_no._1_in_G_minor_Op._23.mxl",
+            "noctave-op23.mxl": "https://noctavepiano.com/partitions/chopin-ballade-1/chopin-ballade-1.mxl",
+            "gttm-op23.xml": "http://gttm.jp/gttm/wp-content/uploads/2015/12/67_ballade@20g@20moll@20op.23.xml",
+            "gttm-op23-gpr.xml": "http://gttm.jp/gttm/wp-content/uploads/2015/12/gpr-67_ballade@20g@20moll@20op.23.xml",
+        },
+    },
 }
 
 
@@ -223,7 +237,12 @@ def get_music21(src: dict) -> None:
         (dest / p.name).write_bytes(Path(full).read_bytes())
 
 
-HANDLERS = {"git": get_git, "git-sparse": get_git, "mutopia": get_mutopia, "pdmx": get_pdmx, "music21": get_music21}
+def get_files(src: dict) -> None:
+    for name, url in src["files"].items():
+        download_file(url, RAW / src["dir"] / name)
+
+
+HANDLERS = {"files": get_files, "git": get_git, "git-sparse": get_git, "mutopia": get_mutopia, "pdmx": get_pdmx, "music21": get_music21}
 
 
 def main() -> None:

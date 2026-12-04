@@ -1,0 +1,1564 @@
+[
+ {
+  "work": "op23",
+  "source": "nifc",
+  "path": "data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/023-1-BH.krn",
+  "license": "CC BY 4.0",
+  "title": "Ballade in G minor op.  23",
+  "parser": "converter21",
+  "bars": 264,
+  "first_bar": 1,
+  "last_bar": 264,
+  "notes": 5206,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 264
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": true
+ },
+ {
+  "work": "op23",
+  "source": "nifc",
+  "path": "data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/023-1a-Sm.krn",
+  "license": "CC BY 4.0",
+  "title": "Ballade in G minor op.  23",
+  "parser": "converter21",
+  "bars": 264,
+  "first_bar": 1,
+  "last_bar": 264,
+  "notes": 5212,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 264
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "asap",
+  "path": "data/raw/asap/Chopin/Ballades/1/xml_score.musicxml",
+  "license": "CC BY-NC-SA 4.0",
+  "title": "Ballades/1",
+  "parser": "music21",
+  "bars": 264,
+  "first_bar": 1,
+  "last_bar": 264,
+  "notes": 5262,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "4/4"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 264
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "macmarg",
+  "path": "data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Ballade_1.musicxml",
+  "license": "MuseScore user uploads (unclear)",
+  "title": "Ballade_1",
+  "parser": "music21",
+  "bars": 264,
+  "first_bar": 1,
+  "last_bar": 264,
+  "notes": 5296,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "4/4"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 264
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "mutopia",
+  "path": "data/raw/mutopia/O23/chopin-op23-ballade-1/chopin-op23-ballade-1.mid",
+  "license": "Creative Commons Attribution-ShareAlike 4.0",
+  "title": "Première Ballade",
+  "parser": "music21",
+  "bars": 264,
+  "first_bar": 1,
+  "last_bar": 264,
+  "notes": 5040,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "4/4"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 264
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/2/24/QmcHP5m4ud9qRBgocUHHsm4TQqRNuHQedwi34cUUAhGSPP.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Happy Birthday",
+  "parser": "music21",
+  "bars": 120,
+  "first_bar": 0,
+  "last_bar": 119,
+  "notes": 2225,
+  "meters": [
+   [
+    0,
+    "3/4"
+   ],
+   [
+    19,
+    "4/4"
+   ],
+   [
+    22,
+    "2/2"
+   ],
+   [
+    36,
+    "3/4"
+   ],
+   [
+    52,
+    "6/4"
+   ],
+   [
+    65,
+    "6/4"
+   ]
+  ],
+  "coverage": 0.299,
+  "status": "fragment or arrangement",
+  "offsets": {
+   "124": 49,
+   "83": 5,
+   "106": 4,
+   "13": 2
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 4,
+    "encoding_bar": 0,
+    "offset": 4
+   },
+   {
+    "modern_bar": 11,
+    "encoding_bar": 3,
+    "offset": 8
+   },
+   {
+    "modern_bar": 20,
+    "encoding_bar": 7,
+    "offset": 13
+   },
+   {
+    "modern_bar": 27,
+    "encoding_bar": 9,
+    "offset": 18
+   },
+   {
+    "modern_bar": 59,
+    "encoding_bar": 13,
+    "offset": 46
+   },
+   {
+    "modern_bar": 77,
+    "encoding_bar": 16,
+    "offset": 61
+   },
+   {
+    "modern_bar": 82,
+    "encoding_bar": 17,
+    "offset": 65
+   },
+   {
+    "modern_bar": 83,
+    "encoding_bar": 19,
+    "offset": 64
+   },
+   {
+    "modern_bar": 107,
+    "encoding_bar": 24,
+    "offset": 83
+   },
+   {
+    "modern_bar": 118,
+    "encoding_bar": 36,
+    "offset": 82
+   },
+   {
+    "modern_bar": 119,
+    "encoding_bar": 38,
+    "offset": 81
+   },
+   {
+    "modern_bar": 137,
+    "encoding_bar": 44,
+    "offset": 93
+   }
+  ],
+  "modern_bars_unmatched": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   22,
+   23,
+   24
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/14/3/QmW4wY8pYo4Bh7pSLjiXUpRQu9URm1dZSRZ47v4ZmHdRyd.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Chopin's Ballade No. 1 in G minor",
+  "parser": "music21",
+  "bars": 262,
+  "first_bar": 1,
+  "last_bar": 262,
+  "notes": 5232,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "coverage": 0.992,
+  "status": "complete",
+  "offsets": {
+   "0": 246,
+   "2": 15,
+   "1": 1
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 248,
+    "encoding_bar": 247,
+    "offset": 1
+   },
+   {
+    "modern_bar": 250,
+    "encoding_bar": 248,
+    "offset": 2
+   }
+  ],
+  "modern_bars_unmatched": [
+   247,
+   249
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/16/5/QmY6GufYLQwCPBNzMQXLJvh392FMu2y1FtH28RqS9CqnZV.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Chopin - Ballade No. 1 in G Minor - Op. 23",
+  "parser": "music21",
+  "bars": 262,
+  "first_bar": 1,
+  "last_bar": 262,
+  "notes": 5258,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "coverage": 0.992,
+  "status": "complete",
+  "offsets": {
+   "0": 246,
+   "2": 15,
+   "1": 1
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 248,
+    "encoding_bar": 247,
+    "offset": 1
+   },
+   {
+    "modern_bar": 250,
+    "encoding_bar": 248,
+    "offset": 2
+   }
+  ],
+  "modern_bars_unmatched": [
+   247,
+   249
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/10/30/QmSLWP7sjUP95JdbSqdx6Beek9TZAbdQmNcdqqqbGYSocj.mxl",
+  "license": "publicdomain (PDMX)",
+  "title": "Chopin's Ballade No. 1 in G minor",
+  "parser": "music21",
+  "bars": 262,
+  "first_bar": 1,
+  "last_bar": 262,
+  "notes": 5232,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "coverage": 0.992,
+  "status": "complete",
+  "offsets": {
+   "0": 246,
+   "2": 15,
+   "1": 1
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 248,
+    "encoding_bar": 247,
+    "offset": 1
+   },
+   {
+    "modern_bar": 250,
+    "encoding_bar": 248,
+    "offset": 2
+   }
+  ],
+  "modern_bars_unmatched": [
+   247,
+   249
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/9/48/QmRvks9HDbqarYwbzWSwjUo7M7AsWZgpBik988QLyhGCQ8.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Chopin Ballade No. 1 (Complete) Piano solo",
+  "parser": "music21",
+  "bars": 264,
+  "first_bar": 0,
+  "last_bar": 263,
+  "notes": 5259,
+  "meters": [
+   [
+    0,
+    "4/4"
+   ],
+   [
+    7,
+    "6/4"
+   ],
+   [
+    207,
+    "4/4"
+   ]
+  ],
+  "coverage": 0.996,
+  "status": "complete",
+  "offsets": {
+   "1": 263
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 0,
+    "offset": 1
+   }
+  ],
+  "modern_bars_unmatched": [
+   94
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/9/36/QmRpx65z3gP9ri3AC7KP92SjzqPs3hYxWXLEpsncMgtS9E.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Chopin - Ballade No. 1 in G Minor",
+  "parser": "music21",
+  "bars": 262,
+  "first_bar": 1,
+  "last_bar": 262,
+  "notes": 5208,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "coverage": 0.989,
+  "status": "complete",
+  "offsets": {
+   "0": 245,
+   "2": 15,
+   "1": 1
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 248,
+    "encoding_bar": 247,
+    "offset": 1
+   },
+   {
+    "modern_bar": 250,
+    "encoding_bar": 248,
+    "offset": 2
+   }
+  ],
+  "modern_bars_unmatched": [
+   141,
+   247,
+   249
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/11/46/QmTunBoJKMe6y2dmHMEfHWo3EF4rgXV85XHJ64pjKvSrcC.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Chopin Ballade No. 1 Excerpts from the movie The Pianist (Piano solo)",
+  "parser": "music21",
+  "bars": 100,
+  "first_bar": 0,
+  "last_bar": 99,
+  "notes": 1951,
+  "meters": [
+   [
+    0,
+    "4/4"
+   ],
+   [
+    7,
+    "6/4"
+   ],
+   [
+    43,
+    "4/4"
+   ]
+  ],
+  "coverage": 0.379,
+  "status": "partial",
+  "offsets": {
+   "165": 57,
+   "1": 39,
+   "5": 4
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 0,
+    "offset": 1
+   },
+   {
+    "modern_bar": 44,
+    "encoding_bar": 39,
+    "offset": 5
+   },
+   {
+    "modern_bar": 208,
+    "encoding_bar": 43,
+    "offset": 165
+   }
+  ],
+  "modern_bars_unmatched": [
+   40,
+   41,
+   42,
+   43,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/11/10/QmTAKD3Srv4x1ukkkJQDy5nkbpmP7aQKDbn2GoDdff76Hs.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Chopin - Ballade no. 1 in G minor Op. 23",
+  "parser": "music21",
+  "bars": 262,
+  "first_bar": 1,
+  "last_bar": 262,
+  "notes": 5258,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "coverage": 0.992,
+  "status": "complete",
+  "offsets": {
+   "0": 246,
+   "2": 15,
+   "1": 1
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 248,
+    "encoding_bar": 247,
+    "offset": 1
+   },
+   {
+    "modern_bar": 250,
+    "encoding_bar": 248,
+    "offset": 2
+   }
+  ],
+  "modern_bars_unmatched": [
+   247,
+   249
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/13/10/QmVAcwUxZrRgFUMQ5U2fHqSAyq7ywgQm42zgkK3rSQVqjR.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Ballade No.1 (F.Chopin Op.23)",
+  "parser": "music21",
+  "bars": 262,
+  "first_bar": 1,
+  "last_bar": 262,
+  "notes": 5268,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "coverage": 0.992,
+  "status": "complete",
+  "offsets": {
+   "0": 246,
+   "2": 15,
+   "1": 1
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 248,
+    "encoding_bar": 247,
+    "offset": 1
+   },
+   {
+    "modern_bar": 250,
+    "encoding_bar": 248,
+    "offset": 2
+   }
+  ],
+  "modern_bars_unmatched": [
+   247,
+   249
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/5/53/QmfXBRaxJytdeDrGsEYhMvxFGC4rvmsUyD8QPZRmVKyR8Z.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Ballade No. 1 Op. 23",
+  "parser": "music21",
+  "bars": 264,
+  "first_bar": 1,
+  "last_bar": 264,
+  "notes": 12565,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "4/4"
+   ]
+  ],
+  "coverage": 0.992,
+  "status": "complete",
+  "offsets": {
+   "0": 262
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [
+   94,
+   264
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "musetrainer",
+  "path": "data/raw/ballades_extra/musetrainer-op23.mxl",
+  "license": "public domain",
+  "title": "musetrainer-op23.mxl",
+  "parser": "music21",
+  "bars": 262,
+  "first_bar": 1,
+  "last_bar": 262,
+  "notes": 5280,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "coverage": 0.992,
+  "status": "complete",
+  "offsets": {
+   "0": 246,
+   "2": 15,
+   "1": 1
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 248,
+    "encoding_bar": 247,
+    "offset": 1
+   },
+   {
+    "modern_bar": 250,
+    "encoding_bar": 248,
+    "offset": 2
+   }
+  ],
+  "modern_bars_unmatched": [
+   247,
+   249
+  ],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "noctave",
+  "path": "data/raw/ballades_extra/noctave-op23.mxl",
+  "license": "CC BY 4.0",
+  "title": "noctave-op23.mxl",
+  "parser": "music21",
+  "bars": 264,
+  "first_bar": 1,
+  "last_bar": 264,
+  "notes": 5183,
+  "meters": [
+   [
+    1,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 264
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op23",
+  "source": "gttm",
+  "path": "data/raw/ballades_extra/gttm-op23.xml",
+  "license": "GTTM database (research use)",
+  "title": "gttm-op23.xml",
+  "parser": "music21",
+  "bars": 10,
+  "first_bar": 1,
+  "last_bar": 10,
+  "notes": 49,
+  "meters": [
+   [
+    1,
+    "6/4"
+   ]
+  ],
+  "coverage": 0.034,
+  "status": "fragment or arrangement",
+  "offsets": {
+   "105": 7,
+   "108": 1,
+   "195": 1
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 107,
+    "encoding_bar": 2,
+    "offset": 105
+   },
+   {
+    "modern_bar": 117,
+    "encoding_bar": 9,
+    "offset": 108
+   },
+   {
+    "modern_bar": 205,
+    "encoding_bar": 10,
+    "offset": 195
+   }
+  ],
+  "modern_bars_unmatched": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "reference": false
+ },
+ {
+  "work": "op38",
+  "source": "nifc",
+  "path": "data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/038-1-BH.krn",
+  "license": "CC BY 4.0",
+  "title": "Ballade in F major op.  38",
+  "parser": "converter21",
+  "bars": 204,
+  "first_bar": 0,
+  "last_bar": 203,
+  "notes": 4135,
+  "meters": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 204
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 0,
+    "encoding_bar": 0,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": true
+ },
+ {
+  "work": "op38",
+  "source": "nifc",
+  "path": "data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/038-1-TR.krn",
+  "license": "CC BY 4.0",
+  "title": "Ballade in F major op.  38",
+  "parser": "converter21",
+  "bars": 204,
+  "first_bar": 0,
+  "last_bar": 203,
+  "notes": 4133,
+  "meters": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 204
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 0,
+    "encoding_bar": 0,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op38",
+  "source": "asap",
+  "path": "data/raw/asap/Chopin/Ballades/2/xml_score.musicxml",
+  "license": "CC BY-NC-SA 4.0",
+  "title": "Ballades/2",
+  "parser": "music21",
+  "bars": 204,
+  "first_bar": 0,
+  "last_bar": 203,
+  "notes": 4219,
+  "meters": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 204
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 0,
+    "encoding_bar": 0,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op38",
+  "source": "macmarg",
+  "path": "data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Ballade_2.musicxml",
+  "license": "MuseScore user uploads (unclear)",
+  "title": "Ballade_2",
+  "parser": "music21",
+  "bars": 205,
+  "first_bar": 0,
+  "last_bar": 204,
+  "notes": 4219,
+  "meters": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "-1": 158,
+   "0": 46
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 0,
+    "encoding_bar": 0,
+    "offset": 0
+   },
+   {
+    "modern_bar": 46,
+    "encoding_bar": 47,
+    "offset": -1
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op38",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/4/7/Qme88a7Fvz73EWc6i6ba61XjfTNxj1cJPeZBRsh1EGqVrC.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Chopin Ballade No. 2 (Piano solo)",
+  "parser": "music21",
+  "bars": 205,
+  "first_bar": 0,
+  "last_bar": 204,
+  "notes": 4219,
+  "meters": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "-1": 158,
+   "0": 46
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 0,
+    "encoding_bar": 0,
+    "offset": 0
+   },
+   {
+    "modern_bar": 46,
+    "encoding_bar": 47,
+    "offset": -1
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op47",
+  "source": "nifc",
+  "path": "data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/047-1-BH.krn",
+  "license": "CC BY 4.0",
+  "title": "Ballade in A-flat major op.  47",
+  "parser": "converter21",
+  "bars": 240,
+  "first_bar": 1,
+  "last_bar": 240,
+  "notes": 4639,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 0.996,
+  "status": "complete",
+  "offsets": {
+   "0": 136,
+   "1": 104
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 138,
+    "encoding_bar": 137,
+    "offset": 1
+   }
+  ],
+  "modern_bars_unmatched": [
+   137
+  ],
+  "reference": false
+ },
+ {
+  "work": "op47",
+  "source": "nifc",
+  "path": "data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/047-1a-Sm.krn",
+  "license": "CC BY 4.0",
+  "title": "Ballade in A-flat major op.  47",
+  "parser": "converter21",
+  "bars": 241,
+  "first_bar": 1,
+  "last_bar": 241,
+  "notes": 4659,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 241
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": true
+ },
+ {
+  "work": "op47",
+  "source": "asap",
+  "path": "data/raw/asap/Chopin/Ballades/3/xml_score.musicxml",
+  "license": "CC BY-NC-SA 4.0",
+  "title": "Ballades/3",
+  "parser": "music21",
+  "bars": 241,
+  "first_bar": 1,
+  "last_bar": 241,
+  "notes": 4810,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 241
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op47",
+  "source": "macmarg",
+  "path": "data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Ballade_3.musicxml",
+  "license": "MuseScore user uploads (unclear)",
+  "title": "Ballade_3",
+  "parser": "music21",
+  "bars": 241,
+  "first_bar": 1,
+  "last_bar": 241,
+  "notes": 4810,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 241
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op47",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/3/5/Qmd67WvFZb7WTWP7zGHcQ3mCJLZEUoiMkqMtvPG8LuMN19.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Chopin Ballad No. 3 (Piano solo)",
+  "parser": "music21",
+  "bars": 241,
+  "first_bar": 1,
+  "last_bar": 241,
+  "notes": 4734,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 241
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op52",
+  "source": "nifc",
+  "path": "data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/052-1-BH.krn",
+  "license": "CC BY 4.0",
+  "title": "Ballade in F minor op.  52",
+  "parser": "converter21",
+  "bars": 239,
+  "first_bar": 1,
+  "last_bar": 239,
+  "notes": 6247,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 239
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": true
+ },
+ {
+  "work": "op52",
+  "source": "nifc",
+  "path": "data/raw/pl-wnifc_humdrum-chopin-first-editions/kern/052-1-Sm.krn",
+  "license": "CC BY 4.0",
+  "title": "Ballade in F minor op.  52",
+  "parser": "converter21",
+  "bars": 239,
+  "first_bar": 1,
+  "last_bar": 239,
+  "notes": 6256,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 239
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op52",
+  "source": "asap",
+  "path": "data/raw/asap/Chopin/Ballades/4/xml_score.musicxml",
+  "license": "CC BY-NC-SA 4.0",
+  "title": "Ballades/4",
+  "parser": "music21",
+  "bars": 242,
+  "first_bar": 1,
+  "last_bar": 242,
+  "notes": 6277,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 134,
+   "-3": 105
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 135,
+    "encoding_bar": 138,
+    "offset": -3
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op52",
+  "source": "macmarg",
+  "path": "data/raw/mac-marg-pianist_chopin_piano_score_dataset/scores_xml/Chopin_Ballade_4.musicxml",
+  "license": "MuseScore user uploads (unclear)",
+  "title": "Ballade_4",
+  "parser": "music21",
+  "bars": 242,
+  "first_bar": 1,
+  "last_bar": 242,
+  "notes": 6277,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 134,
+   "-3": 105
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 135,
+    "encoding_bar": 138,
+    "offset": -3
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op52",
+  "source": "mutopia",
+  "path": "data/raw/mutopia/O52/ballade-4/ballade-4.mid",
+  "license": "Public Domain",
+  "title": "Ballade number 4",
+  "parser": "music21",
+  "bars": 239,
+  "first_bar": 1,
+  "last_bar": 239,
+  "notes": 6146,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 239
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op52",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/1/52/QmbxABDp7E4R3Z3dtdRsvBz6G3YAZmghkLKdVa2Sw45eKr.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Ballade No.4 (F.Chopin Op.52)",
+  "parser": "music21",
+  "bars": 239,
+  "first_bar": 1,
+  "last_bar": 239,
+  "notes": 6322,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 239
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ },
+ {
+  "work": "op52",
+  "source": "pdmx",
+  "path": "data/raw/pdmx/mxl/12/28/QmUkCd5kX3tLNtrCNzmMgNSLJ7GGFsjfGbMBsNgq7612ox.mxl",
+  "license": "cc-zero (PDMX)",
+  "title": "Chopin Ballade No. 4 (Piano solo)",
+  "parser": "music21",
+  "bars": 242,
+  "first_bar": 1,
+  "last_bar": 242,
+  "notes": 6277,
+  "meters": [
+   [
+    1,
+    "6/8"
+   ]
+  ],
+  "coverage": 1.0,
+  "status": "complete",
+  "offsets": {
+   "0": 134,
+   "-3": 105
+  },
+  "offset_transitions": [
+   {
+    "modern_bar": 1,
+    "encoding_bar": 1,
+    "offset": 0
+   },
+   {
+    "modern_bar": 135,
+    "encoding_bar": 138,
+    "offset": -3
+   }
+  ],
+  "modern_bars_unmatched": [],
+  "reference": false
+ }
+]

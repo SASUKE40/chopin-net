@@ -1,0 +1,5489 @@
+{
+ "op23": {
+  "work_id": "op23",
+  "title": "Ballade No. 1 in G minor, Op. 23",
+  "bars": [
+   1,
+   264
+  ],
+  "n_bars": 264,
+  "performances": 18,
+  "median_duration_s": 522.3,
+  "sections": [
+   {
+    "bars": "1-7",
+    "name": "Introduction",
+    "role": "intro",
+    "n_bars": 7,
+    "share_bars": 0.027,
+    "seconds": 33.0,
+    "share_time": 0.063,
+    "tempo_vs_piece": 0.24,
+    "rubato_cv": 0.128,
+    "notes_per_bar": 10.7,
+    "max_notes_bar": 16,
+    "register": [
+     36,
+     84
+    ],
+    "meter": "4/4"
+   },
+   {
+    "bars": "8-35",
+    "name": "T1",
+    "role": "theme1",
+    "n_bars": 28,
+    "share_bars": 0.106,
+    "seconds": 84.3,
+    "share_time": 0.162,
+    "tempo_vs_piece": 0.61,
+    "rubato_cv": 0.127,
+    "notes_per_bar": 18.8,
+    "max_notes_bar": 52,
+    "register": [
+     34,
+     91
+    ],
+    "meter": "6/4"
+   },
+   {
+    "bars": "36-67",
+    "name": "Transition",
+    "role": "transition",
+    "n_bars": 32,
+    "share_bars": 0.121,
+    "seconds": 53.9,
+    "share_time": 0.104,
+    "tempo_vs_piece": 1.36,
+    "rubato_cv": 0.563,
+    "notes_per_bar": 19.7,
+    "max_notes_bar": 26,
+    "register": [
+     29,
+     91
+    ],
+    "meter": "6/4"
+   },
+   {
+    "bars": "68-93",
+    "name": "T2",
+    "role": "theme2",
+    "n_bars": 26,
+    "share_bars": 0.098,
+    "seconds": 68.1,
+    "share_time": 0.131,
+    "tempo_vs_piece": 0.69,
+    "rubato_cv": 0.228,
+    "notes_per_bar": 13.0,
+    "max_notes_bar": 20,
+    "register": [
+     34,
+     89
+    ],
+    "meter": "6/4"
+   },
+   {
+    "bars": "94-105",
+    "name": "T1 development",
+    "role": "development",
+    "n_bars": 12,
+    "share_bars": 0.045,
+    "seconds": 31.3,
+    "share_time": 0.06,
+    "tempo_vs_piece": 0.7,
+    "rubato_cv": 0.247,
+    "notes_per_bar": 21.2,
+    "max_notes_bar": 30,
+    "register": [
+     40,
+     81
+    ],
+    "meter": "6/4"
+   },
+   {
+    "bars": "106-125",
+    "name": "T2 apotheosis",
+    "role": "apotheosis",
+    "n_bars": 20,
+    "share_bars": 0.076,
+    "seconds": 33.1,
+    "share_time": 0.063,
+    "tempo_vs_piece": 1.1,
+    "rubato_cv": 0.159,
+    "notes_per_bar": 24.9,
+    "max_notes_bar": 39,
+    "register": [
+     28,
+     95
+    ],
+    "meter": "6/4"
+   },
+   {
+    "bars": "126-165",
+    "name": "Episode (valse)",
+    "role": "episode",
+    "n_bars": 40,
+    "share_bars": 0.152,
+    "seconds": 45.7,
+    "share_time": 0.088,
+    "tempo_vs_piece": 1.56,
+    "rubato_cv": 0.111,
+    "notes_per_bar": 20.4,
+    "max_notes_bar": 36,
+    "register": [
+     34,
+     94
+    ],
+    "meter": "6/4"
+   },
+   {
+    "bars": "166-193",
+    "name": "T2 reprise",
+    "role": "reprise",
+    "n_bars": 28,
+    "share_bars": 0.106,
+    "seconds": 57.2,
+    "share_time": 0.11,
+    "tempo_vs_piece": 0.99,
+    "rubato_cv": 0.386,
+    "notes_per_bar": 20.5,
+    "max_notes_bar": 29,
+    "register": [
+     31,
+     94
+    ],
+    "meter": "6/4"
+   },
+   {
+    "bars": "194-207",
+    "name": "T1 reprise",
+    "role": "reprise",
+    "n_bars": 14,
+    "share_bars": 0.053,
+    "seconds": 40.0,
+    "share_time": 0.077,
+    "tempo_vs_piece": 0.61,
+    "rubato_cv": 0.252,
+    "notes_per_bar": 23.4,
+    "max_notes_bar": 52,
+    "register": [
+     26,
+     87
+    ],
+    "meter": "6/4"
+   },
+   {
+    "bars": "208-264",
+    "name": "Coda",
+    "role": "coda",
+    "n_bars": 57,
+    "share_bars": 0.216,
+    "seconds": 74.3,
+    "share_time": 0.143,
+    "tempo_vs_piece": 1.27,
+    "rubato_cv": 1.054,
+    "notes_per_bar": 19.9,
+    "max_notes_bar": 56,
+    "register": [
+     26,
+     92
+    ],
+    "meter": "2/2"
+   }
+  ],
+  "golden_section_bar": 164,
+  "golden_section_bar_by_time": 142,
+  "climax_bar": 112,
+  "intensity_peaks": [
+   112,
+   208,
+   156
+  ],
+  "climax_position_bars": 0.42,
+  "climax_position_time": 0.54,
+  "meter_changes": [
+   [
+    0,
+    "4/4"
+   ],
+   [
+    8,
+    "6/4"
+   ],
+   [
+    208,
+    "2/2"
+   ]
+  ],
+  "key_signature_changes": [
+   [
+    0,
+    "*k[b-e-]"
+   ]
+  ],
+  "tempo_words": [
+   {
+    "bar": 0,
+    "text": "LENTO.",
+    "type": "meno_mosso",
+    "section": null,
+    "position": null
+   },
+   {
+    "bar": 8,
+    "text": "MODERATO.",
+    "type": "meno_mosso",
+    "section": "T1",
+    "position": "start"
+   },
+   {
+    "bar": 31,
+    "text": "ritenuto.",
+    "type": "ritenuto",
+    "section": "T1",
+    "position": "end"
+   },
+   {
+    "bar": 40,
+    "text": "agitato.",
+    "type": "stretto",
+    "section": "Transition",
+    "position": "middle"
+   },
+   {
+    "bar": 45,
+    "text": "sempre più mosso.",
+    "type": "stretto",
+    "section": "Transition",
+    "position": "middle"
+   },
+   {
+    "bar": 63,
+    "text": "calando.",
+    "type": "rallentando",
+    "section": "Transition",
+    "position": "end"
+   },
+   {
+    "bar": 64,
+    "text": "smorz.",
+    "type": "rallentando",
+    "section": "Transition",
+    "position": "end"
+   },
+   {
+    "bar": 66,
+    "text": "ritenuto.",
+    "type": "ritenuto",
+    "section": "Transition",
+    "position": "end"
+   },
+   {
+    "bar": 67,
+    "text": "Meno mosso.",
+    "type": "meno_mosso",
+    "section": "Transition",
+    "position": "end"
+   },
+   {
+    "bar": 92,
+    "text": "rallentando.",
+    "type": "rallentando",
+    "section": "T2",
+    "position": "end"
+   },
+   {
+    "bar": 94,
+    "text": "A TEMPO.",
+    "type": "a_tempo",
+    "section": "T1 development",
+    "position": "start"
+   },
+   {
+    "bar": 126,
+    "text": "più animato.",
+    "type": "stretto",
+    "section": "Episode (valse)",
+    "position": "start"
+   },
+   {
+    "bar": 181,
+    "text": "ten.",
+    "type": "tenuto",
+    "section": "T2 reprise",
+    "position": "middle"
+   },
+   {
+    "bar": 182,
+    "text": "ten.",
+    "type": "tenuto",
+    "section": "T2 reprise",
+    "position": "middle"
+   },
+   {
+    "bar": 191,
+    "text": "riten",
+    "type": "ritenuto",
+    "section": "T2 reprise",
+    "position": "end"
+   },
+   {
+    "bar": 192,
+    "text": "rallent.",
+    "type": "rallentando",
+    "section": "T2 reprise",
+    "position": "end"
+   },
+   {
+    "bar": 194,
+    "text": "Meno mosso.",
+    "type": "meno_mosso",
+    "section": "T1 reprise",
+    "position": "start"
+   },
+   {
+    "bar": 208,
+    "text": "PRESTO CON FUOCO.",
+    "type": "stretto",
+    "section": "Coda",
+    "position": "start"
+   },
+   {
+    "bar": 252,
+    "text": "ritenuto.",
+    "type": "ritenuto",
+    "section": "Coda",
+    "position": "middle"
+   },
+   {
+    "bar": 253,
+    "text": "accel.",
+    "type": "accelerando",
+    "section": "Coda",
+    "position": "middle"
+   },
+   {
+    "bar": 256,
+    "text": "ritenuto.",
+    "type": "ritenuto",
+    "section": "Coda",
+    "position": "middle"
+   },
+   {
+    "bar": 257,
+    "text": "accelerando.",
+    "type": "accelerando",
+    "section": "Coda",
+    "position": "middle"
+   },
+   {
+    "bar": 258,
+    "text": "poco ritenuto",
+    "type": "ritenuto",
+    "section": "Coda",
+    "position": "middle"
+   },
+   {
+    "bar": 259,
+    "text": "accele_ran_do.",
+    "type": "accelerando",
+    "section": "Coda",
+    "position": "middle"
+   }
+  ],
+  "fermatas": [
+   264
+  ],
+  "irregular_tuplets": [
+   {
+    "bar": 33,
+    "hand": "rh",
+    "group": "18 in the time of 12"
+   },
+   {
+    "bar": 170,
+    "hand": "rh",
+    "group": "5 in the time of 3"
+   },
+   {
+    "bar": 171,
+    "hand": "rh",
+    "group": "5 in the time of 3"
+   },
+   {
+    "bar": 172,
+    "hand": "rh",
+    "group": "5 in the time of 3"
+   },
+   {
+    "bar": 207,
+    "hand": "rh",
+    "group": "5 in the time of 4"
+   },
+   {
+    "bar": 246,
+    "hand": "rh",
+    "group": "13 in the time of 8"
+   },
+   {
+    "bar": 248,
+    "hand": "rh",
+    "group": "17 in the time of 16"
+   },
+   {
+    "bar": 249,
+    "hand": "rh",
+    "group": "22 in the time of 16"
+   },
+   {
+    "bar": 251,
+    "hand": "rh",
+    "group": "21 in the time of 16"
+   },
+   {
+    "bar": 251,
+    "hand": "lh",
+    "group": "21 in the time of 16"
+   },
+   {
+    "bar": 255,
+    "hand": "rh",
+    "group": "28 in the time of 16"
+   },
+   {
+    "bar": 255,
+    "hand": "lh",
+    "group": "28 in the time of 16"
+   }
+  ],
+  "grace_runs": [
+   {
+    "bar": 25,
+    "grace_notes": 4
+   },
+   {
+    "bar": 258,
+    "grace_notes": 6
+   },
+   {
+    "bar": 259,
+    "grace_notes": 6
+   }
+  ],
+  "long_bars": [],
+  "metric": {
+   "hemiola_bars": [],
+   "syncopated_bars": [
+    73,
+    74,
+    87,
+    88,
+    167,
+    246,
+    248,
+    251
+   ],
+   "offbeat_lh_bars": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205
+   ],
+   "per_section": [
+    {
+     "section": "Introduction",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.54,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Transition",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T2",
+     "syncopated_share": 0.15,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1 development",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 1.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T2 apotheosis",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Episode (valse)",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T2 reprise",
+     "syncopated_share": 0.04,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1 reprise",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.86,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Coda",
+     "syncopated_share": 0.05,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    }
+   ]
+  },
+  "cross_rhythms": [
+   {
+    "bar": 33,
+    "hand": "rh",
+    "ratio": "18:12"
+   },
+   {
+    "bar": 75,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 81,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 82,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 83,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 84,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 85,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 86,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 87,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 88,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 89,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 110,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 111,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 112,
+    "hand": "rh",
+    "ratio": "4:6"
+   },
+   {
+    "bar": 170,
+    "hand": "rh",
+    "ratio": "5:3"
+   },
+   {
+    "bar": 171,
+    "hand": "rh",
+    "ratio": "5:3"
+   },
+   {
+    "bar": 172,
+    "hand": "rh",
+    "ratio": "5:3"
+   },
+   {
+    "bar": 179,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 179,
+    "hand": "rh",
+    "ratio": "4:6"
+   },
+   {
+    "bar": 180,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 181,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 182,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 183,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 184,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 185,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 186,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 187,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 207,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 207,
+    "hand": "rh",
+    "ratio": "5:4"
+   },
+   {
+    "bar": 242,
+    "hand": "rh",
+    "ratio": "6:4"
+   },
+   {
+    "bar": 243,
+    "hand": "rh",
+    "ratio": "6:4"
+   },
+   {
+    "bar": 244,
+    "hand": "rh",
+    "ratio": "6:4"
+   },
+   {
+    "bar": 245,
+    "hand": "rh",
+    "ratio": "6:4"
+   },
+   {
+    "bar": 246,
+    "hand": "rh",
+    "ratio": "13:8"
+   },
+   {
+    "bar": 248,
+    "hand": "rh",
+    "ratio": "17:16"
+   }
+  ],
+  "dynamics": [
+   [
+    1,
+    "f"
+   ],
+   [
+    4,
+    "p"
+   ],
+   [
+    6,
+    "p"
+   ],
+   [
+    26,
+    "p"
+   ],
+   [
+    32,
+    "pp"
+   ],
+   [
+    36,
+    "p"
+   ],
+   [
+    40,
+    "f"
+   ],
+   [
+    44,
+    "f"
+   ],
+   [
+    48,
+    "f"
+   ],
+   [
+    68,
+    "pp"
+   ],
+   [
+    82,
+    "pp"
+   ],
+   [
+    94,
+    "pp"
+   ],
+   [
+    100,
+    "f"
+   ],
+   [
+    100,
+    "pp"
+   ],
+   [
+    106,
+    "ff"
+   ],
+   [
+    114,
+    "ff"
+   ],
+   [
+    124,
+    "f"
+   ],
+   [
+    124,
+    "fff"
+   ],
+   [
+    126,
+    "p"
+   ],
+   [
+    130,
+    "f"
+   ],
+   [
+    138,
+    "p"
+   ],
+   [
+    154,
+    "ff"
+   ],
+   [
+    158,
+    "p"
+   ],
+   [
+    166,
+    "ff"
+   ],
+   [
+    174,
+    "ff"
+   ],
+   [
+    194,
+    "pp"
+   ],
+   [
+    200,
+    "f"
+   ],
+   [
+    200,
+    "p"
+   ],
+   [
+    208,
+    "f"
+   ],
+   [
+    208,
+    "ff"
+   ],
+   [
+    234,
+    "ff"
+   ],
+   [
+    253,
+    "f"
+   ],
+   [
+    256,
+    "p"
+   ],
+   [
+    257,
+    "f"
+   ],
+   [
+    257,
+    "ff"
+   ],
+   [
+    258,
+    "fff"
+   ]
+  ],
+  "dynamic_range": [
+   "pp",
+   "fff"
+  ],
+  "loudest_bars": [
+   124,
+   258
+  ],
+  "slowest_bars": [
+   {
+    "bar": 256,
+    "ratio": 5.99,
+    "section": "Coda",
+    "bars_to_section_end": 8,
+    "marks": [
+     "ritenuto.",
+     "accelerando."
+    ]
+   },
+   {
+    "bar": 252,
+    "ratio": 5.38,
+    "section": "Coda",
+    "bars_to_section_end": 12,
+    "marks": [
+     "ritenuto.",
+     "accel."
+    ]
+   },
+   {
+    "bar": 257,
+    "ratio": 3.99,
+    "section": "Coda",
+    "bars_to_section_end": 7,
+    "marks": [
+     "ritenuto.",
+     "accelerando.",
+     "poco ritenuto"
+    ]
+   },
+   {
+    "bar": 253,
+    "ratio": 3.64,
+    "section": "Coda",
+    "bars_to_section_end": 11,
+    "marks": [
+     "ritenuto.",
+     "accel."
+    ]
+   },
+   {
+    "bar": 258,
+    "ratio": 3.43,
+    "section": "Coda",
+    "bars_to_section_end": 6,
+    "marks": [
+     "accelerando.",
+     "poco ritenuto",
+     "accele_ran_do."
+    ]
+   },
+   {
+    "bar": 67,
+    "ratio": 3.15,
+    "section": "Transition",
+    "bars_to_section_end": 0,
+    "marks": [
+     "ritenuto.",
+     "Meno mosso."
+    ]
+   },
+   {
+    "bar": 36,
+    "ratio": 2.8,
+    "section": "Transition",
+    "bars_to_section_end": 31,
+    "marks": []
+   },
+   {
+    "bar": 193,
+    "ratio": 2.74,
+    "section": "T2 reprise",
+    "bars_to_section_end": 0,
+    "marks": [
+     "rallent.",
+     "Meno mosso."
+    ]
+   },
+   {
+    "bar": 263,
+    "ratio": 2.27,
+    "section": "Coda",
+    "bars_to_section_end": 1,
+    "marks": []
+   },
+   {
+    "bar": 255,
+    "ratio": 2.07,
+    "section": "Coda",
+    "bars_to_section_end": 9,
+    "marks": [
+     "ritenuto."
+    ]
+   },
+   {
+    "bar": 37,
+    "ratio": 2.02,
+    "section": "Transition",
+    "bars_to_section_end": 30,
+    "marks": []
+   },
+   {
+    "bar": 254,
+    "ratio": 1.97,
+    "section": "Coda",
+    "bars_to_section_end": 10,
+    "marks": [
+     "accel."
+    ]
+   },
+   {
+    "bar": 65,
+    "ratio": 1.96,
+    "section": "Transition",
+    "bars_to_section_end": 2,
+    "marks": [
+     "smorz.",
+     "ritenuto."
+    ]
+   },
+   {
+    "bar": 66,
+    "ratio": 1.95,
+    "section": "Transition",
+    "bars_to_section_end": 1,
+    "marks": [
+     "ritenuto.",
+     "Meno mosso."
+    ]
+   },
+   {
+    "bar": 93,
+    "ratio": 1.85,
+    "section": "T2",
+    "bars_to_section_end": 0,
+    "marks": [
+     "rallentando.",
+     "A TEMPO."
+    ]
+   }
+  ],
+  "performed_bar_ratio": {
+   "1": 0.95,
+   "2": 0.65,
+   "3": 1.05,
+   "4": 0.91,
+   "5": 1.04,
+   "6": 1.01,
+   "7": 1.0,
+   "8": 1.08,
+   "9": 1.01,
+   "10": 1.1,
+   "11": 0.98,
+   "12": 1.13,
+   "13": 0.98,
+   "14": 1.1,
+   "15": 1.0,
+   "16": 1.23,
+   "17": 0.95,
+   "18": 1.1,
+   "19": 0.96,
+   "20": 1.15,
+   "21": 0.98,
+   "22": 0.94,
+   "23": 0.98,
+   "24": 0.83,
+   "25": 0.87,
+   "26": 0.92,
+   "27": 0.93,
+   "28": 0.98,
+   "29": 0.99,
+   "30": 1.0,
+   "31": 1.04,
+   "32": 1.21,
+   "33": 1.3,
+   "34": 1.11,
+   "35": 1.41,
+   "36": 2.8,
+   "37": 2.02,
+   "38": 1.76,
+   "39": 1.61,
+   "40": 1.56,
+   "41": 1.22,
+   "42": 1.09,
+   "43": 0.94,
+   "44": 0.95,
+   "45": 0.92,
+   "46": 0.93,
+   "47": 0.95,
+   "48": 1.14,
+   "49": 0.89,
+   "50": 0.9,
+   "51": 0.88,
+   "52": 0.84,
+   "53": 0.88,
+   "54": 0.88,
+   "55": 0.99,
+   "56": 0.94,
+   "57": 0.98,
+   "58": 0.95,
+   "59": 1.01,
+   "60": 0.97,
+   "61": 1.01,
+   "62": 1.1,
+   "63": 1.54,
+   "64": 1.6,
+   "65": 1.96,
+   "66": 1.95,
+   "67": 3.15,
+   "68": 1.14,
+   "69": 0.88,
+   "70": 0.84,
+   "71": 0.84,
+   "72": 0.72,
+   "73": 0.79,
+   "74": 0.79,
+   "75": 0.99,
+   "76": 0.96,
+   "77": 0.82,
+   "78": 0.83,
+   "79": 1.03,
+   "80": 1.04,
+   "81": 1.53,
+   "82": 1.08,
+   "83": 0.97,
+   "84": 0.99,
+   "85": 1.06,
+   "86": 1.05,
+   "87": 1.07,
+   "88": 1.05,
+   "89": 1.06,
+   "90": 1.01,
+   "91": 0.93,
+   "92": 1.12,
+   "93": 1.85,
+   "94": 1.47,
+   "95": 1.1,
+   "96": 1.3,
+   "97": 1.06,
+   "98": 1.32,
+   "99": 0.94,
+   "100": 1.25,
+   "101": 0.88,
+   "102": 0.8,
+   "103": 0.7,
+   "104": 0.67,
+   "105": 0.93,
+   "106": 1.35,
+   "107": 1.01,
+   "108": 0.99,
+   "109": 1.05,
+   "110": 1.13,
+   "111": 1.12,
+   "112": 1.12,
+   "113": 1.41,
+   "114": 1.09,
+   "115": 0.94,
+   "116": 0.92,
+   "117": 0.99,
+   "118": 1.03,
+   "119": 0.98,
+   "120": 0.88,
+   "121": 0.92,
+   "122": 0.84,
+   "123": 1.15,
+   "124": 0.89,
+   "125": 0.72,
+   "126": 0.94,
+   "127": 0.9,
+   "128": 0.9,
+   "129": 0.93,
+   "130": 0.94,
+   "131": 0.86,
+   "132": 0.85,
+   "133": 0.93,
+   "134": 0.87,
+   "135": 0.96,
+   "136": 0.97,
+   "137": 1.19,
+   "138": 1.19,
+   "139": 1.02,
+   "140": 1.01,
+   "141": 1.16,
+   "142": 1.01,
+   "143": 0.97,
+   "144": 1.04,
+   "145": 1.03,
+   "146": 0.98,
+   "147": 1.0,
+   "148": 0.98,
+   "149": 1.02,
+   "150": 1.11,
+   "151": 1.0,
+   "152": 0.97,
+   "153": 1.09,
+   "154": 1.07,
+   "155": 1.01,
+   "156": 1.07,
+   "157": 1.17,
+   "158": 1.13,
+   "159": 0.87,
+   "160": 0.89,
+   "161": 1.04,
+   "162": 1.31,
+   "163": 0.73,
+   "164": 0.98,
+   "165": 1.13,
+   "166": 1.24,
+   "167": 0.91,
+   "168": 0.84,
+   "169": 0.87,
+   "170": 0.93,
+   "171": 0.86,
+   "172": 0.98,
+   "173": 0.95,
+   "174": 0.92,
+   "175": 0.84,
+   "176": 0.86,
+   "177": 1.03,
+   "178": 1.06,
+   "179": 1.59,
+   "180": 1.03,
+   "181": 0.96,
+   "182": 0.92,
+   "183": 1.18,
+   "184": 0.95,
+   "185": 0.99,
+   "186": 1.01,
+   "187": 1.24,
+   "188": 1.07,
+   "189": 1.33,
+   "190": 1.44,
+   "191": 1.55,
+   "192": 1.65,
+   "193": 2.74,
+   "194": 1.37,
+   "195": 1.04,
+   "196": 1.29,
+   "197": 1.02,
+   "198": 1.28,
+   "199": 0.87,
+   "200": 1.17,
+   "201": 0.78,
+   "202": 0.73,
+   "203": 0.62,
+   "204": 0.58,
+   "205": 0.81,
+   "206": 0.98,
+   "207": 1.26,
+   "208": 1.25,
+   "209": 0.85,
+   "210": 0.9,
+   "211": 0.85,
+   "212": 1.0,
+   "213": 0.84,
+   "214": 0.9,
+   "215": 0.88,
+   "216": 1.11,
+   "217": 0.91,
+   "218": 0.9,
+   "219": 0.94,
+   "220": 0.9,
+   "221": 0.91,
+   "222": 0.94,
+   "223": 0.92,
+   "224": 1.14,
+   "225": 0.94,
+   "226": 0.96,
+   "227": 1.03,
+   "228": 0.99,
+   "229": 0.98,
+   "230": 1.0,
+   "231": 0.9,
+   "232": 0.93,
+   "233": 1.09,
+   "234": 0.99,
+   "235": 0.88,
+   "236": 0.89,
+   "237": 1.0,
+   "238": 0.98,
+   "239": 0.85,
+   "240": 0.86,
+   "241": 1.09,
+   "242": 1.35,
+   "243": 1.05,
+   "244": 1.02,
+   "245": 1.25,
+   "246": 1.35,
+   "247": 1.18,
+   "248": 1.47,
+   "249": 1.56,
+   "250": 1.71,
+   "251": 1.61,
+   "252": 5.38,
+   "253": 3.64,
+   "254": 1.97,
+   "255": 2.07,
+   "256": 5.99,
+   "257": 3.99,
+   "258": 3.43,
+   "259": 1.64,
+   "260": 1.06,
+   "261": 0.93,
+   "262": 1.58,
+   "263": 2.27
+  },
+  "section_end_slowdown": [
+   1.06,
+   1.27,
+   2.58,
+   1.5,
+   0.74,
+   0.79,
+   1.06,
+   2.23,
+   1.19
+  ],
+  "first_root_tonic_bar": 9,
+  "deceptive_bars": [],
+  "unresolved_v7_bars": [
+   247
+  ],
+  "chromatic_bass_runs": [],
+  "joins": [
+   {
+    "at_bar": 8,
+    "from": "Introduction",
+    "to": "T1",
+    "end_chord": "i64",
+    "key_before": "G minor",
+    "key_after": "G minor",
+    "start_chord": "V7",
+    "marks": [
+     "MODERATO."
+    ],
+    "notes_last_bar": 4,
+    "notes_first_bar": 10
+   },
+   {
+    "at_bar": 36,
+    "from": "T1",
+    "to": "Transition",
+    "end_chord": "III+",
+    "key_before": "Bb major",
+    "key_after": "Eb major",
+    "start_chord": "vi7",
+    "marks": [],
+    "notes_last_bar": 14,
+    "notes_first_bar": 22
+   },
+   {
+    "at_bar": 68,
+    "from": "Transition",
+    "to": "T2",
+    "end_chord": "I",
+    "key_before": "F major",
+    "key_after": "Eb major",
+    "start_chord": "v",
+    "marks": [
+     "ritenuto.",
+     "Meno mosso."
+    ],
+    "notes_last_bar": 10,
+    "notes_first_bar": 11
+   },
+   {
+    "at_bar": 94,
+    "from": "T2",
+    "to": "T1 development",
+    "end_chord": "i",
+    "key_before": "D minor",
+    "key_after": "A minor",
+    "start_chord": "V7",
+    "marks": [
+     "rallentando.",
+     "A TEMPO."
+    ],
+    "notes_last_bar": 19,
+    "notes_first_bar": 13
+   },
+   {
+    "at_bar": 106,
+    "from": "T1 development",
+    "to": "T2 apotheosis",
+    "end_chord": "#viio7",
+    "key_before": "C# minor",
+    "key_after": "A major",
+    "start_chord": "I7",
+    "marks": [],
+    "notes_last_bar": 30,
+    "notes_first_bar": 30
+   },
+   {
+    "at_bar": 126,
+    "from": "T2 apotheosis",
+    "to": "Episode (valse)",
+    "end_chord": "iiio7",
+    "key_before": "Ab minor",
+    "key_after": "Eb minor",
+    "start_chord": "V7",
+    "marks": [
+     "più animato."
+    ],
+    "notes_last_bar": 15,
+    "notes_first_bar": 16
+   },
+   {
+    "at_bar": 166,
+    "from": "Episode (valse)",
+    "to": "T2 reprise",
+    "end_chord": "bVII2",
+    "key_before": "Eb major",
+    "key_after": "Eb major",
+    "start_chord": "V",
+    "marks": [],
+    "notes_last_bar": 13,
+    "notes_first_bar": 18
+   },
+   {
+    "at_bar": 194,
+    "from": "T2 reprise",
+    "to": "T1 reprise",
+    "end_chord": "iv7",
+    "key_before": "G minor",
+    "key_after": "G minor",
+    "start_chord": "V7",
+    "marks": [
+     "riten",
+     "rallent.",
+     "Meno mosso."
+    ],
+    "notes_last_bar": 12,
+    "notes_first_bar": 13
+   },
+   {
+    "at_bar": 208,
+    "from": "T1 reprise",
+    "to": "Coda",
+    "end_chord": "V7",
+    "key_before": "G minor",
+    "key_after": "G minor",
+    "start_chord": "i",
+    "marks": [
+     "PRESTO CON FUOCO."
+    ],
+    "notes_last_bar": 52,
+    "notes_first_bar": 19
+   }
+  ],
+  "phrase_lengths": {
+   "1": 1,
+   "2": 3,
+   "3": 1,
+   "4": 4,
+   "5": 1,
+   "6": 1,
+   "7": 2,
+   "12": 1,
+   "13": 2,
+   "14": 1
+  },
+  "phrase_regular_share": 0.41,
+  "irregular_phrases": [
+   {
+    "section": "Introduction",
+    "from_bar": 1,
+    "to_bar": 7,
+    "bars": 7
+   },
+   {
+    "section": "T1",
+    "from_bar": 8,
+    "to_bar": 12,
+    "bars": 5
+   },
+   {
+    "section": "T1",
+    "from_bar": 21,
+    "to_bar": 33,
+    "bars": 13
+   },
+   {
+    "section": "T2",
+    "from_bar": 68,
+    "to_bar": 81,
+    "bars": 14
+   },
+   {
+    "section": "T2",
+    "from_bar": 82,
+    "to_bar": 93,
+    "bars": 12
+   },
+   {
+    "section": "T2 reprise",
+    "from_bar": 166,
+    "to_bar": 166,
+    "bars": 1
+   },
+   {
+    "section": "T2 reprise",
+    "from_bar": 167,
+    "to_bar": 179,
+    "bars": 13
+   },
+   {
+    "section": "T2 reprise",
+    "from_bar": 188,
+    "to_bar": 193,
+    "bars": 6
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 194,
+    "to_bar": 196,
+    "bars": 3
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 201,
+    "to_bar": 207,
+    "bars": 7
+   }
+  ],
+  "phrases": [
+   {
+    "section": "Introduction",
+    "from_bar": 1,
+    "to_bar": 7,
+    "bars": 7
+   },
+   {
+    "section": "T1",
+    "from_bar": 8,
+    "to_bar": 12,
+    "bars": 5
+   },
+   {
+    "section": "T1",
+    "from_bar": 13,
+    "to_bar": 16,
+    "bars": 4
+   },
+   {
+    "section": "T1",
+    "from_bar": 17,
+    "to_bar": 20,
+    "bars": 4
+   },
+   {
+    "section": "T1",
+    "from_bar": 21,
+    "to_bar": 33,
+    "bars": 13
+   },
+   {
+    "section": "T1",
+    "from_bar": 34,
+    "to_bar": 35,
+    "bars": 2
+   },
+   {
+    "section": "T2",
+    "from_bar": 68,
+    "to_bar": 81,
+    "bars": 14
+   },
+   {
+    "section": "T2",
+    "from_bar": 82,
+    "to_bar": 93,
+    "bars": 12
+   },
+   {
+    "section": "T2 reprise",
+    "from_bar": 166,
+    "to_bar": 166,
+    "bars": 1
+   },
+   {
+    "section": "T2 reprise",
+    "from_bar": 167,
+    "to_bar": 179,
+    "bars": 13
+   },
+   {
+    "section": "T2 reprise",
+    "from_bar": 180,
+    "to_bar": 183,
+    "bars": 4
+   },
+   {
+    "section": "T2 reprise",
+    "from_bar": 184,
+    "to_bar": 187,
+    "bars": 4
+   },
+   {
+    "section": "T2 reprise",
+    "from_bar": 188,
+    "to_bar": 193,
+    "bars": 6
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 194,
+    "to_bar": 196,
+    "bars": 3
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 197,
+    "to_bar": 198,
+    "bars": 2
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 199,
+    "to_bar": 200,
+    "bars": 2
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 201,
+    "to_bar": 207,
+    "bars": 7
+   }
+  ],
+  "top_line_phrases": [
+   {
+    "section": "T1",
+    "from_bar": 8,
+    "to_bar": 35,
+    "bars": 28
+   }
+  ]
+ },
+ "op38": {
+  "work_id": "op38",
+  "title": "Ballade No. 2 in F major, Op. 38",
+  "bars": [
+   0,
+   203
+  ],
+  "n_bars": 204,
+  "performances": 5,
+  "median_duration_s": 423.7,
+  "sections": [
+   {
+    "bars": "0-45",
+    "name": "T1",
+    "role": "theme1",
+    "n_bars": 46,
+    "share_bars": 0.225,
+    "seconds": 126.3,
+    "share_time": 0.309,
+    "tempo_vs_piece": 0.69,
+    "rubato_cv": 0.441,
+    "notes_per_bar": 15.9,
+    "max_notes_bar": 21,
+    "register": [
+     36,
+     77
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "46-81",
+    "name": "T2 (Presto con fuoco)",
+    "role": "theme2",
+    "n_bars": 36,
+    "share_bars": 0.176,
+    "seconds": 48.8,
+    "share_time": 0.119,
+    "tempo_vs_piece": 1.43,
+    "rubato_cv": 0.163,
+    "notes_per_bar": 21.8,
+    "max_notes_bar": 28,
+    "register": [
+     28,
+     88
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "82-106",
+    "name": "T1 in far keys",
+    "role": "development",
+    "n_bars": 25,
+    "share_bars": 0.123,
+    "seconds": 61.8,
+    "share_time": 0.151,
+    "tempo_vs_piece": 0.73,
+    "rubato_cv": 0.172,
+    "notes_per_bar": 12.8,
+    "max_notes_bar": 19,
+    "register": [
+     36,
+     77
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "107-139",
+    "name": "Development (stretto)",
+    "role": "development",
+    "n_bars": 33,
+    "share_bars": 0.162,
+    "seconds": 66.5,
+    "share_time": 0.162,
+    "tempo_vs_piece": 0.91,
+    "rubato_cv": 0.201,
+    "notes_per_bar": 16.5,
+    "max_notes_bar": 32,
+    "register": [
+     27,
+     93
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "140-166",
+    "name": "T2 return",
+    "role": "reprise",
+    "n_bars": 27,
+    "share_bars": 0.132,
+    "seconds": 35.5,
+    "share_time": 0.087,
+    "tempo_vs_piece": 1.4,
+    "rubato_cv": 0.096,
+    "notes_per_bar": 25.6,
+    "max_notes_bar": 34,
+    "register": [
+     28,
+     88
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "167-195",
+    "name": "Coda (Agitato)",
+    "role": "coda",
+    "n_bars": 29,
+    "share_bars": 0.142,
+    "seconds": 43.3,
+    "share_time": 0.106,
+    "tempo_vs_piece": 1.24,
+    "rubato_cv": 0.083,
+    "notes_per_bar": 33.4,
+    "max_notes_bar": 46,
+    "register": [
+     26,
+     88
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "196-203",
+    "name": "T1 reminiscence",
+    "role": "coda",
+    "n_bars": 8,
+    "share_bars": 0.039,
+    "seconds": 27.1,
+    "share_time": 0.066,
+    "tempo_vs_piece": 0.51,
+    "rubato_cv": 0.245,
+    "notes_per_bar": 9.6,
+    "max_notes_bar": 17,
+    "register": [
+     28,
+     87
+    ],
+    "meter": "6/8"
+   }
+  ],
+  "golden_section_bar": 126,
+  "golden_section_bar_by_time": 115,
+  "climax_bar": 188,
+  "intensity_peaks": [
+   188,
+   135,
+   112
+  ],
+  "climax_position_bars": 0.922,
+  "climax_position_time": 0.905,
+  "meter_changes": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "key_signature_changes": [
+   [
+    0,
+    "*k[b-]"
+   ],
+   [
+    167,
+    "*k[]"
+   ]
+  ],
+  "tempo_words": [
+   {
+    "bar": 0,
+    "text": "Andantino.",
+    "type": "meno_mosso",
+    "section": "T1",
+    "position": "start"
+   },
+   {
+    "bar": 43,
+    "text": "smorzando.",
+    "type": "rallentando",
+    "section": "T1",
+    "position": "end"
+   },
+   {
+    "bar": 46,
+    "text": "Presto con fuoco.",
+    "type": "stretto",
+    "section": "T2 (Presto con fuoco)",
+    "position": "start"
+   },
+   {
+    "bar": 78,
+    "text": "rallentando.",
+    "type": "rallentando",
+    "section": "T2 (Presto con fuoco)",
+    "position": "end"
+   },
+   {
+    "bar": 82,
+    "text": "Tempo primo.",
+    "type": "a_tempo",
+    "section": "T1 in far keys",
+    "position": "start"
+   },
+   {
+    "bar": 107,
+    "text": "stretto più mosso.",
+    "type": "stretto",
+    "section": "Development (stretto)",
+    "position": "start"
+   },
+   {
+    "bar": 114,
+    "text": "ritenuto.",
+    "type": "ritenuto",
+    "section": "Development (stretto)",
+    "position": "middle"
+   },
+   {
+    "bar": 115,
+    "text": "Tempo primo.",
+    "type": "a_tempo",
+    "section": "Development (stretto)",
+    "position": "middle"
+   },
+   {
+    "bar": 119,
+    "text": "ritenuto.",
+    "type": "ritenuto",
+    "section": "Development (stretto)",
+    "position": "middle"
+   },
+   {
+    "bar": 132,
+    "text": "stretto più mosso.",
+    "type": "stretto",
+    "section": "Development (stretto)",
+    "position": "middle"
+   },
+   {
+    "bar": 139,
+    "text": "accell.",
+    "type": "accelerando",
+    "section": "Development (stretto)",
+    "position": "end"
+   },
+   {
+    "bar": 140,
+    "text": "Presto con fuoco",
+    "type": "stretto",
+    "section": "T2 return",
+    "position": "start"
+   },
+   {
+    "bar": 167,
+    "text": "Agitato.",
+    "type": "stretto",
+    "section": "Coda (Agitato)",
+    "position": "start"
+   },
+   {
+    "bar": 196,
+    "text": "Tempo Primo.",
+    "type": "a_tempo",
+    "section": "T1 reminiscence",
+    "position": "start"
+   }
+  ],
+  "fermatas": [
+   45,
+   87
+  ],
+  "irregular_tuplets": [],
+  "grace_runs": [
+   {
+    "bar": 45,
+    "grace_notes": 8
+   },
+   {
+    "bar": 196,
+    "grace_notes": 5
+   }
+  ],
+  "long_bars": [],
+  "metric": {
+   "hemiola_bars": [],
+   "syncopated_bars": [
+    179,
+    183
+   ],
+   "offbeat_lh_bars": [],
+   "per_section": [
+    {
+     "section": "T1",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T2 (Presto con fuoco)",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1 in far keys",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Development (stretto)",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T2 return",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Coda (Agitato)",
+     "syncopated_share": 0.07,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1 reminiscence",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    }
+   ]
+  },
+  "cross_rhythms": [],
+  "dynamics": [
+   [
+    0,
+    "pp"
+   ],
+   [
+    21,
+    "pp"
+   ],
+   [
+    46,
+    "ff"
+   ],
+   [
+    68,
+    "ff"
+   ],
+   [
+    82,
+    "pp"
+   ],
+   [
+    102,
+    "pp"
+   ],
+   [
+    107,
+    "f"
+   ],
+   [
+    110,
+    "ff"
+   ],
+   [
+    114,
+    "p"
+   ],
+   [
+    132,
+    "f"
+   ],
+   [
+    135,
+    "ff"
+   ],
+   [
+    140,
+    "ff"
+   ],
+   [
+    142,
+    "f"
+   ],
+   [
+    148,
+    "f"
+   ],
+   [
+    164,
+    "ff"
+   ],
+   [
+    168,
+    "ff"
+   ],
+   [
+    196,
+    "pp"
+   ]
+  ],
+  "dynamic_range": [
+   "pp",
+   "ff"
+  ],
+  "loudest_bars": [
+   46,
+   68,
+   110,
+   135,
+   140,
+   164,
+   168
+  ],
+  "slowest_bars": [
+   {
+    "bar": 45,
+    "ratio": 3.86,
+    "section": "T1",
+    "bars_to_section_end": 0,
+    "marks": [
+     "Presto con fuoco.",
+     "fermata"
+    ]
+   },
+   {
+    "bar": 81,
+    "ratio": 1.77,
+    "section": "T2 (Presto con fuoco)",
+    "bars_to_section_end": 0,
+    "marks": [
+     "Tempo primo."
+    ]
+   },
+   {
+    "bar": 44,
+    "ratio": 1.68,
+    "section": "T1",
+    "bars_to_section_end": 1,
+    "marks": [
+     "smorzando."
+    ]
+   },
+   {
+    "bar": 196,
+    "ratio": 1.52,
+    "section": "T1 reminiscence",
+    "bars_to_section_end": 7,
+    "marks": [
+     "Tempo Primo."
+    ]
+   },
+   {
+    "bar": 87,
+    "ratio": 1.51,
+    "section": "T1 in far keys",
+    "bars_to_section_end": 19,
+    "marks": [
+     "fermata"
+    ]
+   },
+   {
+    "bar": 118,
+    "ratio": 1.37,
+    "section": "Development (stretto)",
+    "bars_to_section_end": 21,
+    "marks": [
+     "ritenuto."
+    ]
+   },
+   {
+    "bar": 121,
+    "ratio": 1.37,
+    "section": "Development (stretto)",
+    "bars_to_section_end": 18,
+    "marks": []
+   },
+   {
+    "bar": 122,
+    "ratio": 1.36,
+    "section": "Development (stretto)",
+    "bars_to_section_end": 17,
+    "marks": []
+   },
+   {
+    "bar": 202,
+    "ratio": 1.36,
+    "section": "T1 reminiscence",
+    "bars_to_section_end": 1,
+    "marks": []
+   },
+   {
+    "bar": 147,
+    "ratio": 1.36,
+    "section": "T2 return",
+    "bars_to_section_end": 19,
+    "marks": []
+   },
+   {
+    "bar": 167,
+    "ratio": 1.32,
+    "section": "Coda (Agitato)",
+    "bars_to_section_end": 28,
+    "marks": [
+     "Agitato."
+    ]
+   },
+   {
+    "bar": 61,
+    "ratio": 1.31,
+    "section": "T2 (Presto con fuoco)",
+    "bars_to_section_end": 20,
+    "marks": []
+   },
+   {
+    "bar": 126,
+    "ratio": 1.29,
+    "section": "Development (stretto)",
+    "bars_to_section_end": 13,
+    "marks": []
+   },
+   {
+    "bar": 80,
+    "ratio": 1.29,
+    "section": "T2 (Presto con fuoco)",
+    "bars_to_section_end": 1,
+    "marks": []
+   },
+   {
+    "bar": 68,
+    "ratio": 1.26,
+    "section": "T2 (Presto con fuoco)",
+    "bars_to_section_end": 13,
+    "marks": []
+   }
+  ],
+  "performed_bar_ratio": {
+   "1": 1.01,
+   "2": 0.9,
+   "3": 0.92,
+   "4": 0.92,
+   "5": 1.03,
+   "6": 0.89,
+   "7": 0.92,
+   "8": 1.03,
+   "9": 1.06,
+   "10": 0.88,
+   "11": 0.93,
+   "12": 0.94,
+   "13": 1.02,
+   "14": 0.88,
+   "15": 0.91,
+   "16": 1.01,
+   "17": 1.07,
+   "18": 0.98,
+   "19": 0.93,
+   "20": 1.07,
+   "21": 1.07,
+   "22": 0.89,
+   "23": 0.92,
+   "24": 1.02,
+   "25": 1.16,
+   "26": 1.0,
+   "27": 0.93,
+   "28": 0.94,
+   "29": 1.04,
+   "30": 0.91,
+   "31": 0.93,
+   "32": 1.03,
+   "33": 0.92,
+   "34": 0.87,
+   "35": 0.89,
+   "36": 1.05,
+   "37": 1.14,
+   "38": 1.02,
+   "39": 1.13,
+   "40": 1.1,
+   "41": 0.96,
+   "42": 1.01,
+   "43": 1.04,
+   "44": 1.68,
+   "45": 3.86,
+   "46": 0.98,
+   "47": 1.09,
+   "48": 0.94,
+   "49": 1.06,
+   "50": 0.94,
+   "51": 0.88,
+   "52": 0.92,
+   "53": 1.24,
+   "54": 0.97,
+   "55": 1.07,
+   "56": 0.97,
+   "57": 1.05,
+   "58": 0.94,
+   "59": 0.93,
+   "60": 1.0,
+   "61": 1.31,
+   "62": 1.08,
+   "63": 1.0,
+   "64": 0.96,
+   "65": 0.97,
+   "66": 0.96,
+   "67": 1.03,
+   "68": 1.26,
+   "69": 1.21,
+   "70": 0.99,
+   "71": 0.92,
+   "72": 0.96,
+   "73": 1.0,
+   "74": 1.01,
+   "75": 1.02,
+   "76": 0.99,
+   "77": 1.16,
+   "78": 1.16,
+   "79": 1.13,
+   "80": 1.29,
+   "81": 1.77,
+   "82": 1.09,
+   "83": 1.0,
+   "84": 1.01,
+   "85": 1.12,
+   "86": 1.0,
+   "87": 1.51,
+   "88": 0.95,
+   "89": 0.97,
+   "90": 1.13,
+   "91": 1.18,
+   "92": 1.11,
+   "93": 1.18,
+   "94": 1.1,
+   "95": 0.92,
+   "96": 1.04,
+   "97": 1.11,
+   "98": 0.8,
+   "99": 0.79,
+   "100": 0.83,
+   "101": 0.98,
+   "102": 0.8,
+   "103": 0.88,
+   "104": 0.78,
+   "105": 0.74,
+   "106": 0.81,
+   "107": 1.05,
+   "108": 0.74,
+   "109": 0.73,
+   "110": 1.14,
+   "111": 0.88,
+   "112": 0.8,
+   "113": 1.0,
+   "114": 1.19,
+   "115": 1.07,
+   "116": 1.14,
+   "117": 1.2,
+   "118": 1.37,
+   "119": 1.16,
+   "120": 1.19,
+   "121": 1.37,
+   "122": 1.36,
+   "123": 0.98,
+   "124": 0.96,
+   "125": 1.02,
+   "126": 1.29,
+   "127": 1.0,
+   "128": 1.09,
+   "129": 0.96,
+   "130": 0.9,
+   "131": 1.0,
+   "132": 1.0,
+   "133": 0.7,
+   "134": 0.69,
+   "135": 1.13,
+   "136": 0.88,
+   "137": 0.73,
+   "138": 0.75,
+   "139": 0.69,
+   "140": 0.92,
+   "141": 1.07,
+   "142": 0.94,
+   "143": 1.06,
+   "144": 0.92,
+   "145": 0.92,
+   "146": 1.03,
+   "147": 1.36,
+   "148": 0.94,
+   "149": 1.02,
+   "150": 0.95,
+   "151": 1.01,
+   "152": 0.91,
+   "153": 0.91,
+   "154": 0.88,
+   "155": 0.98,
+   "156": 0.97,
+   "157": 0.98,
+   "158": 1.0,
+   "159": 1.0,
+   "160": 1.05,
+   "161": 1.07,
+   "162": 1.02,
+   "163": 1.01,
+   "164": 1.04,
+   "165": 1.04,
+   "166": 1.2,
+   "167": 1.32,
+   "168": 0.94,
+   "169": 0.95,
+   "170": 0.92,
+   "171": 0.94,
+   "172": 0.98,
+   "173": 0.99,
+   "174": 0.94,
+   "175": 1.05,
+   "176": 1.03,
+   "177": 0.97,
+   "178": 0.98,
+   "179": 1.02,
+   "180": 1.02,
+   "181": 0.98,
+   "182": 1.0,
+   "183": 1.11,
+   "184": 1.09,
+   "185": 1.04,
+   "186": 0.98,
+   "187": 1.18,
+   "188": 1.01,
+   "189": 0.92,
+   "190": 1.0,
+   "191": 1.09,
+   "192": 1.0,
+   "193": 1.0,
+   "194": 1.01,
+   "195": 1.06,
+   "196": 1.52,
+   "197": 0.9,
+   "198": 0.8,
+   "199": 1.0,
+   "200": 0.92,
+   "201": 1.11,
+   "202": 1.36
+  },
+  "section_end_slowdown": [
+   2.83,
+   1.53,
+   0.77,
+   0.72,
+   1.12,
+   1.04
+  ],
+  "first_root_tonic_bar": 2,
+  "deceptive_bars": [],
+  "unresolved_v7_bars": [
+   64,
+   66,
+   141
+  ],
+  "chromatic_bass_runs": [
+   {
+    "from_bar": 176,
+    "to_bar": 178,
+    "steps": 5,
+    "direction": "down"
+   },
+   {
+    "from_bar": 180,
+    "to_bar": 182,
+    "steps": 5,
+    "direction": "down"
+   }
+  ],
+  "joins": [
+   {
+    "at_bar": 46,
+    "from": "T1",
+    "to": "T2 (Presto con fuoco)",
+    "end_chord": "I6",
+    "key_before": "F major",
+    "key_after": "A minor",
+    "start_chord": "iii",
+    "marks": [
+     "smorzando.",
+     "Presto con fuoco.",
+     "fermata"
+    ],
+    "notes_last_bar": 12,
+    "notes_first_bar": 23
+   },
+   {
+    "at_bar": 82,
+    "from": "T2 (Presto con fuoco)",
+    "to": "T1 in far keys",
+    "end_chord": "V",
+    "key_before": "F major",
+    "key_after": "F major",
+    "start_chord": "I",
+    "marks": [
+     "Tempo primo."
+    ],
+    "notes_last_bar": 14,
+    "notes_first_bar": 12
+   },
+   {
+    "at_bar": 107,
+    "from": "T1 in far keys",
+    "to": "Development (stretto)",
+    "end_chord": "#iv%43",
+    "key_before": "B major",
+    "key_after": "Eb major",
+    "start_chord": "ii%7",
+    "marks": [
+     "stretto più mosso."
+    ],
+    "notes_last_bar": 12,
+    "notes_first_bar": 20
+   },
+   {
+    "at_bar": 140,
+    "from": "Development (stretto)",
+    "to": "T2 return",
+    "end_chord": "V7",
+    "key_before": "D minor",
+    "key_after": "D minor",
+    "start_chord": "i64",
+    "marks": [
+     "accell.",
+     "Presto con fuoco"
+    ],
+    "notes_last_bar": 18,
+    "notes_first_bar": 23
+   },
+   {
+    "at_bar": 167,
+    "from": "T2 return",
+    "to": "Coda (Agitato)",
+    "end_chord": null,
+    "key_before": "A minor",
+    "key_after": "A minor",
+    "start_chord": null,
+    "marks": [
+     "Agitato."
+    ],
+    "notes_last_bar": 4,
+    "notes_first_bar": 4
+   },
+   {
+    "at_bar": 196,
+    "from": "Coda (Agitato)",
+    "to": "T1 reminiscence",
+    "end_chord": "bII43",
+    "key_before": "A minor",
+    "key_after": "A minor",
+    "start_chord": "Fr6",
+    "marks": [
+     "Tempo Primo."
+    ],
+    "notes_last_bar": 34,
+    "notes_first_bar": 13
+   }
+  ],
+  "phrase_lengths": {
+   "2": 1,
+   "4": 1,
+   "6": 1,
+   "7": 1,
+   "8": 3,
+   "9": 1,
+   "12": 1,
+   "19": 1,
+   "26": 1
+  },
+  "phrase_regular_share": 0.45,
+  "irregular_phrases": [
+   {
+    "section": "T1",
+    "from_bar": 0,
+    "to_bar": 25,
+    "bars": 26
+   },
+   {
+    "section": "T1",
+    "from_bar": 26,
+    "to_bar": 37,
+    "bars": 12
+   },
+   {
+    "section": "T1",
+    "from_bar": 40,
+    "to_bar": 45,
+    "bars": 6
+   },
+   {
+    "section": "T2 (Presto con fuoco)",
+    "from_bar": 62,
+    "to_bar": 68,
+    "bars": 7
+   },
+   {
+    "section": "T2 (Presto con fuoco)",
+    "from_bar": 69,
+    "to_bar": 77,
+    "bars": 9
+   },
+   {
+    "section": "T2 return",
+    "from_bar": 148,
+    "to_bar": 166,
+    "bars": 19
+   }
+  ],
+  "phrases": [
+   {
+    "section": "T1",
+    "from_bar": 0,
+    "to_bar": 25,
+    "bars": 26
+   },
+   {
+    "section": "T1",
+    "from_bar": 26,
+    "to_bar": 37,
+    "bars": 12
+   },
+   {
+    "section": "T1",
+    "from_bar": 38,
+    "to_bar": 39,
+    "bars": 2
+   },
+   {
+    "section": "T1",
+    "from_bar": 40,
+    "to_bar": 45,
+    "bars": 6
+   },
+   {
+    "section": "T2 (Presto con fuoco)",
+    "from_bar": 46,
+    "to_bar": 53,
+    "bars": 8
+   },
+   {
+    "section": "T2 (Presto con fuoco)",
+    "from_bar": 54,
+    "to_bar": 61,
+    "bars": 8
+   },
+   {
+    "section": "T2 (Presto con fuoco)",
+    "from_bar": 62,
+    "to_bar": 68,
+    "bars": 7
+   },
+   {
+    "section": "T2 (Presto con fuoco)",
+    "from_bar": 69,
+    "to_bar": 77,
+    "bars": 9
+   },
+   {
+    "section": "T2 (Presto con fuoco)",
+    "from_bar": 78,
+    "to_bar": 81,
+    "bars": 4
+   },
+   {
+    "section": "T2 return",
+    "from_bar": 140,
+    "to_bar": 147,
+    "bars": 8
+   },
+   {
+    "section": "T2 return",
+    "from_bar": 148,
+    "to_bar": 166,
+    "bars": 19
+   }
+  ],
+  "top_line_phrases": [
+   {
+    "section": "T1",
+    "from_bar": 0,
+    "to_bar": 0,
+    "bars": 1
+   },
+   {
+    "section": "T2 (Presto con fuoco)",
+    "from_bar": 46,
+    "to_bar": 68,
+    "bars": 23
+   },
+   {
+    "section": "T2 (Presto con fuoco)",
+    "from_bar": 69,
+    "to_bar": 77,
+    "bars": 9
+   }
+  ]
+ },
+ "op47": {
+  "work_id": "op47",
+  "title": "Ballade No. 3 in A-flat major, Op. 47",
+  "bars": [
+   1,
+   241
+  ],
+  "n_bars": 241,
+  "performances": 3,
+  "median_duration_s": 419.1,
+  "sections": [
+   {
+    "bars": "1-51",
+    "name": "T1",
+    "role": "theme1",
+    "n_bars": 51,
+    "share_bars": 0.212,
+    "seconds": 109.7,
+    "share_time": 0.263,
+    "tempo_vs_piece": 0.84,
+    "rubato_cv": 0.21,
+    "notes_per_bar": 15.6,
+    "max_notes_bar": 27,
+    "register": [
+     24,
+     96
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "52-64",
+    "name": "T2",
+    "role": "theme2",
+    "n_bars": 13,
+    "share_bars": 0.054,
+    "seconds": 23.7,
+    "share_time": 0.057,
+    "tempo_vs_piece": 0.97,
+    "rubato_cv": 0.117,
+    "notes_per_bar": 13.9,
+    "max_notes_bar": 21,
+    "register": [
+     36,
+     92
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "65-102",
+    "name": "Episode",
+    "role": "episode",
+    "n_bars": 38,
+    "share_bars": 0.158,
+    "seconds": 67.2,
+    "share_time": 0.161,
+    "tempo_vs_piece": 0.97,
+    "rubato_cv": 0.147,
+    "notes_per_bar": 18.3,
+    "max_notes_bar": 36,
+    "register": [
+     29,
+     89
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "103-115",
+    "name": "T2 in C",
+    "role": "development",
+    "n_bars": 13,
+    "share_bars": 0.054,
+    "seconds": 25.2,
+    "share_time": 0.06,
+    "tempo_vs_piece": 0.9,
+    "rubato_cv": 0.147,
+    "notes_per_bar": 13.7,
+    "max_notes_bar": 20,
+    "register": [
+     36,
+     84
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "116-145",
+    "name": "Development",
+    "role": "development",
+    "n_bars": 30,
+    "share_bars": 0.124,
+    "seconds": 49.6,
+    "share_time": 0.119,
+    "tempo_vs_piece": 1.07,
+    "rubato_cv": 0.21,
+    "notes_per_bar": 17.5,
+    "max_notes_bar": 26,
+    "register": [
+     27,
+     91
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "146-156",
+    "name": "T1 and T2 combined",
+    "role": "development",
+    "n_bars": 11,
+    "share_bars": 0.046,
+    "seconds": 20.2,
+    "share_time": 0.049,
+    "tempo_vs_piece": 0.9,
+    "rubato_cv": 0.119,
+    "notes_per_bar": 14.9,
+    "max_notes_bar": 20,
+    "register": [
+     32,
+     77
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "157-193",
+    "name": "T2 in C-sharp minor",
+    "role": "apotheosis",
+    "n_bars": 37,
+    "share_bars": 0.154,
+    "seconds": 54.7,
+    "share_time": 0.131,
+    "tempo_vs_piece": 1.14,
+    "rubato_cv": 0.088,
+    "notes_per_bar": 23.8,
+    "max_notes_bar": 36,
+    "register": [
+     32,
+     92
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "194-212",
+    "name": "Dominant preparation",
+    "role": "transition",
+    "n_bars": 19,
+    "share_bars": 0.079,
+    "seconds": 27.7,
+    "share_time": 0.066,
+    "tempo_vs_piece": 1.18,
+    "rubato_cv": 0.08,
+    "notes_per_bar": 23.9,
+    "max_notes_bar": 32,
+    "register": [
+     27,
+     89
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "213-241",
+    "name": "T1 apotheosis and coda",
+    "role": "coda",
+    "n_bars": 29,
+    "share_bars": 0.12,
+    "seconds": 39.0,
+    "share_time": 0.094,
+    "tempo_vs_piece": 1.25,
+    "rubato_cv": 0.195,
+    "notes_per_bar": 23.9,
+    "max_notes_bar": 42,
+    "register": [
+     27,
+     93
+    ],
+    "meter": "6/8"
+   }
+  ],
+  "golden_section_bar": 150,
+  "golden_section_bar_by_time": 136,
+  "climax_bar": 177,
+  "intensity_peaks": [
+   177,
+   226,
+   86
+  ],
+  "climax_position_bars": 0.73,
+  "climax_position_time": 0.781,
+  "meter_changes": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "key_signature_changes": [
+   [
+    0,
+    "*k[b-e-a-d-]"
+   ],
+   [
+    157,
+    "*k[f#c#g#d#]"
+   ],
+   [
+    194,
+    "*k[b-e-a-d-]"
+   ]
+  ],
+  "tempo_words": [
+   {
+    "bar": 0,
+    "text": "Allegretto.",
+    "type": "meno_mosso",
+    "section": null,
+    "position": null
+   },
+   {
+    "bar": 19,
+    "text": "ten",
+    "type": "tenuto",
+    "section": "T1",
+    "position": "middle"
+   },
+   {
+    "bar": 23,
+    "text": "ten",
+    "type": "tenuto",
+    "section": "T1",
+    "position": "middle"
+   },
+   {
+    "bar": 72,
+    "text": "ten",
+    "type": "tenuto",
+    "section": "Episode",
+    "position": "middle"
+   },
+   {
+    "bar": 136,
+    "text": "sostenuto.",
+    "type": "meno_mosso",
+    "section": "Development",
+    "position": "middle"
+   },
+   {
+    "bar": 141,
+    "text": "ten",
+    "type": "tenuto",
+    "section": "Development",
+    "position": "end"
+   },
+   {
+    "bar": 187,
+    "text": "smorz.",
+    "type": "rallentando",
+    "section": "T2 in C-sharp minor",
+    "position": "middle"
+   },
+   {
+    "bar": 227,
+    "text": "stretto",
+    "type": "stretto",
+    "section": "T1 apotheosis and coda",
+    "position": "middle"
+   },
+   {
+    "bar": 231,
+    "text": "piu mosso.",
+    "type": "stretto",
+    "section": "T1 apotheosis and coda",
+    "position": "middle"
+   }
+  ],
+  "fermatas": [
+   241
+  ],
+  "irregular_tuplets": [
+   {
+    "bar": 14,
+    "hand": "rh",
+    "group": "10 in the time of 8"
+   }
+  ],
+  "grace_runs": [
+   {
+    "bar": 86,
+    "grace_notes": 4
+   },
+   {
+    "bar": 118,
+    "grace_notes": 7
+   },
+   {
+    "bar": 122,
+    "grace_notes": 7
+   },
+   {
+    "bar": 134,
+    "grace_notes": 4
+   },
+   {
+    "bar": 231,
+    "grace_notes": 4
+   },
+   {
+    "bar": 233,
+    "grace_notes": 4
+   }
+  ],
+  "long_bars": [],
+  "metric": {
+   "hemiola_bars": [],
+   "syncopated_bars": [
+    5,
+    19,
+    23,
+    64,
+    75,
+    77,
+    78,
+    79,
+    80,
+    81,
+    99,
+    100,
+    102,
+    114,
+    115,
+    138,
+    142,
+    155,
+    156,
+    157,
+    159,
+    183,
+    184,
+    187,
+    191,
+    195,
+    196,
+    199,
+    205
+   ],
+   "offbeat_lh_bars": [],
+   "per_section": [
+    {
+     "section": "T1",
+     "syncopated_share": 0.06,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T2",
+     "syncopated_share": 0.08,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Episode",
+     "syncopated_share": 0.24,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T2 in C",
+     "syncopated_share": 0.15,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Development",
+     "syncopated_share": 0.07,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1 and T2 combined",
+     "syncopated_share": 0.18,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T2 in C-sharp minor",
+     "syncopated_share": 0.16,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Dominant preparation",
+     "syncopated_share": 0.21,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1 apotheosis and coda",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    }
+   ]
+  },
+  "cross_rhythms": [
+   {
+    "bar": 14,
+    "hand": "rh",
+    "ratio": "10:8"
+   }
+  ],
+  "dynamics": [
+   [
+    9,
+    "f"
+   ],
+   [
+    11,
+    "p"
+   ],
+   [
+    13,
+    "f"
+   ],
+   [
+    47,
+    "pp"
+   ],
+   [
+    81,
+    "ff"
+   ],
+   [
+    103,
+    "p"
+   ],
+   [
+    173,
+    "ff"
+   ],
+   [
+    213,
+    "ff"
+   ]
+  ],
+  "dynamic_range": [
+   "pp",
+   "ff"
+  ],
+  "loudest_bars": [
+   81,
+   173,
+   213
+  ],
+  "slowest_bars": [
+   {
+    "bar": 49,
+    "ratio": 1.64,
+    "section": "T1",
+    "bars_to_section_end": 2,
+    "marks": []
+   },
+   {
+    "bar": 143,
+    "ratio": 1.54,
+    "section": "Development",
+    "bars_to_section_end": 2,
+    "marks": []
+   },
+   {
+    "bar": 8,
+    "ratio": 1.54,
+    "section": "T1",
+    "bars_to_section_end": 43,
+    "marks": []
+   },
+   {
+    "bar": 4,
+    "ratio": 1.52,
+    "section": "T1",
+    "bars_to_section_end": 47,
+    "marks": []
+   },
+   {
+    "bar": 2,
+    "ratio": 1.5,
+    "section": "T1",
+    "bars_to_section_end": 49,
+    "marks": []
+   },
+   {
+    "bar": 116,
+    "ratio": 1.48,
+    "section": "Development",
+    "bars_to_section_end": 29,
+    "marks": []
+   },
+   {
+    "bar": 136,
+    "ratio": 1.48,
+    "section": "Development",
+    "bars_to_section_end": 9,
+    "marks": [
+     "sostenuto."
+    ]
+   },
+   {
+    "bar": 36,
+    "ratio": 1.47,
+    "section": "T1",
+    "bars_to_section_end": 15,
+    "marks": []
+   },
+   {
+    "bar": 99,
+    "ratio": 1.46,
+    "section": "Episode",
+    "bars_to_section_end": 3,
+    "marks": []
+   },
+   {
+    "bar": 225,
+    "ratio": 1.46,
+    "section": "T1 apotheosis and coda",
+    "bars_to_section_end": 16,
+    "marks": []
+   },
+   {
+    "bar": 115,
+    "ratio": 1.43,
+    "section": "T2 in C",
+    "bars_to_section_end": 0,
+    "marks": []
+   },
+   {
+    "bar": 40,
+    "ratio": 1.43,
+    "section": "T1",
+    "bars_to_section_end": 11,
+    "marks": []
+   },
+   {
+    "bar": 240,
+    "ratio": 1.39,
+    "section": "T1 apotheosis and coda",
+    "bars_to_section_end": 1,
+    "marks": []
+   },
+   {
+    "bar": 226,
+    "ratio": 1.39,
+    "section": "T1 apotheosis and coda",
+    "bars_to_section_end": 15,
+    "marks": [
+     "stretto"
+    ]
+   },
+   {
+    "bar": 98,
+    "ratio": 1.38,
+    "section": "Episode",
+    "bars_to_section_end": 4,
+    "marks": []
+   }
+  ],
+  "performed_bar_ratio": {
+   "1": 1.14,
+   "2": 1.5,
+   "3": 0.97,
+   "4": 1.52,
+   "5": 0.97,
+   "6": 1.19,
+   "7": 1.14,
+   "8": 1.54,
+   "9": 0.99,
+   "10": 0.99,
+   "11": 0.93,
+   "12": 1.08,
+   "13": 1.05,
+   "14": 1.33,
+   "15": 1.0,
+   "16": 1.11,
+   "17": 1.0,
+   "18": 0.93,
+   "19": 0.92,
+   "20": 0.99,
+   "21": 1.05,
+   "22": 0.99,
+   "23": 0.96,
+   "24": 1.04,
+   "25": 0.97,
+   "26": 0.9,
+   "27": 0.83,
+   "28": 0.82,
+   "29": 0.82,
+   "30": 0.88,
+   "31": 0.92,
+   "32": 1.14,
+   "33": 1.15,
+   "34": 0.95,
+   "35": 1.24,
+   "36": 1.47,
+   "37": 1.1,
+   "38": 1.3,
+   "39": 0.91,
+   "40": 1.43,
+   "41": 0.91,
+   "42": 0.8,
+   "43": 0.74,
+   "44": 0.83,
+   "45": 0.92,
+   "46": 1.28,
+   "47": 1.34,
+   "48": 1.08,
+   "49": 1.64,
+   "50": 1.06,
+   "51": 1.06,
+   "52": 1.17,
+   "53": 1.34,
+   "54": 1.08,
+   "55": 0.94,
+   "56": 1.0,
+   "57": 0.99,
+   "58": 1.0,
+   "59": 0.96,
+   "60": 0.99,
+   "61": 0.97,
+   "62": 1.05,
+   "63": 1.02,
+   "64": 1.25,
+   "65": 1.08,
+   "66": 0.91,
+   "67": 0.98,
+   "68": 0.92,
+   "69": 0.98,
+   "70": 0.92,
+   "71": 0.84,
+   "72": 1.25,
+   "73": 1.15,
+   "74": 0.97,
+   "75": 1.05,
+   "76": 1.0,
+   "77": 1.04,
+   "78": 1.01,
+   "79": 0.96,
+   "80": 1.07,
+   "81": 1.02,
+   "82": 0.92,
+   "83": 0.95,
+   "84": 0.89,
+   "85": 1.0,
+   "86": 1.01,
+   "87": 0.9,
+   "88": 1.18,
+   "89": 0.89,
+   "90": 0.88,
+   "91": 0.9,
+   "92": 0.86,
+   "93": 1.02,
+   "94": 1.28,
+   "95": 1.04,
+   "96": 0.89,
+   "97": 0.9,
+   "98": 1.38,
+   "99": 1.46,
+   "100": 1.02,
+   "101": 1.27,
+   "102": 1.18,
+   "103": 1.18,
+   "104": 1.24,
+   "105": 1.0,
+   "106": 0.9,
+   "107": 0.94,
+   "108": 0.95,
+   "109": 1.02,
+   "110": 1.02,
+   "111": 1.0,
+   "112": 0.9,
+   "113": 0.98,
+   "114": 0.95,
+   "115": 1.43,
+   "116": 1.48,
+   "117": 0.84,
+   "118": 1.13,
+   "119": 0.97,
+   "120": 1.03,
+   "121": 0.87,
+   "122": 1.22,
+   "123": 1.14,
+   "124": 0.93,
+   "125": 0.84,
+   "126": 0.83,
+   "127": 0.92,
+   "128": 0.84,
+   "129": 0.84,
+   "130": 0.78,
+   "131": 0.84,
+   "132": 0.98,
+   "133": 1.07,
+   "134": 0.99,
+   "135": 1.29,
+   "136": 1.48,
+   "137": 1.06,
+   "138": 0.96,
+   "139": 1.01,
+   "140": 1.14,
+   "141": 0.98,
+   "142": 1.02,
+   "143": 1.54,
+   "144": 1.29,
+   "145": 1.38,
+   "146": 1.03,
+   "147": 0.83,
+   "148": 0.92,
+   "149": 0.89,
+   "150": 0.94,
+   "151": 1.0,
+   "152": 1.0,
+   "153": 0.92,
+   "154": 1.0,
+   "155": 1.01,
+   "156": 1.32,
+   "157": 1.06,
+   "158": 0.96,
+   "159": 0.99,
+   "160": 0.98,
+   "161": 0.94,
+   "162": 0.93,
+   "163": 1.0,
+   "164": 1.29,
+   "165": 1.11,
+   "166": 1.03,
+   "167": 1.03,
+   "168": 1.01,
+   "169": 1.03,
+   "170": 0.94,
+   "171": 0.99,
+   "172": 1.18,
+   "173": 1.05,
+   "174": 0.98,
+   "175": 0.99,
+   "176": 1.02,
+   "177": 0.94,
+   "178": 1.06,
+   "179": 1.0,
+   "180": 0.85,
+   "181": 0.84,
+   "182": 0.96,
+   "183": 1.07,
+   "184": 1.06,
+   "185": 1.16,
+   "186": 1.02,
+   "187": 1.04,
+   "188": 1.1,
+   "189": 1.02,
+   "190": 1.0,
+   "191": 0.86,
+   "192": 0.91,
+   "193": 0.95,
+   "194": 1.0,
+   "195": 1.0,
+   "196": 0.96,
+   "197": 1.06,
+   "198": 1.11,
+   "199": 0.96,
+   "200": 0.96,
+   "201": 0.96,
+   "202": 0.99,
+   "203": 0.95,
+   "204": 1.06,
+   "205": 1.03,
+   "206": 0.98,
+   "207": 0.97,
+   "208": 1.21,
+   "209": 1.14,
+   "210": 1.05,
+   "211": 0.95,
+   "212": 1.19,
+   "213": 1.24,
+   "214": 1.01,
+   "215": 0.94,
+   "216": 1.02,
+   "217": 1.11,
+   "218": 1.0,
+   "219": 0.95,
+   "220": 1.0,
+   "221": 1.13,
+   "222": 1.07,
+   "223": 0.98,
+   "224": 1.28,
+   "225": 1.46,
+   "226": 1.39,
+   "227": 1.32,
+   "228": 0.8,
+   "229": 0.78,
+   "230": 1.2,
+   "231": 0.91,
+   "232": 0.89,
+   "233": 0.9,
+   "234": 0.91,
+   "235": 0.87,
+   "236": 0.88,
+   "237": 1.07,
+   "238": 0.66,
+   "239": 1.0,
+   "240": 1.39
+  },
+  "section_end_slowdown": [
+   1.07,
+   1.14,
+   1.24,
+   1.19,
+   1.35,
+   1.24,
+   0.92,
+   1.07
+  ],
+  "first_root_tonic_bar": 8,
+  "deceptive_bars": [],
+  "unresolved_v7_bars": [
+   26
+  ],
+  "chromatic_bass_runs": [],
+  "joins": [
+   {
+    "at_bar": 52,
+    "from": "T1",
+    "to": "T2",
+    "end_chord": "I6",
+    "key_before": "Ab major",
+    "key_after": "C major",
+    "start_chord": "I6",
+    "marks": [],
+    "notes_last_bar": 6,
+    "notes_first_bar": 9
+   },
+   {
+    "at_bar": 65,
+    "from": "T2",
+    "to": "Episode",
+    "end_chord": "V",
+    "key_before": "F minor",
+    "key_after": "F minor",
+    "start_chord": "i",
+    "marks": [],
+    "notes_last_bar": 13,
+    "notes_first_bar": 15
+   },
+   {
+    "at_bar": 103,
+    "from": "Episode",
+    "to": "T2 in C",
+    "end_chord": "V7",
+    "key_before": "C minor",
+    "key_after": "C major",
+    "start_chord": "I",
+    "marks": [],
+    "notes_last_bar": 17,
+    "notes_first_bar": 9
+   },
+   {
+    "at_bar": 116,
+    "from": "T2 in C",
+    "to": "Development",
+    "end_chord": "I",
+    "key_before": "C major",
+    "key_after": "Ab major",
+    "start_chord": "III",
+    "marks": [],
+    "notes_last_bar": 12,
+    "notes_first_bar": 14
+   },
+   {
+    "at_bar": 146,
+    "from": "Development",
+    "to": "T1 and T2 combined",
+    "end_chord": null,
+    "key_before": "C# major",
+    "key_after": "Ab major",
+    "start_chord": "IV64",
+    "marks": [],
+    "notes_last_bar": 4,
+    "notes_first_bar": 14
+   },
+   {
+    "at_bar": 157,
+    "from": "T1 and T2 combined",
+    "to": "T2 in C-sharp minor",
+    "end_chord": "V7",
+    "key_before": "C# minor",
+    "key_after": "C# minor",
+    "start_chord": "i",
+    "marks": [],
+    "notes_last_bar": 12,
+    "notes_first_bar": 20
+   },
+   {
+    "at_bar": 194,
+    "from": "T2 in C-sharp minor",
+    "to": "Dominant preparation",
+    "end_chord": null,
+    "key_before": "F minor",
+    "key_after": "F minor",
+    "start_chord": "I",
+    "marks": [],
+    "notes_last_bar": 18,
+    "notes_first_bar": 19
+   },
+   {
+    "at_bar": 213,
+    "from": "Dominant preparation",
+    "to": "T1 apotheosis and coda",
+    "end_chord": "V7",
+    "key_before": "Eb major",
+    "key_after": "Ab major",
+    "start_chord": "V7",
+    "marks": [],
+    "notes_last_bar": 32,
+    "notes_first_bar": 36
+   }
+  ],
+  "phrase_lengths": {
+   "2": 9,
+   "3": 1,
+   "6": 1,
+   "7": 1,
+   "11": 1,
+   "19": 1
+  },
+  "phrase_regular_share": 0.64,
+  "irregular_phrases": [
+   {
+    "section": "T1",
+    "from_bar": 9,
+    "to_bar": 14,
+    "bars": 6
+   },
+   {
+    "section": "T1",
+    "from_bar": 15,
+    "to_bar": 33,
+    "bars": 19
+   },
+   {
+    "section": "T1",
+    "from_bar": 34,
+    "to_bar": 36,
+    "bars": 3
+   },
+   {
+    "section": "T1",
+    "from_bar": 41,
+    "to_bar": 47,
+    "bars": 7
+   },
+   {
+    "section": "T2",
+    "from_bar": 54,
+    "to_bar": 64,
+    "bars": 11
+   }
+  ],
+  "phrases": [
+   {
+    "section": "T1",
+    "from_bar": 1,
+    "to_bar": 2,
+    "bars": 2
+   },
+   {
+    "section": "T1",
+    "from_bar": 3,
+    "to_bar": 4,
+    "bars": 2
+   },
+   {
+    "section": "T1",
+    "from_bar": 5,
+    "to_bar": 6,
+    "bars": 2
+   },
+   {
+    "section": "T1",
+    "from_bar": 7,
+    "to_bar": 8,
+    "bars": 2
+   },
+   {
+    "section": "T1",
+    "from_bar": 9,
+    "to_bar": 14,
+    "bars": 6
+   },
+   {
+    "section": "T1",
+    "from_bar": 15,
+    "to_bar": 33,
+    "bars": 19
+   },
+   {
+    "section": "T1",
+    "from_bar": 34,
+    "to_bar": 36,
+    "bars": 3
+   },
+   {
+    "section": "T1",
+    "from_bar": 37,
+    "to_bar": 38,
+    "bars": 2
+   },
+   {
+    "section": "T1",
+    "from_bar": 39,
+    "to_bar": 40,
+    "bars": 2
+   },
+   {
+    "section": "T1",
+    "from_bar": 41,
+    "to_bar": 47,
+    "bars": 7
+   },
+   {
+    "section": "T1",
+    "from_bar": 48,
+    "to_bar": 49,
+    "bars": 2
+   },
+   {
+    "section": "T1",
+    "from_bar": 50,
+    "to_bar": 51,
+    "bars": 2
+   },
+   {
+    "section": "T2",
+    "from_bar": 52,
+    "to_bar": 53,
+    "bars": 2
+   },
+   {
+    "section": "T2",
+    "from_bar": 54,
+    "to_bar": 64,
+    "bars": 11
+   }
+  ],
+  "top_line_phrases": [
+   {
+    "section": "T1",
+    "from_bar": 1,
+    "to_bar": 3,
+    "bars": 3
+   },
+   {
+    "section": "T1",
+    "from_bar": 4,
+    "to_bar": 6,
+    "bars": 3
+   },
+   {
+    "section": "T1",
+    "from_bar": 7,
+    "to_bar": 9,
+    "bars": 3
+   },
+   {
+    "section": "T1",
+    "from_bar": 10,
+    "to_bar": 13,
+    "bars": 4
+   },
+   {
+    "section": "T1",
+    "from_bar": 14,
+    "to_bar": 25,
+    "bars": 12
+   },
+   {
+    "section": "T1",
+    "from_bar": 26,
+    "to_bar": 27,
+    "bars": 2
+   },
+   {
+    "section": "T1",
+    "from_bar": 28,
+    "to_bar": 39,
+    "bars": 12
+   },
+   {
+    "section": "T1",
+    "from_bar": 40,
+    "to_bar": 44,
+    "bars": 5
+   },
+   {
+    "section": "T1",
+    "from_bar": 45,
+    "to_bar": 47,
+    "bars": 3
+   },
+   {
+    "section": "T1",
+    "from_bar": 48,
+    "to_bar": 49,
+    "bars": 2
+   }
+  ]
+ },
+ "op52": {
+  "work_id": "op52",
+  "title": "Ballade No. 4 in F minor, Op. 52",
+  "bars": [
+   1,
+   239
+  ],
+  "n_bars": 239,
+  "performances": 12,
+  "median_duration_s": 640.6,
+  "sections": [
+   {
+    "bars": "1-7",
+    "name": "Introduction",
+    "role": "intro",
+    "n_bars": 7,
+    "share_bars": 0.029,
+    "seconds": 28.7,
+    "share_time": 0.047,
+    "tempo_vs_piece": 0.67,
+    "rubato_cv": 0.291,
+    "notes_per_bar": 32.7,
+    "max_notes_bar": 40,
+    "register": [
+     36,
+     79
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "8-36",
+    "name": "T1",
+    "role": "theme1",
+    "n_bars": 29,
+    "share_bars": 0.121,
+    "seconds": 95.1,
+    "share_time": 0.155,
+    "tempo_vs_piece": 0.77,
+    "rubato_cv": 0.153,
+    "notes_per_bar": 19.7,
+    "max_notes_bar": 24,
+    "register": [
+     32,
+     80
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "37-57",
+    "name": "Episode",
+    "role": "episode",
+    "n_bars": 21,
+    "share_bars": 0.088,
+    "seconds": 61.4,
+    "share_time": 0.1,
+    "tempo_vs_piece": 0.92,
+    "rubato_cv": 0.235,
+    "notes_per_bar": 19.2,
+    "max_notes_bar": 28,
+    "register": [
+     28,
+     84
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "58-71",
+    "name": "T1 variation 1",
+    "role": "theme1",
+    "n_bars": 14,
+    "share_bars": 0.059,
+    "seconds": 36.5,
+    "share_time": 0.059,
+    "tempo_vs_piece": 0.99,
+    "rubato_cv": 0.125,
+    "notes_per_bar": 41.3,
+    "max_notes_bar": 51,
+    "register": [
+     27,
+     90
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "72-83",
+    "name": "Transition",
+    "role": "transition",
+    "n_bars": 12,
+    "share_bars": 0.05,
+    "seconds": 23.8,
+    "share_time": 0.039,
+    "tempo_vs_piece": 1.37,
+    "rubato_cv": 0.361,
+    "notes_per_bar": 21.9,
+    "max_notes_bar": 36,
+    "register": [
+     29,
+     90
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "84-99",
+    "name": "T2",
+    "role": "theme2",
+    "n_bars": 16,
+    "share_bars": 0.067,
+    "seconds": 47.1,
+    "share_time": 0.077,
+    "tempo_vs_piece": 0.91,
+    "rubato_cv": 0.272,
+    "notes_per_bar": 18.2,
+    "max_notes_bar": 26,
+    "register": [
+     34,
+     79
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "100-128",
+    "name": "Development",
+    "role": "development",
+    "n_bars": 29,
+    "share_bars": 0.121,
+    "seconds": 62.5,
+    "share_time": 0.101,
+    "tempo_vs_piece": 1.12,
+    "rubato_cv": 0.248,
+    "notes_per_bar": 25.7,
+    "max_notes_bar": 36,
+    "register": [
+     27,
+     95
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "129-134",
+    "name": "Introduction motif and cadenza",
+    "role": "intro",
+    "n_bars": 6,
+    "share_bars": 0.025,
+    "seconds": 24.5,
+    "share_time": 0.04,
+    "tempo_vs_piece": 0.63,
+    "rubato_cv": 0.126,
+    "notes_per_bar": 34.3,
+    "max_notes_bar": 41,
+    "register": [
+     33,
+     76
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "135-151",
+    "name": "T1 reprise",
+    "role": "reprise",
+    "n_bars": 17,
+    "share_bars": 0.071,
+    "seconds": 51.4,
+    "share_time": 0.083,
+    "tempo_vs_piece": 0.82,
+    "rubato_cv": 0.11,
+    "notes_per_bar": 17.1,
+    "max_notes_bar": 24,
+    "register": [
+     37,
+     80
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "152-167",
+    "name": "T1 variation 2",
+    "role": "reprise",
+    "n_bars": 16,
+    "share_bars": 0.067,
+    "seconds": 34.3,
+    "share_time": 0.056,
+    "tempo_vs_piece": 1.09,
+    "rubato_cv": 0.179,
+    "notes_per_bar": 25.8,
+    "max_notes_bar": 31,
+    "register": [
+     32,
+     90
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "168-194",
+    "name": "T2 apotheosis",
+    "role": "apotheosis",
+    "n_bars": 27,
+    "share_bars": 0.113,
+    "seconds": 56.9,
+    "share_time": 0.092,
+    "tempo_vs_piece": 1.18,
+    "rubato_cv": 0.137,
+    "notes_per_bar": 30.8,
+    "max_notes_bar": 36,
+    "register": [
+     30,
+     94
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "195-202",
+    "name": "Build-up",
+    "role": "transition",
+    "n_bars": 8,
+    "share_bars": 0.033,
+    "seconds": 17.3,
+    "share_time": 0.028,
+    "tempo_vs_piece": 1.41,
+    "rubato_cv": 0.823,
+    "notes_per_bar": 29.1,
+    "max_notes_bar": 37,
+    "register": [
+     24,
+     92
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "203-210",
+    "name": "Pause before the coda",
+    "role": "transition",
+    "n_bars": 8,
+    "share_bars": 0.033,
+    "seconds": 19.6,
+    "share_time": 0.032,
+    "tempo_vs_piece": 1.07,
+    "rubato_cv": 0.332,
+    "notes_per_bar": 5.9,
+    "max_notes_bar": 8,
+    "register": [
+     36,
+     84
+    ],
+    "meter": "6/8"
+   },
+   {
+    "bars": "211-239",
+    "name": "Coda",
+    "role": "coda",
+    "n_bars": 29,
+    "share_bars": 0.121,
+    "seconds": 56.4,
+    "share_time": 0.092,
+    "tempo_vs_piece": 1.17,
+    "rubato_cv": 0.19,
+    "notes_per_bar": 36.6,
+    "max_notes_bar": 56,
+    "register": [
+     24,
+     92
+    ],
+    "meter": "6/8"
+   }
+  ],
+  "golden_section_bar": 149,
+  "golden_section_bar_by_time": 135,
+  "climax_bar": 70,
+  "intensity_peaks": [
+   70,
+   225,
+   196
+  ],
+  "climax_position_bars": 0.289,
+  "climax_position_time": 0.351,
+  "meter_changes": [
+   [
+    0,
+    "6/8"
+   ]
+  ],
+  "key_signature_changes": [
+   [
+    0,
+    "*k[b-e-a-d-]"
+   ]
+  ],
+  "tempo_words": [
+   {
+    "bar": 0,
+    "text": "Andante con moto.",
+    "type": "meno_mosso",
+    "section": null,
+    "position": null
+   },
+   {
+    "bar": 6,
+    "text": "ritenuto.",
+    "type": "ritenuto",
+    "section": "Introduction",
+    "position": "end"
+   },
+   {
+    "bar": 56,
+    "text": "ten.",
+    "type": "tenuto",
+    "section": "Episode",
+    "position": "end"
+   },
+   {
+    "bar": 70,
+    "text": "ritenuto.",
+    "type": "ritenuto",
+    "section": "T1 variation 1",
+    "position": "end"
+   },
+   {
+    "bar": 74,
+    "text": "accel.",
+    "type": "accelerando",
+    "section": "Transition",
+    "position": "start"
+   },
+   {
+    "bar": 78,
+    "text": "rite-nuto",
+    "type": "ritenuto",
+    "section": "Transition",
+    "position": "middle"
+   },
+   {
+    "bar": 80,
+    "text": "in tempo.",
+    "type": "a_tempo",
+    "section": "Transition",
+    "position": "end"
+   },
+   {
+    "bar": 97,
+    "text": "ritardando.",
+    "type": "rallentando",
+    "section": "T2",
+    "position": "end"
+   },
+   {
+    "bar": 99,
+    "text": "a tempo.",
+    "type": "a_tempo",
+    "section": "T2",
+    "position": "end"
+   },
+   {
+    "bar": 107,
+    "text": "ritenuto.",
+    "type": "ritenuto",
+    "section": "Development",
+    "position": "middle"
+   },
+   {
+    "bar": 112,
+    "text": "ten.",
+    "type": "tenuto",
+    "section": "Development",
+    "position": "middle"
+   },
+   {
+    "bar": 114,
+    "text": "ten.",
+    "type": "tenuto",
+    "section": "Development",
+    "position": "middle"
+   },
+   {
+    "bar": 125,
+    "text": "ten.",
+    "type": "tenuto",
+    "section": "Development",
+    "position": "end"
+   },
+   {
+    "bar": 134,
+    "text": "rallent.",
+    "type": "rallentando",
+    "section": "Introduction motif and cadenza",
+    "position": "end"
+   },
+   {
+    "bar": 135,
+    "text": "a tempo.",
+    "type": "a_tempo",
+    "section": "T1 reprise",
+    "position": "start"
+   },
+   {
+    "bar": 163,
+    "text": "accel.",
+    "type": "accelerando",
+    "section": "T1 variation 2",
+    "position": "end"
+   },
+   {
+    "bar": 169,
+    "text": "in tempo.",
+    "type": "a_tempo",
+    "section": "T2 apotheosis",
+    "position": "start"
+   },
+   {
+    "bar": 198,
+    "text": "stretto",
+    "type": "stretto",
+    "section": "Build-up",
+    "position": "end"
+   },
+   {
+    "bar": 227,
+    "text": "accel. sin al Fine.",
+    "type": "accelerando",
+    "section": "Coda",
+    "position": "middle"
+   }
+  ],
+  "fermatas": [
+   7,
+   134,
+   202,
+   239
+  ],
+  "irregular_tuplets": [
+   {
+    "bar": 152,
+    "hand": "rh",
+    "group": "8 in the time of 12"
+   },
+   {
+    "bar": 153,
+    "hand": "rh",
+    "group": "8 in the time of 12"
+   },
+   {
+    "bar": 153,
+    "hand": "rh",
+    "group": "7 in the time of 4"
+   },
+   {
+    "bar": 154,
+    "hand": "rh",
+    "group": "10 in the time of 6"
+   },
+   {
+    "bar": 155,
+    "hand": "rh",
+    "group": "10 in the time of 6"
+   }
+  ],
+  "grace_runs": [
+   {
+    "bar": 134,
+    "grace_notes": 72
+   }
+  ],
+  "long_bars": [],
+  "metric": {
+   "hemiola_bars": [],
+   "syncopated_bars": [
+    9,
+    19,
+    28,
+    175
+   ],
+   "offbeat_lh_bars": [
+    78,
+    119
+   ],
+   "per_section": [
+    {
+     "section": "Introduction",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1",
+     "syncopated_share": 0.1,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Episode",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1 variation 1",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Transition",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.08,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T2",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Development",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.03,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Introduction motif and cadenza",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1 reprise",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T1 variation 2",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "T2 apotheosis",
+     "syncopated_share": 0.04,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Build-up",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Pause before the coda",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    },
+    {
+     "section": "Coda",
+     "syncopated_share": 0.0,
+     "offbeat_lh_share": 0.0,
+     "hemiola_bars": []
+    }
+   ]
+  },
+  "cross_rhythms": [
+   {
+    "bar": 152,
+    "hand": "rh",
+    "ratio": "8:12"
+   },
+   {
+    "bar": 153,
+    "hand": "rh",
+    "ratio": "7:4"
+   },
+   {
+    "bar": 153,
+    "hand": "rh",
+    "ratio": "8:12"
+   },
+   {
+    "bar": 154,
+    "hand": "rh",
+    "ratio": "6:4"
+   },
+   {
+    "bar": 154,
+    "hand": "rh",
+    "ratio": "10:6"
+   },
+   {
+    "bar": 155,
+    "hand": "rh",
+    "ratio": "10:6"
+   },
+   {
+    "bar": 157,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 158,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 159,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 160,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 161,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 162,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 163,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 166,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 167,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 169,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 170,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 171,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 172,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 173,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 174,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 175,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 176,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 177,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 178,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 179,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 180,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 181,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 182,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 183,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 184,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 185,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 186,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 187,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 188,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 189,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 219,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 220,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 221,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 222,
+    "hand": "lh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 223,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 228,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 229,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 230,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 231,
+    "hand": "rh",
+    "ratio": "3:2"
+   },
+   {
+    "bar": 232,
+    "hand": "rh",
+    "ratio": "3:2"
+   }
+  ],
+  "dynamics": [
+   [
+    1,
+    "pp"
+   ],
+   [
+    13,
+    "p"
+   ],
+   [
+    27,
+    "mf"
+   ],
+   [
+    31,
+    "mp"
+   ],
+   [
+    33,
+    "p"
+   ],
+   [
+    38,
+    "pp"
+   ],
+   [
+    42,
+    "pp"
+   ],
+   [
+    53,
+    "p"
+   ],
+   [
+    62,
+    "f"
+   ],
+   [
+    66,
+    "f"
+   ],
+   [
+    70,
+    "fff"
+   ],
+   [
+    71,
+    "ff"
+   ],
+   [
+    80,
+    "p"
+   ],
+   [
+    117,
+    "f"
+   ],
+   [
+    125,
+    "f"
+   ],
+   [
+    128,
+    "pp"
+   ],
+   [
+    134,
+    "pp"
+   ],
+   [
+    135,
+    "p"
+   ],
+   [
+    152,
+    "p"
+   ],
+   [
+    169,
+    "p"
+   ],
+   [
+    177,
+    "f"
+   ],
+   [
+    195,
+    "ff"
+   ],
+   [
+    198,
+    "f"
+   ],
+   [
+    201,
+    "fff"
+   ],
+   [
+    202,
+    "fff"
+   ],
+   [
+    203,
+    "pp"
+   ],
+   [
+    211,
+    "f"
+   ],
+   [
+    220,
+    "f"
+   ],
+   [
+    223,
+    "ff"
+   ],
+   [
+    227,
+    "p"
+   ],
+   [
+    231,
+    "ff"
+   ],
+   [
+    233,
+    "ff"
+   ],
+   [
+    237,
+    "fff"
+   ]
+  ],
+  "dynamic_range": [
+   "pp",
+   "fff"
+  ],
+  "loudest_bars": [
+   70,
+   201,
+   202,
+   237
+  ],
+  "slowest_bars": [
+   {
+    "bar": 202,
+    "ratio": 3.39,
+    "section": "Build-up",
+    "bars_to_section_end": 0,
+    "marks": [
+     "fermata"
+    ]
+   },
+   {
+    "bar": 128,
+    "ratio": 2.06,
+    "section": "Development",
+    "bars_to_section_end": 0,
+    "marks": []
+   },
+   {
+    "bar": 99,
+    "ratio": 1.98,
+    "section": "T2",
+    "bars_to_section_end": 0,
+    "marks": [
+     "a tempo."
+    ]
+   },
+   {
+    "bar": 56,
+    "ratio": 1.87,
+    "section": "Episode",
+    "bars_to_section_end": 1,
+    "marks": [
+     "ten."
+    ]
+   },
+   {
+    "bar": 7,
+    "ratio": 1.83,
+    "section": "Introduction",
+    "bars_to_section_end": 0,
+    "marks": [
+     "ritenuto.",
+     "fermata"
+    ]
+   },
+   {
+    "bar": 8,
+    "ratio": 1.73,
+    "section": "T1",
+    "bars_to_section_end": 28,
+    "marks": []
+   },
+   {
+    "bar": 83,
+    "ratio": 1.68,
+    "section": "Transition",
+    "bars_to_section_end": 0,
+    "marks": []
+   },
+   {
+    "bar": 80,
+    "ratio": 1.66,
+    "section": "Transition",
+    "bars_to_section_end": 3,
+    "marks": [
+     "in tempo."
+    ]
+   },
+   {
+    "bar": 206,
+    "ratio": 1.61,
+    "section": "Pause before the coda",
+    "bars_to_section_end": 4,
+    "marks": []
+   },
+   {
+    "bar": 81,
+    "ratio": 1.48,
+    "section": "Transition",
+    "bars_to_section_end": 2,
+    "marks": [
+     "in tempo."
+    ]
+   },
+   {
+    "bar": 57,
+    "ratio": 1.47,
+    "section": "Episode",
+    "bars_to_section_end": 0,
+    "marks": [
+     "ten."
+    ]
+   },
+   {
+    "bar": 84,
+    "ratio": 1.44,
+    "section": "T2",
+    "bars_to_section_end": 15,
+    "marks": []
+   },
+   {
+    "bar": 37,
+    "ratio": 1.38,
+    "section": "Episode",
+    "bars_to_section_end": 20,
+    "marks": []
+   },
+   {
+    "bar": 71,
+    "ratio": 1.36,
+    "section": "T1 variation 1",
+    "bars_to_section_end": 0,
+    "marks": [
+     "ritenuto."
+    ]
+   },
+   {
+    "bar": 72,
+    "ratio": 1.35,
+    "section": "Transition",
+    "bars_to_section_end": 11,
+    "marks": []
+   }
+  ],
+  "performed_bar_ratio": {
+   "1": 0.98,
+   "2": 0.95,
+   "3": 1.0,
+   "4": 0.99,
+   "5": 1.0,
+   "6": 1.07,
+   "7": 1.83,
+   "8": 1.73,
+   "9": 0.97,
+   "10": 0.99,
+   "11": 1.01,
+   "12": 1.03,
+   "13": 0.99,
+   "14": 0.93,
+   "15": 0.98,
+   "16": 1.08,
+   "17": 1.03,
+   "18": 1.04,
+   "19": 0.9,
+   "20": 1.03,
+   "21": 1.1,
+   "22": 1.24,
+   "23": 1.03,
+   "24": 0.92,
+   "25": 0.88,
+   "26": 0.95,
+   "27": 1.03,
+   "28": 0.88,
+   "29": 0.92,
+   "30": 1.0,
+   "31": 1.05,
+   "32": 1.02,
+   "33": 0.96,
+   "34": 0.95,
+   "35": 1.0,
+   "36": 1.14,
+   "37": 1.38,
+   "38": 1.22,
+   "39": 0.93,
+   "40": 0.95,
+   "41": 1.09,
+   "42": 1.12,
+   "43": 0.91,
+   "44": 0.94,
+   "45": 1.07,
+   "46": 1.1,
+   "47": 1.06,
+   "48": 0.91,
+   "49": 1.0,
+   "50": 0.98,
+   "51": 0.95,
+   "52": 0.97,
+   "53": 0.89,
+   "54": 0.88,
+   "55": 1.28,
+   "56": 1.87,
+   "57": 1.47,
+   "58": 1.29,
+   "59": 0.98,
+   "60": 1.06,
+   "61": 1.06,
+   "62": 1.02,
+   "63": 0.93,
+   "64": 0.98,
+   "65": 1.06,
+   "66": 0.98,
+   "67": 0.97,
+   "68": 0.94,
+   "69": 0.95,
+   "70": 1.09,
+   "71": 1.36,
+   "72": 1.35,
+   "73": 0.99,
+   "74": 0.87,
+   "75": 0.77,
+   "76": 0.72,
+   "77": 0.65,
+   "78": 0.75,
+   "79": 1.01,
+   "80": 1.66,
+   "81": 1.48,
+   "82": 1.35,
+   "83": 1.68,
+   "84": 1.44,
+   "85": 0.92,
+   "86": 0.99,
+   "87": 1.03,
+   "88": 0.95,
+   "89": 0.94,
+   "90": 0.97,
+   "91": 0.96,
+   "92": 1.09,
+   "93": 0.8,
+   "94": 0.92,
+   "95": 1.01,
+   "96": 1.01,
+   "97": 1.21,
+   "98": 1.17,
+   "99": 1.98,
+   "100": 0.94,
+   "101": 1.0,
+   "102": 0.79,
+   "103": 1.06,
+   "104": 0.77,
+   "105": 0.87,
+   "106": 0.79,
+   "107": 1.12,
+   "108": 1.02,
+   "109": 1.04,
+   "110": 0.99,
+   "111": 1.06,
+   "112": 0.85,
+   "113": 0.86,
+   "114": 0.8,
+   "115": 0.7,
+   "116": 0.86,
+   "117": 0.74,
+   "118": 0.63,
+   "119": 0.85,
+   "120": 1.13,
+   "121": 1.1,
+   "122": 1.03,
+   "123": 1.01,
+   "124": 1.08,
+   "125": 1.06,
+   "126": 1.1,
+   "127": 1.14,
+   "128": 2.06,
+   "129": 1.0,
+   "130": 0.98,
+   "131": 0.89,
+   "132": 1.06,
+   "133": 1.0,
+   "134": 1.3,
+   "135": 0.94,
+   "136": 0.97,
+   "137": 0.95,
+   "138": 1.01,
+   "139": 0.81,
+   "140": 0.97,
+   "141": 1.0,
+   "142": 0.85,
+   "143": 0.88,
+   "144": 1.08,
+   "145": 1.17,
+   "146": 1.02,
+   "147": 1.12,
+   "148": 0.99,
+   "149": 1.05,
+   "150": 1.12,
+   "151": 1.24,
+   "152": 1.29,
+   "153": 1.09,
+   "154": 1.02,
+   "155": 1.11,
+   "156": 1.22,
+   "157": 1.01,
+   "158": 0.96,
+   "159": 0.99,
+   "160": 1.01,
+   "161": 1.01,
+   "162": 0.79,
+   "163": 0.79,
+   "164": 0.67,
+   "165": 0.68,
+   "166": 0.78,
+   "167": 0.79,
+   "168": 0.96,
+   "169": 1.23,
+   "170": 0.97,
+   "171": 1.02,
+   "172": 1.12,
+   "173": 1.11,
+   "174": 1.3,
+   "175": 1.12,
+   "176": 1.07,
+   "177": 1.05,
+   "178": 0.92,
+   "179": 1.0,
+   "180": 1.15,
+   "181": 0.98,
+   "182": 0.95,
+   "183": 0.84,
+   "184": 1.02,
+   "185": 1.08,
+   "186": 1.04,
+   "187": 0.93,
+   "188": 0.83,
+   "189": 0.81,
+   "190": 1.31,
+   "191": 0.93,
+   "192": 0.82,
+   "193": 0.81,
+   "194": 0.92,
+   "195": 1.03,
+   "196": 1.06,
+   "197": 0.97,
+   "198": 1.04,
+   "199": 0.68,
+   "200": 0.79,
+   "201": 0.94,
+   "202": 3.39,
+   "203": 1.34,
+   "204": 1.32,
+   "205": 1.25,
+   "206": 1.61,
+   "207": 0.75,
+   "208": 0.75,
+   "209": 0.75,
+   "210": 0.75,
+   "211": 1.17,
+   "212": 1.21,
+   "213": 1.03,
+   "214": 1.17,
+   "215": 1.12,
+   "216": 1.06,
+   "217": 1.09,
+   "218": 1.0,
+   "219": 1.0,
+   "220": 1.05,
+   "221": 0.97,
+   "222": 1.08,
+   "223": 1.02,
+   "224": 1.24,
+   "225": 1.0,
+   "226": 1.34,
+   "227": 0.98,
+   "228": 0.77,
+   "229": 0.78,
+   "230": 0.73,
+   "231": 0.76,
+   "232": 0.73,
+   "233": 0.84,
+   "234": 0.68,
+   "235": 0.68,
+   "236": 0.74,
+   "237": 0.66,
+   "238": 0.83
+  },
+  "section_end_slowdown": [
+   1.46,
+   1.07,
+   1.7,
+   1.25,
+   1.62,
+   1.61,
+   1.61,
+   1.16,
+   1.2,
+   0.78,
+   0.85,
+   2.16,
+   0.58
+  ],
+  "first_root_tonic_bar": 8,
+  "deceptive_bars": [
+   58,
+   76
+  ],
+  "unresolved_v7_bars": [
+   127
+  ],
+  "chromatic_bass_runs": [],
+  "joins": [
+   {
+    "at_bar": 8,
+    "from": "Introduction",
+    "to": "T1",
+    "end_chord": "I",
+    "key_before": "C major",
+    "key_after": "Ab major",
+    "start_chord": "iv",
+    "marks": [
+     "ritenuto.",
+     "fermata"
+    ],
+    "notes_last_bar": 21,
+    "notes_first_bar": 13
+   },
+   {
+    "at_bar": 37,
+    "from": "T1",
+    "to": "Episode",
+    "end_chord": "i",
+    "key_before": "Bb minor",
+    "key_after": "F# major",
+    "start_chord": "IM2",
+    "marks": [],
+    "notes_last_bar": 19,
+    "notes_first_bar": 16
+   },
+   {
+    "at_bar": 58,
+    "from": "Episode",
+    "to": "T1 variation 1",
+    "end_chord": "V7",
+    "key_before": "F minor",
+    "key_after": "Ab major",
+    "start_chord": "vi",
+    "marks": [
+     "ten."
+    ],
+    "notes_last_bar": 16,
+    "notes_first_bar": 32
+   },
+   {
+    "at_bar": 72,
+    "from": "T1 variation 1",
+    "to": "Transition",
+    "end_chord": "bIIM65",
+    "key_before": "Bb minor",
+    "key_after": "Bb minor",
+    "start_chord": "vii2",
+    "marks": [
+     "ritenuto."
+    ],
+    "notes_last_bar": 30,
+    "notes_first_bar": 34
+   },
+   {
+    "at_bar": 84,
+    "from": "Transition",
+    "to": "T2",
+    "end_chord": "I64",
+    "key_before": "Bb major",
+    "key_after": "Eb major",
+    "start_chord": "I",
+    "marks": [],
+    "notes_last_bar": 15,
+    "notes_first_bar": 18
+   },
+   {
+    "at_bar": 100,
+    "from": "T2",
+    "to": "Development",
+    "end_chord": "V",
+    "key_before": "Eb major",
+    "key_after": "G minor",
+    "start_chord": "V65",
+    "marks": [
+     "ritardando.",
+     "a tempo."
+    ],
+    "notes_last_bar": 14,
+    "notes_first_bar": 22
+   },
+   {
+    "at_bar": 129,
+    "from": "Development",
+    "to": "Introduction motif and cadenza",
+    "end_chord": "III",
+    "key_before": "C# minor",
+    "key_after": "A major",
+    "start_chord": "Ger6",
+    "marks": [],
+    "notes_last_bar": 26,
+    "notes_first_bar": 40
+   },
+   {
+    "at_bar": 135,
+    "from": "Introduction motif and cadenza",
+    "to": "T1 reprise",
+    "end_chord": "I",
+    "key_before": "A major",
+    "key_after": "Bb minor",
+    "start_chord": "bIIM2",
+    "marks": [
+     "rallent.",
+     "a tempo.",
+     "fermata"
+    ],
+    "notes_last_bar": 18,
+    "notes_first_bar": 9
+   },
+   {
+    "at_bar": 152,
+    "from": "T1 reprise",
+    "to": "T1 variation 2",
+    "end_chord": "II7",
+    "key_before": "Bb minor",
+    "key_after": "Ab major",
+    "start_chord": "vi",
+    "marks": [],
+    "notes_last_bar": 16,
+    "notes_first_bar": 22
+   },
+   {
+    "at_bar": 168,
+    "from": "T1 variation 2",
+    "to": "T2 apotheosis",
+    "end_chord": "V7",
+    "key_before": "Bb minor",
+    "key_after": "C# major",
+    "start_chord": null,
+    "marks": [],
+    "notes_last_bar": 20,
+    "notes_first_bar": 18
+   },
+   {
+    "at_bar": 195,
+    "from": "T2 apotheosis",
+    "to": "Build-up",
+    "end_chord": "i%7",
+    "key_before": "C# major",
+    "key_after": "F minor",
+    "start_chord": "i64",
+    "marks": [],
+    "notes_last_bar": 35,
+    "notes_first_bar": 34
+   },
+   {
+    "at_bar": 203,
+    "from": "Build-up",
+    "to": "Pause before the coda",
+    "end_chord": "I",
+    "key_before": "C major",
+    "key_after": "C major",
+    "start_chord": "I",
+    "marks": [
+     "fermata"
+    ],
+    "notes_last_bar": 19,
+    "notes_first_bar": 6
+   },
+   {
+    "at_bar": 211,
+    "from": "Pause before the coda",
+    "to": "Coda",
+    "end_chord": "I",
+    "key_before": "C major",
+    "key_after": "F minor",
+    "start_chord": "VIM65",
+    "marks": [],
+    "notes_last_bar": 5,
+    "notes_first_bar": 39
+   }
+  ],
+  "phrase_lengths": {
+   "1": 1,
+   "2": 1,
+   "4": 1,
+   "6": 2,
+   "7": 1,
+   "11": 2,
+   "14": 3,
+   "15": 1
+  },
+  "phrase_regular_share": 0.17,
+  "irregular_phrases": [
+   {
+    "section": "Introduction",
+    "from_bar": 1,
+    "to_bar": 7,
+    "bars": 7
+   },
+   {
+    "section": "T1",
+    "from_bar": 8,
+    "to_bar": 22,
+    "bars": 15
+   },
+   {
+    "section": "T1",
+    "from_bar": 23,
+    "to_bar": 36,
+    "bars": 14
+   },
+   {
+    "section": "T1 variation 1",
+    "from_bar": 58,
+    "to_bar": 71,
+    "bars": 14
+   },
+   {
+    "section": "T2",
+    "from_bar": 84,
+    "to_bar": 97,
+    "bars": 14
+   },
+   {
+    "section": "Introduction motif and cadenza",
+    "from_bar": 129,
+    "to_bar": 134,
+    "bars": 6
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 135,
+    "to_bar": 145,
+    "bars": 11
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 146,
+    "to_bar": 151,
+    "bars": 6
+   },
+   {
+    "section": "T1 variation 2",
+    "from_bar": 152,
+    "to_bar": 152,
+    "bars": 1
+   },
+   {
+    "section": "T1 variation 2",
+    "from_bar": 157,
+    "to_bar": 167,
+    "bars": 11
+   }
+  ],
+  "phrases": [
+   {
+    "section": "Introduction",
+    "from_bar": 1,
+    "to_bar": 7,
+    "bars": 7
+   },
+   {
+    "section": "T1",
+    "from_bar": 8,
+    "to_bar": 22,
+    "bars": 15
+   },
+   {
+    "section": "T1",
+    "from_bar": 23,
+    "to_bar": 36,
+    "bars": 14
+   },
+   {
+    "section": "T1 variation 1",
+    "from_bar": 58,
+    "to_bar": 71,
+    "bars": 14
+   },
+   {
+    "section": "T2",
+    "from_bar": 84,
+    "to_bar": 97,
+    "bars": 14
+   },
+   {
+    "section": "T2",
+    "from_bar": 98,
+    "to_bar": 99,
+    "bars": 2
+   },
+   {
+    "section": "Introduction motif and cadenza",
+    "from_bar": 129,
+    "to_bar": 134,
+    "bars": 6
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 135,
+    "to_bar": 145,
+    "bars": 11
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 146,
+    "to_bar": 151,
+    "bars": 6
+   },
+   {
+    "section": "T1 variation 2",
+    "from_bar": 152,
+    "to_bar": 152,
+    "bars": 1
+   },
+   {
+    "section": "T1 variation 2",
+    "from_bar": 153,
+    "to_bar": 156,
+    "bars": 4
+   },
+   {
+    "section": "T1 variation 2",
+    "from_bar": 157,
+    "to_bar": 167,
+    "bars": 11
+   }
+  ],
+  "top_line_phrases": [
+   {
+    "section": "T1",
+    "from_bar": 8,
+    "to_bar": 12,
+    "bars": 5
+   },
+   {
+    "section": "T1",
+    "from_bar": 13,
+    "to_bar": 16,
+    "bars": 4
+   },
+   {
+    "section": "T1",
+    "from_bar": 17,
+    "to_bar": 22,
+    "bars": 6
+   },
+   {
+    "section": "T1",
+    "from_bar": 23,
+    "to_bar": 26,
+    "bars": 4
+   },
+   {
+    "section": "T1",
+    "from_bar": 27,
+    "to_bar": 36,
+    "bars": 10
+   },
+   {
+    "section": "T2",
+    "from_bar": 84,
+    "to_bar": 84,
+    "bars": 1
+   },
+   {
+    "section": "T2",
+    "from_bar": 85,
+    "to_bar": 87,
+    "bars": 3
+   },
+   {
+    "section": "T2",
+    "from_bar": 88,
+    "to_bar": 95,
+    "bars": 8
+   },
+   {
+    "section": "T2",
+    "from_bar": 96,
+    "to_bar": 97,
+    "bars": 2
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 135,
+    "to_bar": 138,
+    "bars": 4
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 139,
+    "to_bar": 145,
+    "bars": 7
+   },
+   {
+    "section": "T1 reprise",
+    "from_bar": 146,
+    "to_bar": 151,
+    "bars": 6
+   },
+   {
+    "section": "T1 variation 2",
+    "from_bar": 152,
+    "to_bar": 155,
+    "bars": 4
+   }
+  ]
+ }
+}
