@@ -1,6 +1,6 @@
 # ABC for two-staff piano music
 
-This file gives the ABC rules that this skill uses. The tools are abc2midi (MIDI), abc2xml (MusicXML) and abcjs (the site).
+This file gives the ABC rules that this skill uses. The tools are the performance renderer `scripts/perform/perform.py` (MIDI), abc2midi (validation and fallback MIDI), abc2xml (MusicXML) and abcjs (the site).
 For the full standard, see the ABC 2.1 standard (https://abcnotation.com/wiki/abc:standard:v2.1).
 
 ## Header
@@ -85,7 +85,7 @@ Use `[K:A]` for a new key signature and `[Q:1/2=104]` for a new tempo.
 | `!mordent!` | mordent |
 | `!arpeggio!` | rolled chord |
 | `!fermata!` | fermata (abc2midi makes the note longer) |
-| `!ped!` `!ped-up!` | pedal down and up (abc2xml and abc2midi only; abcjs ignores them) |
+| `!ped!` `!ped-up!` | pedal down and up (the renderer, abc2xml and abc2midi use them; abcjs ignores them) |
 | `"^dolce"` | text above the staff |
 | `"_rit."` | text below the staff |
 
@@ -98,7 +98,8 @@ Keep this to a minimum. A simple two-voice file is easier to validate.
 ## Conversion
 
 ```sh
-abc2midi piece.abc -o piece.mid                      # MIDI
+python3 scripts/perform/perform.py piece.abc          # expressive MIDI (piece.mid)
+abc2midi piece.abc -o piece.mid                      # plain MIDI (fallback)
 python tools/abc2xml.py piece.abc -o out/            # MusicXML (out/piece.xml)
 python skills/chopin-composer/scripts/check_abc.py piece.abc --midi piece.mid --xml piece.musicxml
 ```

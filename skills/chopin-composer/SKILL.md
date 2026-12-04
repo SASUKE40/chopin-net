@@ -19,8 +19,9 @@ Each number is a median or a rate per 100 bars, unless the text gives a differen
 | `references/annotated-excerpts.md` | Short Chopin excerpts in ABC, with notes |
 | `references/abc-piano.md` | ABC rules for two-staff piano music, and a list of decorations |
 | `references/existing-skills.md` | Other music-composition skills and tools, and the parts that this skill uses |
-| `scripts/check_abc.py` | Validator and renderer |
-| `scripts/add_pedal.py` | Adds sustain-pedal changes (CC64) to the MIDI file |
+| `scripts/check_abc.py` | Validator; it also writes MusicXML (and MIDI with abc2midi, for the fallback) |
+| `scripts/add_pedal.py` | Fallback: adds sustain-pedal changes (CC64) to an abc2midi MIDI file |
+| `scripts/perform/perform.py` (repository root) | Performance renderer: writes an expressive MIDI file from the ABC |
 | `examples/` | Example pieces (`.abc` and `.mid` with the same base name) |
 
 ## Procedure
@@ -61,27 +62,40 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
    In nocturnes and ballades, add fioriture: tuplets of 5 or more notes, for example `(7:4:7`.
    Add a hairpin about every 5 bars and a dynamic mark about every 17 bars.
    Pedal marks are frequent in the corpus (54 in 100 bars; nocturnes 115).
-   abcjs (the site renderer) does not show `!ped!` and `!ped-up!`. Thus, for pieces on the site, write "Ped." as text (`"_Ped."`) or leave the pedal to the player.
+   The performance renderer adds the pedal at each change of harmony. Thus, you do not have to write pedal marks.
+   If you write `!ped!` and `!ped-up!`, the renderer uses them. abcjs (the site renderer) does not show these marks.
 8. **Write the ABC.**
    Use the rules in `references/abc-piano.md`: `V:1` treble, `V:2` bass, `%%score { 1 | 2 }`, `L:1/8`.
    Write the same number of bars in each voice. Put inline field changes (`[M:]`, `[K:]`, `[Q:]`) in both voices.
 9. **Validate and render.**
-   Run this command:
+   Validate the ABC and write the MusicXML file:
 
    ```sh
-   python skills/chopin-composer/scripts/check_abc.py piece.abc --midi piece.mid --xml piece.musicxml
+   python skills/chopin-composer/scripts/check_abc.py piece.abc --xml piece.musicxml
    ```
 
    If the script shows `ERROR`, correct the ABC and run the script again.
    The script needs `music21`, `abc2midi` (package `abcmidi`), and `abc2xml.py` (run `scripts/fetch_tools.sh`, or set `ABC2XML`).
    abc2midi gives a bar-length warning for a bar with a fermata. This warning is satisfactory, because abc2midi makes the fermata note longer.
-   Then add the sustain pedal to the MIDI file (one change for each half bar; use `--every bar` for 3/4 dances):
+
+   When the validator shows `OK`, write the MIDI file with the performance renderer:
 
    ```sh
+   python3 scripts/perform/perform.py piece.abc
+   ```
+
+   The renderer writes `piece.mid` (the same base name). It adds rubato, phrase dynamics, voicing, ornaments and pedal (see `scripts/perform/README.md`).
+   It reads the genre from the `R:` line. Thus, always write an `R:` line (for example, `R:Mazurka` or `R:Ballade`).
+   Run the renderer again after each change to the ABC file.
+
+   If `scripts/perform/` is not available, use the fallback. Write the MIDI file with abc2midi, then add the sustain pedal:
+
+   ```sh
+   python skills/chopin-composer/scripts/check_abc.py piece.abc --midi piece.mid
    python skills/chopin-composer/scripts/add_pedal.py piece.abc piece.mid
    ```
 
-   Use `--skip` with a list of bar numbers for bars that must be dry (for example, a fast chromatic run).
+   For 3/4 dances, add `--every bar` to `add_pedal.py`. Use `--skip` with a list of bar numbers for bars that must be dry (for example, a fast chromatic run).
 10. **Do the self-check.** Read the list below. Correct each item that fails.
 
 ## Self-check
@@ -97,13 +111,14 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
 - [ ] The melody is not doubled in parallel octaves or fifths with the bass, except in unison passages for effect.
 - [ ] The right hand has ornaments, and the reprise has more ornaments than the first statement.
 - [ ] Dynamics and hairpins show the shape of each phrase. The climax of the piece has the loudest dynamic.
+- [ ] The `.mid` file comes from `scripts/perform/perform.py` and is newer than the `.abc` file.
 - [ ] The `.abc` and `.mid` files have the same base name and are in a folder that the site scans (`pieces/`, `examples/`, `skills/*/examples/`, `skills/*/pieces/`).
 
 ## Examples
 
-- `examples/chopin-composer-mazurka-in-a-minor.abc`: a 32-bar mazurka in A minor (A B A'), about 47 seconds.
+- `examples/chopin-composer-mazurka-in-a-minor.abc`: a 32-bar mazurka in A minor (A B A'), about 50 seconds.
   It has a dotted figure on beat 1, agogic and accent marks on beats 2 and 3, a V7/iv, an N6 cadence, and a B section in F major with a Lydian B natural over a drone fifth.
-- `examples/chopin-composer-ballade-in-d-minor.abc`: an 89-bar condensed ballade in D minor, about 3 minutes.
+- `examples/chopin-composer-ballade-in-d-minor.abc`: an 89-bar condensed ballade in D minor, about 3 minutes 20 seconds.
   It has a Largo introduction in 4/4, T1 in 6/8, T2 in F major (III), a development over a dominant pedal, a T2 apotheosis in A major, a varied reprise, and a Presto con fuoco coda in 2/2.
 
 ## Limits

@@ -82,3 +82,11 @@ It selects one primary encoding for each work. Score formats come first. Then th
 - The key tracker uses windows of 6 bars. It finds too many modulations (r = 0.17 with DCML).
 - The augmented-sixth count is too low by a factor of about 2.5.
 - The global key is correct for 145 of 172 works with a key in the metadata (84%).
+
+## Example MIDI files
+
+The MIDI files in `skills/chopin-composer/examples/` come from the performance renderer. To make them again, run this command:
+
+```sh
+python3 scripts/perform/perform.py skills/chopin-composer/examples/chopin-composer-ballade-in-d-minor.abc
+```
