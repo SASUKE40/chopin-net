@@ -233,6 +233,17 @@ class BasePlayer {
     if (this.pendingLayout) setTimeout(() => this.relayout());
   }
 
+  // Tempo changes can come quickly (keyboard steps or taps). Apply them one at
+  // a time, and apply only the newest value. Two changes at the same time
+  // replace the MIDI sampler during a restart.
+  setTempo(warp) {
+    this.wantedWarp = warp;
+    this.tempoQueue = (this.tempoQueue || Promise.resolve())
+      .then(() => (this.wantedWarp === warp ? this.applyTempo(warp) : undefined))
+      .catch((error) => console.error(error));
+    return this.tempoQueue;
+  }
+
   showTempo() {
     this.ui.tempoOut.value = String(Math.round((this.baseBpm * Number(this.ui.tempo.value)) / 100));
   }
@@ -387,7 +398,7 @@ class AbcPlayer extends BasePlayer {
     else this.synth.percent = f;
   }
 
-  async setTempo(warp) {
+  async applyTempo(warp) {
     if (!this.synth.isLoaded) {
       this.synth.warp = warp;
       return;
@@ -454,6 +465,27 @@ function alignScoreToMidi(events, notes) {
   });
 }
 
+// If a sample buffer is not loaded, Magenta drops the note with an error. Use
+// the loaded velocity layer that is nearest for the same pitch instead.
+function useNearestLoadedSample(instrument) {
+  const proto = Object.getPrototypeOf(instrument);
+  if (proto.nearestLoadedFallback) return;
+  const getBuffer = proto.getBuffer;
+  proto.getBuffer = function (pitch, velocity) {
+    try {
+      return getBuffer.call(this, pitch, velocity);
+    } catch (error) {
+      const layers = [...(this.velocities || [])].sort((a, b) => Math.abs(a - velocity) - Math.abs(b - velocity));
+      for (const v of layers) {
+        const name = `p${pitch}_v${v}`;
+        if (this.buffers.has(name) && this.buffers.get(name).loaded) return this.buffers.get(name);
+      }
+      return undefined;
+    }
+  };
+  proto.nearestLoadedFallback = true;
+}
+
 // Play the .mid file of the piece with the Salamander piano and the sustain
 // pedal (CC64). If the piece has an ABC score, show the score and highlight it
 // in MIDI time. If not, show a staff that is made from the MIDI.
@@ -491,6 +523,17 @@ class MidiPlayer extends BasePlayer {
     bindControls(ui, this);
   }
 
+  // Each new note sequence gets a new Magenta sampler. Its "load" event can come
+  // before all sample buffers are decoded, so wait until each buffer is loaded.
+  async samplesReady(timeoutMs = 20000) {
+    const instruments = [...(this.player.player?.soundFont?.instruments?.values() ?? [])];
+    instruments.forEach(useNearestLoadedSample);
+    const pending = () =>
+      instruments.some((inst) => [...(inst.buffers?._buffers?.values() ?? [])].some((b) => !b.loaded));
+    const end = performance.now() + timeoutMs;
+    while (pending() && performance.now() < end) await new Promise((r) => setTimeout(r, 50));
+  }
+
   nextLoad() {
     return new Promise((resolve) => this.player.addEventListener("load", resolve, { once: true }));
   }
@@ -504,6 +547,7 @@ class MidiPlayer extends BasePlayer {
     const reloaded = this.nextLoad();
     this.player.noteSequence = sustained;
     await reloaded;
+    await this.samplesReady();
     if (this.score) {
       this.timeline = alignScoreToMidi(this.score.noteEvents(), sustained.notes);
     } else {
@@ -555,6 +599,7 @@ class MidiPlayer extends BasePlayer {
     this.mark("loading", true);
     try {
       await this.ready;
+      await this.samplesReady();
     } finally {
       this.mark("loading", false);
     }
@@ -577,8 +622,9 @@ class MidiPlayer extends BasePlayer {
     this.litIndex = -1;
   }
 
-  async setTempo(warp) {
+  async applyTempo(warp) {
     await this.ready;
+    if (warp === this.warp) return;
     const scale = 100 / warp;
     const pos = this.fraction();
     const wasPlaying = this.player.playing;
@@ -595,7 +641,7 @@ class MidiPlayer extends BasePlayer {
     }
     ns.totalTime *= scale;
     this.warp = warp;
-    this.ready = this.nextLoad();
+    this.ready = this.nextLoad().then(() => this.samplesReady());
     this.player.noteSequence = ns;
     await this.ready;
     if (this.visualizer) this.visualizer.noteSequence = ns;
@@ -603,6 +649,7 @@ class MidiPlayer extends BasePlayer {
     if (wasPlaying) {
       // After the old player stops, Tone.Transport stays "started" for a short time.
       await new Promise((r) => setTimeout(r, 250));
+      await this.samplesReady();
       this.player.start();
     }
   }
