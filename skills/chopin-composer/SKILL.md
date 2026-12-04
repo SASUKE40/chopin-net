@@ -20,6 +20,7 @@ Each number is a median or a rate per 100 bars, unless the text gives a differen
 | `references/abc-piano.md` | ABC rules for two-staff piano music, and a list of decorations |
 | `references/existing-skills.md` | Other music-composition skills and tools, and the parts that this skill uses |
 | `scripts/check_abc.py` | Validator and renderer |
+| `scripts/add_pedal.py` | Adds sustain-pedal changes (CC64) to the MIDI file |
 | `examples/` | Example pieces (`.abc` and `.mid` with the same base name) |
 
 ## Procedure
@@ -74,6 +75,13 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
    If the script shows `ERROR`, correct the ABC and run the script again.
    The script needs `music21`, `abc2midi` (package `abcmidi`), and `abc2xml.py` (run `scripts/fetch_tools.sh`, or set `ABC2XML`).
    abc2midi gives a bar-length warning for a bar with a fermata. This warning is satisfactory, because abc2midi makes the fermata note longer.
+   Then add the sustain pedal to the MIDI file (one change for each half bar; use `--every bar` for 3/4 dances):
+
+   ```sh
+   python skills/chopin-composer/scripts/add_pedal.py piece.abc piece.mid
+   ```
+
+   Use `--skip` with a list of bar numbers for bars that must be dry (for example, a fast chromatic run).
 10. **Do the self-check.** Read the list below. Correct each item that fails.
 
 ## Self-check
