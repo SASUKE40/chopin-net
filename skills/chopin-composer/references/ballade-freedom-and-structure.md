@@ -316,6 +316,8 @@ Use this recipe with the procedure in `ballades.md`. The shares are shares of al
 7. **Put one improvisatory passage before the reprise or the coda.** Use a cadenza bar, a fermata bar with grace notes, or a recitative in unison octaves.
 8. **Transform the themes.** Change at least two items at each return (key, mode, texture, register, tempo).
 9. **Make the density curve.** Use 13 to 20 notes in each bar for themes and 24 to 37 for apotheoses and the coda. Put a thin pause (about 6 notes in each bar) before a dense coda.
+   - To make an octave melody denser, add one chord note between the two octave notes, for example `[EGe]`.
+   - Keep the range in MIDI 33 to 96 (A1 to C7, `A,,,` to `c''`). The validator shows the range on its `info:` line.
 10. **Put the dynamics.** Use pp for lyrical starts, ff or fff only at the two climaxes, and a sudden p inside the coda.
 
 ## ABC freedom markers for the renderer
@@ -324,7 +326,8 @@ Use this recipe with the procedure in `ballades.md`. The shares are shares of al
 
 | Freedom | ABC | Effect in `perform.py` | Model |
 | --- | --- | --- | --- |
-| Section join | `\|\|` at the end of the section | a longer breath; the last tempo word stops here | all joins |
+| Section join | `\|\|` at the end of the section | a longer breath; the last tempo word stops here | pause, dominant and soft joins |
+| Key or meter change | `[K:E]` or `[M:9/8]` | the same breath as `\|\|` | all inline changes |
 | Slower to the join | `"^rit."`, `"^rall."`, `"^smorz."`, `"^calando"` | the tempo becomes gradually slower until the next tempo word or `\|\|` | Op. 23 bars 63-66 |
 | Short hold | `"^riten."` or `"^ten."` | slower for one bar | Op. 52 bar 56 |
 | Half effect | `"^poco rit."` | half of the rit. effect | Op. 23 bar 258 |
@@ -342,7 +345,9 @@ Obey these rules:
 
 - Write tuplets with all three numbers: `(p:q:r`. In 6/8, `(7` means 7 in the time of 3, not 7 in the time of 6.
 - Use only one digit for each tuplet number. The site renderer (abcjs 6.7.3) does not read `(11:6:11`, so the validator stops it. Divide a long run into tuplets with one digit, for example `(6:3:6` and `(5:3:5` for 11 notes in 6 eighths. `perform.py` plays adjacent fast tuplets as one fioritura.
-- Put `||` at each section join. Then the renderer stops the old tempo word and adds a breath.
+- Put `||` at each pause join, dominant join and join into a soft section. Then the renderer stops the old tempo word and adds a breath.
+- Do not put `||` at a join into a loud section. A breath stops the push. Use "stretto" or "accel." in the last 2 bars and no bar line change.
+- Know that each `[K:]` or `[M:]` change also adds a breath. For a short key area at a push join, keep the old key signature and write accidentals. Use `[K:]` for long sections.
 - Put the tempo word above the RH voice (`"^rit."`). Put the same inline field (`[Q:]`, `[M:]`) in both voices.
 - Put a fermata in both voices on the same beat. Otherwise the hands do not stay together.
 - Use "Meno mosso" with a `[Q:]` change. Without `[Q:]`, the renderer makes only a small change.
@@ -356,7 +361,8 @@ Obey these rules:
 - [ ] Each theme comes back with at least two changes (key, mode, texture, register, tempo).
 - [ ] The section joins use at least two join types (dominant, direct, pause).
 - [ ] Each join into a soft section has "rit.", "smorz." or a fermata. The next section has "a tempo" or a new `[Q:]`.
-- [ ] Each join into a loud section has no rit. It has "stretto", "accel." or a direct start.
+- [ ] Each join into a loud section has no rit. and no `||`. It has "stretto", "accel." or a direct start.
+- [ ] The range is in MIDI 33 to 96.
 - [ ] One cadenza, fermata bar or recitative comes before the reprise or the coda.
 - [ ] The piece has at least two irregular groups (5, 7 or 9 notes), and all tuplets use `(p:q:r` with one digit for each number.
 - [ ] About 80% of the bars have no freedom marks. The free bars are mostly at joins.

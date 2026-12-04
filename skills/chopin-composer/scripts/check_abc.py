@@ -165,10 +165,10 @@ def main() -> int:
     for f in "XTMLQK":
         if f not in header:
             (errors if f in "XMLK" else warns).append(f"missing header field {f}:")
-    for m in re.finditer(r"\(\d+(?::\d*){0,2}\)", text):
-        errors.append(f"tuplet opener followed by ')': {m.group(0)} (write '(7:4:7abc', not '(7:4:7)abc')")
-    body_lines = "\n".join(l for l in text.splitlines() if not re.match(r"^[A-Za-z]:|^%", l))
+    body_lines = "\n".join(re.sub(r"%.*", "", l) for l in text.splitlines() if not re.match(r"^[A-Za-z]:|^%", l))
     body_lines = re.sub(r'"[^"]*"|![^!\s]*!', "", body_lines)
+    for m in re.finditer(r"\(\d+(?::\d*){0,2}\)", body_lines):
+        errors.append(f"tuplet opener followed by ')': {m.group(0)} (write '(7:4:7abc', not '(7:4:7)abc')")
     for m in re.finditer(r"\((\d{2,})(?::\d*){0,2}", body_lines):
         errors.append(f"tuplet number with two digits: {m.group(0)} (abcjs, the site renderer, reads one digit "
                       "only and shows the notes without the tuplet; divide the run, for example "

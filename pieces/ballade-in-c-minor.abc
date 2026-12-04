@@ -1,0 +1,134 @@
+X:1
+T:Ballade in C minor
+T:(in the style of Chopin's Ballades)
+C:chopin-composer skill
+R:Ballade
+%%score { 1 | 2 }
+M:6/8
+L:1/8
+Q:3/8=50
+K:Cm
+V:1 clef=treble name="Piano"
+V:2 clef=bass
+% Plan (bar numbers, shares of 124 bars). Model: Op. 52 (introduction on V, variation reprise,
+% pause before the coda), with the Op. 23 off-beat LH in T1 and the Op. 23 stop-and-go coda.
+%   1-7     Introduction, Andante, sotto voce: bell chords on V (G), 7 bars, fermata (pause join)
+%   8-22    T1, C minor, Moderato, mezza voce: 8 + 8 bars with an elision at bar 15 (15 bars).
+%           The LH has a rest on the second main beat. The first root-position tonic is at bar 15.
+%   23-30   Transition, agitato (direct join): T1 head over the bass C-C#-D-Eb-E-F, then Bb7/D and
+%           Eb7; rit. and smorz. into T2
+%   31-44   T2, A-flat major (VI), meno mosso, dolce, wide broken chords: 8 + 6 bars (14 bars);
+%           bar 44 is a C7 arpeggio (dominant join)
+%   45-58   Development, agitato: T1 head in F minor and G minor (4 bars), fragments of 2 bars,
+%           then half-bar fragments (stretto), dim7 arpeggios over a G pedal, F#dim7, B7 (stretto)
+%   59-68   T2 apotheosis, E major, ff, con forza, octaves (first climax at bar 63, 0.51);
+%           bar 67 turns to C major and G7; bar 68 is a free 9/8 bar: rit., a run of 9, fermata
+%   69-80   T1 reprise, C minor, a tempo, p: grace notes, a run of 7, a run of 5, a trill (12 bars)
+%   81-87   T2 in C major (mode change), dolce, then cresc.
+%   88-94   Build-up: deceptive A-flat chord at bar 88, stretto, Neapolitan, German sixth, V7,
+%           fff and a fermata at bar 94 (0.76)
+%   95-98   Pause before the coda: pp chords on V, sotto voce, rit. (about 4 notes in each bar)
+%   99-124  Coda, Presto con fuoco: i-iv-V7-i, VI-N-Ger6-V, lament bass, fff at bar 115 (0.93),
+%           riten. and accel. two times, chromatic octave runs in groups of 9 and 7, final chords
+% Joins: pause (7, 68, 94), direct (22), dominant (44, 98). The reprise starts at 0.56 of the bars.
+% Freedom: tempo words, fermatas and the free bar are at joins and in the coda; the themes are strict.
+V:1
+% Introduction
+"^Andante"!p!"_sotto voce" [G=Bd]3 [G=Bd]2 [Ac] | [G=Bd]3 z2 d | [=Bdg]3 [=Bdg]2 [cea] | [=Bdg]3 z2 g |
+!<(![dg=b]3 [dg=b]2 [eac']!<)! | "^rit."!>(![dfa]3 [=Bdf]3!>)! | !fermata![=Bdg]6 ||
+% T1
+[Q:3/8=58] "^Moderato"!p!"_mezza voce" G3 c2 d | e3 d2 c | =B2 c d2 f | e3 d3 |
+G3 c2 d | !<(!e3 f2 g!<)! | a2 g f2 e | d3 c3 |
+g3 a2 g | f3 e2 d | e2 f g2 c' | =b3 g3 |
+!>(!a2 g f2 e!>)! | d2 e f2 =B | c3 z3 |
+% transition
+"^agitato"!mf! G c d e2 d | G ^c =e g2 =e | A d f a2 f | B e g b2 g |
+!f! c =e g b2 g | c f a c'2 a | "^rit."!>(! d f a b2 a | "^smorz." _d2 B G2 E!>)! ||
+% T2
+[Q:3/8=50] "^meno mosso"!pp!"_dolce" E3 A2 c | e3 _d2 c | B3 A2 G | A6 |
+c3 f2 e | _d3 c2 B | c3 B2 G | A3 z3 |
+!p! E3 A2 c | !<(!e3 a2 g!<)! | f3 e2 _d | !>(!c2 B A2 G!>)! | A6 |
+"^cresc." c =e g c'2 =e' |
+% development
+[Q:3/8=66] "^agitato"!f! [Cc]3 [Ff]2 [Gg] | [Aa]3 [Gg]2 [Ff] | [Dd]3 [Gg]2 [=A=a] | [Bb]3 [=A=a]2 [Gg] |
+[Cc]2 [Ff] [Dd]2 [Gg] | [Ee]2 [Aa] [Ff]2 [Bb] |
+[Gg] [cc'] [Gg] [Aa] [_d_d'] [Aa] | [=B=b] [dd'] [=B=b] [dd'] [ff'] [dd'] |
+"^cresc." =B/d/f/a/=b/a/ f/d/=B/d/f/a/ | d/f/a/=b/d'/=b/ a/f/d/f/a/=b/ | f/a/=b/d'/f'/d'/ =b/a/f/a/=b/d'/ |
+!ff! a/=b/d'/f'/a'/f'/ ^d'/^f'/=a'/c''/=a'/^f'/ |
+=B/^d/^f/=a/=b/^d'/ ^f'/=a'/^f'/^d'/=b/=a/ | "^stretto" =B/^d/^f/=a/=b/^d'/ ^f'/=a'/=b'/=a'/^f'/^d'/ |
+% T2 apotheosis
+[K:E][Q:3/8=66] "^con forza"!ff! [B,EB]3 [EGe]2 [GBg] | [Beb]3 [Aca]2 [GBg] | [FAf]3 [EAe]2 [DFd] | [EGBe]6 |
+[Geg]3 [cec']2 [Beb] | [Aca]3 [GBg]2 [FAf] | [GBg]3 [FAf]2 [DFd] | [EGe]3 [GBg]2 [Beb] |
+!>(![=c=e=g=c']3 [=d=f=g=b]3!>)! |
+[M:9/8][K:Cm] "^rit."!p! [=Bdfg]3 (9:6:9g'/f'/d'/=b/g/f/d/=B/G/ !fermata![=B,DFG]3 ||
+% T1 reprise
+[M:6/8][Q:3/8=56] "^a tempo"!p! {F}G3 c2 d | e2 (7:6:7f/e/d/c/=B/c/e/ d | =B2 c d2 f | e3 !trill!d3 |
+G3 c2 d | !<(!e3 f2 g!<)! | a2 (5:4:5b/a/g/f/g/ f e | d3 c3 |
+g3 {a}g2 f | e2 f g2 c' | !<(!=b2 c' d'2 f'!<)! | e'3 d'3 ||
+% T2 in C major
+[K:C][Q:3/8=52] "^dolce"!p! [EG]3 [Gc]2 [ce] | [eg]3 [df]2 [ce] | [Bd]3 [Ac]2 [GB] | "^cresc." [Ec]6 |
+[ce]3 [fa]2 [eg] | [df]3 [ce]2 [Bd] | [ce]3 [Bd]2 [GB] |
+% build-up
+[K:Cm][Q:3/8=66] "^stretto"!f! [Ec]3 [Ece]2 [cea] | [Cc] [Ff] [Gg] [Aa]2 [Gg] | [_D_d] [Ff] [Aa] [_d_d']2 [cc'] |
+[Aa] [cc'] [ee'] [^f^f']2 [gg'] | !<(! [=B=b] [dd'] [ff'] [gg']2 [aa'] | [=b=b'] [aa'] [ff'] [dd']2 [=B=b]!<)! |
+!fff! !fermata![dfa=bd']6 ||
+% pause before the coda
+[Q:3/8=46] "^sotto voce"!pp! [=Bdg]3 z3 | [cea]3 z3 | "^rit." [=Bdg]3 z3 | [=Bdf]3 z3 |
+% coda
+[Q:3/8=96] "^Presto con fuoco"!f! c/e/g/c'/g/e/ c/e/g/c'/g/e/ | c/f/a/c'/a/f/ c/f/a/c'/a/f/ | =B/d/f/g/f/d/ =B/d/f/g/f/d/ | c/e/g/c'/e'/g'/ c''/g'/e'/c'/g/e/ |
+c/e/a/c'/a/e/ c/e/a/c'/a/e/ | _d/f/a/_d'/a/f/ _d/f/a/_d'/a/f/ | c/e/^f/a/^f/e/ c/e/^f/a/^f/e/ | =B/d/g/=b/g/d/ =B/d/g/=b/g/d/ |
+!ff! c'/e'/g'/c''/g'/e'/ b/e'/g'/b'/g'/e'/ | a/c'/e'/a'/e'/c'/ g/=b/d'/g'/d'/=b/ | a/c'/f'/a'/f'/c'/ a/c'/f'/a'/f'/c'/ | =b/d'/f'/=b'/f'/d'/ =b/d'/f'/=b'/f'/d'/ |
+[cegc']2 [cegc'] [_dfa_d']2 [_dfa_d'] | [ce^fa]2 [ce^fa] [=Bdg=b]2 [=Bdg=b] | [cegc']2 [cegc'] [cfac']2 [cfac'] | !<(! [=Bdfa]2 [=Bdfa] [dfa=b]2 [dfa=b]!<)! |
+!fff! "^riten." [egc'e']3 [dfa=bd']3 | "^accel." c/e/g/c'/e'/g'/ c''/g'/e'/c'/g/e/ | "^poco rit." [_dfa_d']3 [=Bdg=b]3 | "^accel." =B/d/f/g/=b/d'/ f'/g'/=b'/g'/f'/d'/ |
+(9:6:9c''/=b'/_b'/=a'/_a'/=g'/^f'/=f'/=e'/ (7:6:7_e'/=d'/_d'/c'/=b/_b/=a/ | (9:6:9_a/=g/^f/=f/=e/_e/=d/_d/c/ =B3 |
+!ff! [cegc']3 [=Bdg]3 | [cegc']3 [=Bdg]3 | [cegc']2 z [cegc']2 z | !fermata![CEGc]6 |]
+V:2
+% Introduction
+G,,3 [G,,D,]3 | G,,3 [G,,D,]3 | G,,3 [G,,D,F,]3 | G,,3 [G,,D,]3 |
+G,,3 [G,,C,E,]3 | G,,6 | !fermata![G,,D,]6 ||
+% T1
+E,,[G,C][G,C] z[G,C][G,C] | F,,[A,C][A,C] z[=B,D][=B,D] | G,,[=B,F][=B,F] z[=B,F][=B,F] | E,,[G,C][G,C] z[G,=B,D][G,=B,D] |
+E,,[G,C][G,C] z[G,C][G,C] | A,,[C,E,][C,E,] z[C,F,][C,F,] | F,,[A,C][A,C] z[=B,F][=B,F] | G,,[=B,F][=B,F] C,,[E,G,][E,G,] |
+C,,[=E,G,B,][=E,G,B,] z[=E,G,B,][=E,G,B,] | F,,[A,C][A,C] z[A,B,D][A,B,D] | E,,[G,B,][G,B,] z[G,C][G,C] | G,,[=B,D][=B,D] z[=B,D][=B,D] |
+A,,[C,F,][C,F,] z[C,F,][C,F,] | F,,[A,=B,D][A,=B,D] G,,[=B,DF][=B,DF] | C,,[E,G,C][E,G,C] z3 |
+% transition
+C,,[E,G,][E,G,] C,[E,G,][E,G,] | ^C,,[=E,G,B,][=E,G,B,] ^C,[=E,G,B,][=E,G,B,] | D,,[F,A,C][F,A,C] D,[F,A,C][F,A,C] | E,,[G,B,][G,B,] E,[G,B,][G,B,] |
+=E,,[G,B,C][G,B,C] =E,[G,B,C][G,B,C] | F,,[A,C][A,C] F,[A,C][A,C] | D,,[F,A,B,][F,A,B,] D,[F,A,B,][F,A,B,] | E,,[G,B,_D][G,B,_D] E,,3 ||
+% T2
+A,,E,C A,,E,C | A,,E,C _D,,A,,F, | B,,F,_D, E,,B,,G, | A,,E,C A,,E,A, |
+F,,C,A, F,,C,A, | _D,,A,,F, B,,F,_D, | E,,B,,G, E,,B,,_D, | A,,E,C A,,E,C |
+A,,E,C A,,E,C | _D,,A,,F, E,,B,,G, | B,,F,_D, B,,F,_D, | E,,C,A, E,,B,,_D, | A,,E,C A,,E,C |
+C,,G,,=E, C,,G,,B, |
+% development
+F,,[A,C][A,C] F,,[A,C][A,C] | F,,[A,C][A,C] C,,[=E,G,B,][=E,G,B,] | G,,[B,D][B,D] G,,[B,D][B,D] | G,,[B,D][B,D] D,,[^F,=A,C][^F,=A,C] |
+A,,[C,F,][C,F,] B,,[D,G,][D,G,] | C,[E,A,][E,A,] D,[F,B,][F,B,] |
+E,[G,C][G,C] F,[A,_D][A,_D] | G,,[=B,D][=B,D] G,,[=B,DF][=B,DF] |
+G,,[=B,DF][=B,DF] G,,[=B,DF][=B,DF] | G,,[=B,DF][=B,DF] G,,[=B,DF][=B,DF] | G,,[=B,DF][=B,DF] G,,[=B,DF][=B,DF] |
+G,,[=B,DF][=B,DF] ^F,,[=A,C^D][=A,C^D] |
+[=B,,,=B,,][^D,^F,=A,][^D,^F,=A,] [=B,,,=B,,][^D,^F,=A,][^D,^F,=A,] | [=B,,,=B,,][^D,^F,=A,][^D,^F,=A,] [=B,,,=B,,][^D,^F,=A,][^D,^F,=A,] |
+% T2 apotheosis
+[K:E] [E,,E,][G,B,E][G,B,E] [E,,E,][G,B,E][G,B,E] | [E,,E,][G,B,E][G,B,E] [A,,,A,,][A,CE][A,CE] | [F,,F,][A,C][A,C] [B,,,B,,][D,F,A,][D,F,A,] | [E,,E,][G,B,E][G,B,E] [E,,E,][G,B,E][G,B,E] |
+[C,,C,][E,G,C][E,G,C] [C,,C,][E,G,C][E,G,C] | [A,,,A,,][A,CE][A,CE] [F,,F,][A,CF][A,CF] | [B,,,B,,][E,G,B,][E,G,B,] [B,,,B,,][D,F,A,][D,F,A,] | [E,,E,][G,B,E][G,B,E] [E,,E,][G,B,E][G,B,E] |
+[=C,,=C,]3 [=G,,=G,]3 |
+[M:9/8][K:Cm] [G,,G,]3 z3 !fermata![G,,D,F,]3 ||
+% T1 reprise
+[M:6/8] E,,[G,C][G,C] z[G,C][G,C] | F,,[A,C][A,C] z[=B,D][=B,D] | G,,[=B,F][=B,F] z[=B,F][=B,F] | E,,[G,C][G,C] z[G,=B,D][G,=B,D] |
+E,,[G,C][G,C] z[G,C][G,C] | A,,[C,E,][C,E,] z[C,F,][C,F,] | F,,[A,C][A,C] z[=B,F][=B,F] | G,,[=B,F][=B,F] C,,[E,G,][E,G,] |
+C,,[=E,G,B,][=E,G,B,] z[=E,G,B,][=E,G,B,] | E,,[G,B,][G,B,] z[G,C][G,C] | G,,[=B,D][=B,D] z[=B,F][=B,F] | G,,[=B,DF][=B,DF] G,,3 ||
+% T2 in C major
+[K:C] C,,G,,E, C,,G,,E, | C,,G,,E, F,,C,A, | D,,A,,F, G,,D,B, | C,,G,,E, C,,G,,E, |
+A,,E,C A,,E,C | F,,C,A, D,,A,,F, | G,,E,C G,,D,F, |
+% build-up
+[K:Cm] [A,,A,][C,E,][C,E,] [A,,A,][C,E,A,][C,E,A,] | [F,,F,][A,C][A,C] [F,,F,][A,C][A,C] | [_D,,_D,][F,A,][F,A,] [_D,,_D,][F,A,][F,A,] |
+[A,,A,][C,E,^F,][C,E,^F,] [G,,G,][=B,D][=B,D] | [G,,G,][=B,DF][=B,DF] [G,,G,][=B,DF][=B,DF] | [G,,G,][=B,DF][=B,DF] [G,,G,][=B,DF][=B,DF] |
+!fermata![G,,D,F,]6 ||
+% pause before the coda
+G,,3 z3 | G,,3 z3 | G,,3 z3 | G,,3 z3 |
+% coda
+[C,,C,][E,G,C][E,G,C] [C,,C,][E,G,C][E,G,C] | [F,,F,][A,C][A,C] [F,,F,][A,C][A,C] | [G,,G,][=B,DF][=B,DF] [G,,G,][=B,DF][=B,DF] | [C,,C,][E,G,C][E,G,C] [C,,C,][E,G,C][E,G,C] |
+[A,,A,][C,E,][C,E,] [A,,A,][C,E,][C,E,] | [_D,,_D,][F,A,][F,A,] [_D,,_D,][F,A,][F,A,] | [A,,A,][C,E,^F,][C,E,^F,] [A,,A,][C,E,^F,][C,E,^F,] | [G,,G,][=B,DG][=B,DG] [G,,G,][=B,DG][=B,DG] |
+[C,,C,][E,G,C][E,G,C] [B,,B,][E,G,C][E,G,C] | [A,,A,][C,E,A,][C,E,A,] [G,,G,][=B,D][=B,D] | [F,,F,][A,C][A,C] [F,,F,][A,C][A,C] | [G,,G,][=B,DF][=B,DF] [G,,G,][=B,DF][=B,DF] |
+[C,,C,]3 [F,,F,]3 | [A,,A,]3 [G,,G,]3 | [C,,C,]3 [F,,F,]3 | [G,,G,]3 [G,,G,]3 |
+[G,,G,]3 [G,,G,]3 | [C,,C,][E,G,C][E,G,C] [C,,C,][E,G,C][E,G,C] | [F,,F,]3 [G,,G,]3 | [G,,G,][=B,DF][=B,DF] [G,,G,][=B,DF][=B,DF] |
+(9:6:9C/=B,/_B,/=A,/_A,/=G,/^F,/=F,/=E,/ (7:6:7_E,/=D,/_D,/C,/=B,,/_B,,/=A,,/ | (9:6:9_A,,/=G,,/^F,,/=F,,/=E,,/_E,,/=D,,/_D,,/C,,/ =B,,3 |
+[C,,C,]3 [G,,G,]3 | [C,,C,]3 [G,,G,]3 | [C,,C,]2 z [C,,C,]2 z | !fermata![C,,C,]6 |]
