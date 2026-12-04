@@ -10,6 +10,9 @@ Checks (errors fail the run, warnings don't):
   * no simultaneous chord in one staff spans more than a 10th (16 semitones
     is tolerated with an arpeggio mark '!arpeggio!')
   * the key estimated from the notes agrees with K: (or its relative)
+  * the right-hand melody is not too even: its rhythm, ornament, contour and
+    return measures are inside Chopin's 10th-90th percentile range for the
+    genre family in R: (melody_metrics.py; references/free-melody.md)
 It also prints texture statistics to compare with the corpus targets in
 references/genre-patterns.md.
 
@@ -35,6 +38,8 @@ from pathlib import Path
 from music21 import converter
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import melody_metrics  # noqa: E402
 
 
 def find_abc2xml() -> Path | None:
@@ -269,6 +274,11 @@ def main() -> int:
         print(f"info: bars={n_bars} notes/bar={len(allp) / n_bars:.1f} notes/onset={sum(onsets.values()) / max(1, len(onsets)):.2f} "
               f"RH mean={sum(rp) / max(1, len(rp)):.1f} LH mean={sum(lp) / max(1, len(lp)):.1f} "
               f"range={min(allp)}-{max(allp)}")
+        mm = melody_metrics.measure(score)
+        if mm is not None:
+            print(f"info: melody ({melody_metrics.family(header.get('R', ''))}) "
+                  + " ".join(f"{k}={mm[k]}" for k in melody_metrics.WARN_KEYS))
+            warns.extend(melody_metrics.evenness_warnings(mm, header.get("R", "")))
     for w in warns:
         print("warning:", w)
     for e in errors:

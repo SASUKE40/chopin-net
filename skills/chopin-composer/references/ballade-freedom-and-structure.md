@@ -315,6 +315,7 @@ Use this recipe with the procedure in `ballades.md`. The shares are shares of al
    - Put "stretto" or "accel." before a loud section.
 7. **Put one improvisatory passage before the reprise or the coda.** Use a cadenza bar, a fermata bar with grace notes, or a recitative in unison octaves.
 8. **Transform the themes.** Change at least two items at each return (key, mode, texture, register, tempo).
+   Also change the melody surface: keep the beat pitches, give each bar a new rhythm, and add notes (recipe B in `free-melody.md`).
 9. **Make the density curve.** Use 13 to 20 notes in each bar for themes and 24 to 37 for apotheoses and the coda. Put a thin pause (about 6 notes in each bar) before a dense coda.
    - To make an octave melody denser, add one chord note between the two octave notes, for example `[EGe]`.
    - Keep the range in MIDI 33 to 96 (A1 to C7, `A,,,` to `c''`). The validator shows the range on its `info:` line.
@@ -363,6 +364,7 @@ Obey these rules:
 - [ ] Each join into a soft section has "rit.", "smorz." or a fermata. The next section has "a tempo" or a new `[Q:]`.
 - [ ] Each join into a loud section has no rit. and no `||`. It has "stretto", "accel." or a direct start.
 - [ ] The range is in MIDI 33 to 96.
+- [ ] The melody passes the checklist in `free-melody.md`. Each theme return has new bar rhythms and more notes.
 - [ ] One cadenza, fermata bar or recitative comes before the reprise or the coda.
 - [ ] The piece has at least two irregular groups (5, 7 or 9 notes), and all tuplets use `(p:q:r` with one digit for each number.
 - [ ] About 80% of the bars have no freedom marks. The free bars are mostly at joins.

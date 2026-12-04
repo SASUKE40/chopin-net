@@ -17,10 +17,12 @@ Each number is a median or a rate per 100 bars, unless the text gives a differen
 | `references/harmony.md` | Harmonic recipes: progressions, applied dominants, Neapolitan, augmented sixths, dim7, pedal points, cadences |
 | `references/ballades.md` | Section maps of the four Ballades and a step procedure for a ballade-like piece |
 | `references/ballade-freedom-and-structure.md` | Ballade proportions, climax placement, section joins, phrase and tempo freedom, a recipe, ABC freedom markers, and a checklist |
+| `references/free-melody.md` | How Chopin makes a melody free: measures of 110 works, theme returns, bel canto line, annotated excerpts, two recipes, and the targets of the melody check |
 | `references/annotated-excerpts.md` | Short Chopin excerpts in ABC, with notes |
 | `references/abc-piano.md` | ABC rules for two-staff piano music, and a list of decorations |
 | `references/existing-skills.md` | Other music-composition skills and tools, and the parts that this skill uses |
-| `scripts/check_abc.py` | Validator; it also writes MusicXML (and MIDI with abc2midi, for the fallback) |
+| `scripts/check_abc.py` | Validator; it also writes MusicXML (and MIDI with abc2midi, for the fallback), and it warns when the melody is too even |
+| `scripts/melody_metrics.py` | Measures the freedom of the right-hand melody and holds the Chopin ranges |
 | `scripts/add_pedal.py` | Fallback: adds sustain-pedal changes (CC64) to an abc2midi MIDI file |
 | `scripts/perform/perform.py` (repository root) | Performance renderer: writes an expressive MIDI file from the ABC |
 | `examples/` | Example pieces (`.abc` and `.mid` with the same base name) |
@@ -55,6 +57,11 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
    Make the climax note of a phrase in its second half. Then go down by step.
    Use the rhythm signature of the genre (for example, a dotted figure on beat 1 and a long note on beat 2 in a mazurka).
    Use chromatic lower neighbours and appoggiaturas on strong beats. About 10% of notes are chromatic.
+   First write a strict melody on the harmony. Then make it free with recipe A in `references/free-melody.md`:
+   - Start late after the bass in 1 to 3 bars of each 8. Hold a note over a bar line in each 8 to 16 bars.
+   - Use a dotted pair in each 4 bars. Copy the rhythm of the bar before in at most 1 bar of 4.
+   - After a leap, turn back by step. Put one fioritura after a held note, in bar 6 or 7 of the phrase.
+   For each return of a theme, use recipe B: keep the beat pitches, change each bar rhythm, and add notes.
 6. **Write the left hand (voice 2).**
    Select the figuration from the genre row (oom-pah bass and chords, wide broken chords, drone fifths, octaves).
    Put the bass note on beat 1. Keep the chord notes between C3 and C5. Keep the bass between A1 and G3.
@@ -62,6 +69,7 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
 7. **Add ornaments, dynamics and pedal.**
    Add grace notes (about 20 in 100 bars; 47 in nocturnes) and trills (polonaises: 11 in 100 bars).
    In nocturnes and ballades, add fioriture: tuplets of 5 or more notes, for example `(7:4:7`.
+   Put turns (`!turn!`), mordents (`!mordent!`) and grace notes on long notes. Use different ornaments in each return.
    Write each tuplet with three numbers, and use only one digit for each number. Divide a longer run into two tuplets.
    For a ballade, write the tempo freedom with the markers in `references/ballade-freedom-and-structure.md` ("rit.", "a tempo", `!fermata!`, `||` at each join).
    Add a hairpin about every 5 bars and a dynamic mark about every 17 bars.
@@ -79,6 +87,7 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
    ```
 
    If the script shows `ERROR`, correct the ABC and run the script again.
+   If the script shows `melody too even`, do recipe A in `references/free-melody.md` for that measure. Then run the script again.
    The script needs `music21`, `abc2midi` (package `abcmidi`), and `abc2xml.py` (run `scripts/fetch_tools.sh`, or set `ABC2XML`).
    abc2midi gives a bar-length warning for a bar with a fermata. This warning is satisfactory, because abc2midi makes the fermata note longer.
 
@@ -114,6 +123,8 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
 - [ ] No left-hand chord spans more than a tenth. If a chord is wider, add `!arpeggio!` or break it into notes.
 - [ ] The melody is not doubled in parallel octaves or fifths with the bass, except in unison passages for effect.
 - [ ] The right hand has ornaments, and the reprise has more ornaments than the first statement.
+- [ ] The validator shows no `melody too even` warning, and the checklist in `references/free-melody.md` is complete.
+- [ ] Each return of a theme keeps the beat pitches but has new bar rhythms and more notes.
 - [ ] Dynamics and hairpins show the shape of each phrase. The climax of the piece has the loudest dynamic.
 - [ ] For a ballade, the checklist in `references/ballade-freedom-and-structure.md` is complete.
 - [ ] The `.mid` file comes from `scripts/perform/perform.py` and is newer than the `.abc` file.
