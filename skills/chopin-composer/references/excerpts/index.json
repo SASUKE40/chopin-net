@@ -166,5 +166,65 @@
   "note": "Ballade: 6/4 waltz-like first theme with bass on beat 1 and chords on 3/6.",
   "source_file": "scores/nifc/op23.krn",
   "abc": "references/excerpts/ballade-op23-theme.abc"
+ },
+ {
+  "name": "ballade-op52-t1-variation",
+  "work_id": "op52",
+  "bars": [
+   58,
+   63
+  ],
+  "title": "Ballade in F minor op.  52",
+  "note": "Ballade: first variation of T1; a middle line by step under the melody, LH figures change each bar.",
+  "source_file": "scores/nifc/op52.krn",
+  "abc": "references/excerpts/ballade-op52-t1-variation.abc"
+ },
+ {
+  "name": "ballade-op52-t2-apotheosis",
+  "work_id": "op52",
+  "bars": [
+   171,
+   176
+  ],
+  "title": "Ballade in F minor op.  52",
+  "note": "Ballade: T2 apotheosis; wide LH arpeggios with middle notes that move by step in each bar.",
+  "source_file": "scores/nifc/op52.krn",
+  "abc": "references/excerpts/ballade-op52-t2-apotheosis.abc"
+ },
+ {
+  "name": "ballade-op52-transition",
+  "work_id": "op52",
+  "bars": [
+   72,
+   80
+  ],
+  "title": "Ballade in F minor op.  52",
+  "note": "Ballade: transition; a sequence over the rising bass G-flat, A, B-flat, C, then a run to the dominant.",
+  "source_file": "scores/nifc/op52.krn",
+  "abc": "references/excerpts/ballade-op52-transition.abc"
+ },
+ {
+  "name": "etude-op25-7-opening",
+  "work_id": "op25-7",
+  "bars": [
+   1,
+   5
+  ],
+  "title": "Etude in C-sharp minor op. 25, no. 7",
+  "note": "Etude: the LH has the main melody (cello line); RH chords and a duet line above it.",
+  "source_file": "scores/nifc/op25-7.krn",
+  "abc": "references/excerpts/etude-op25-7-opening.abc"
+ },
+ {
+  "name": "prelude-op28-6-opening",
+  "work_id": "op28-6",
+  "bars": [
+   1,
+   8
+  ],
+  "title": "Prelude in B minor op. 28, no. 6",
+  "note": "Prelude: the LH has the melody; RH repeated chords; chromatic inner voices.",
+  "source_file": "scores/nifc/op28-6.krn",
+  "abc": "references/excerpts/prelude-op28-6-opening.abc"
  }
 ]

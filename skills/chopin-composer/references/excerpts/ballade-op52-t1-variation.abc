@@ -1,0 +1,28 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op52.krn
+T:Ballade in F minor op.  52 (bars 58-63)
+C:Chopin, Fryderyk
+%%score { ( 1 2 ) | 3 }
+L:1/8
+M:6/8
+K:Fmin
+V:1 treble nm="BALLADE."
+V:2 treble 
+V:3 bass 
+V:1
+ z"_⚠" (cf =eBd- | dc[cf] =eBd | %2
+ [Cc])[I:staff +1]([Ac]/[Bd]/[Ac]/[Bd]/ !>![cex]!>![EeDC]!>![EeCB,] | %3
+[I:staff -1] !arpeggio![Ge][I:staff +1][Fd]/[Gc]/[FB]/[Gcx]/ [ADC])(C/[F,=B,]/)([F,B,]/[_F,A,]/) | %4
+[I:staff -1] D/[I:staff +1]C/C/[Fx]/ [xEDGB] [xA,,,A,,] ([cex] [xcea] | %5
+[I:staff -1] gd_f)"_⚠" z e[ea] | %6
+V:2
+ z/!<(! A/A/G/G/F/ d/A/G/F/=E/B/ | B/A/A/G/G/F/ [Bd]/[Ac]/[GB]/[FA]/[=EG]/[GB]/ | %2
+ [GB]/[I:staff +1][FA]/[FAC,F,A,C][_FA_F,,_F,] [EAE,,E,]/ .[E,,E,DB]/[BE,]/ [E,A]/[AE,]/[E,G]/ | %3
+!>(![I:staff -1] !arpeggio!D/[I:staff +1][FE,]/ [xB,E]2!>)! ([FA,]/ [A,EE][=Dx]/) [xD_D] | %4
+[I:staff -1] x3[I:staff +1]!<)!!f! [CBcx]/[xE]/[EE,A,C]/ [E,A,CB]/[BE,A,CE]/[E,A,CEA]/ | %5
+[I:staff -1] [d_f]/[ce]/B/[Ac]/[GB]/[Bd]/"^⚠"!<(! [Ed]/c/c/[Bd]/[Bd]/[Ac]/ | %6
+V:3
+ .F,,!ped![F,A,C][A,CA]!ped-up! !arpeggio![F,,D,G,]!ped![F,B,D][B,DG]!ped-up! | %1
+ [F,,F,]!ped![F,A,C][A,CA]!ped-up! !arpeggio![F,,D,G,]!ped![F,B,D][B,DG]!ped-up! | %2
+!ped! x3/2!ped-up! x3/2!ped! x2!ped-up! x |!ped! x2!ped-up! x4 | x3!ped! x5/2!ped-up! x/ | %5
+ !arpeggio![A,,_F,B,]!ped![F,G,B,D]!ped-up![G,B,D_F]"^⚠" .[A,,,A,,]!ped![E,A,C][E,A,CE]!ped-up! | %6

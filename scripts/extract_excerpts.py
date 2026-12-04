@@ -36,6 +36,11 @@ EXCERPTS = [
     ("prelude-op28-20-opening", "op28-20", 1, 4, "Prelude: chorale in full chords, iv-V/V-V and chromatic bass descent."),
     ("etude-op10-3-opening", "op10-3", 1, 5, "Etude: cantabile top voice with inner-voice accompaniment in the same hand."),
     ("ballade-op23-theme", "op23", 8, 15, "Ballade: 6/4 waltz-like first theme with bass on beat 1 and chords on 3/6."),
+    ("ballade-op52-t1-variation", "op52", 58, 63, "Ballade: first variation of T1; a middle line by step under the melody, LH figures change each bar."),
+    ("ballade-op52-t2-apotheosis", "op52", 171, 176, "Ballade: T2 apotheosis; wide LH arpeggios with middle notes that move by step in each bar."),
+    ("ballade-op52-transition", "op52", 72, 80, "Ballade: transition; a sequence over the rising bass G-flat, A, B-flat, C, then a run to the dominant."),
+    ("etude-op25-7-opening", "op25-7", 1, 5, "Etude: the LH has the main melody (cello line); RH chords and a duet line above it."),
+    ("prelude-op28-6-opening", "op28-6", 1, 8, "Prelude: the LH has the melody; RH repeated chords; chromatic inner voices."),
 ]
 
 

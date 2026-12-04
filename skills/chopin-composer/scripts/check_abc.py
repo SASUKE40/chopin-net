@@ -13,6 +13,12 @@ Checks (errors fail the run, warnings don't):
   * the right-hand melody is not too even: its rhythm, ornament, contour and
     return measures are inside Chopin's 10th-90th percentile range for the
     genre family in R: (melody_metrics.py; references/free-melody.md)
+  * the left hand is not too static: figuration variety, chromatic bass,
+    inner and middle lines, contrary motion and bass range are inside
+    Chopin's range (texture_metrics.py; references/free-left-hand.md)
+  * the harmony is not too plain or too erratic: chord-change surprisal and
+    chromatic chord share are inside Chopin's range (harmony_metrics.py;
+    references/harmonic-surprise.md)
 It also prints texture statistics to compare with the corpus targets in
 references/genre-patterns.md.
 
@@ -39,7 +45,9 @@ from music21 import converter
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+import harmony_metrics  # noqa: E402
 import melody_metrics  # noqa: E402
+import texture_metrics  # noqa: E402
 
 
 def find_abc2xml() -> Path | None:
@@ -279,6 +287,22 @@ def main() -> int:
             print(f"info: melody ({melody_metrics.family(header.get('R', ''))}) "
                   + " ".join(f"{k}={mm[k]}" for k in melody_metrics.WARN_KEYS))
             warns.extend(melody_metrics.evenness_warnings(mm, header.get("R", "")))
+        genre = header.get("R", "")
+        tm = texture_metrics.measure(score)
+        if tm is not None:
+            print(f"info: texture ({texture_metrics.family(genre)}) "
+                  + " ".join(f"{k}={tm[k]}" for k in texture_metrics.WARN_KEYS if k in tm))
+            warns.extend(texture_metrics.warnings(tm, genre))
+        try:
+            hm = harmony_metrics.profile(harmony_metrics.analyze(score))
+        except Exception as e:
+            warns.append(f"harmony check failed: {e}")
+            hm = None
+        if hm is not None:
+            print(f"info: harmony ({texture_metrics.family(genre)}) "
+                  + " ".join(f"{k}={hm[k]}" for k in harmony_metrics.WARN_KEYS if k in hm)
+                  + " surprises at bars " + ",".join(str(b + 1) for b, _ in hm["_events"]))
+            warns.extend(harmony_metrics.warnings(hm, genre))
     for w in warns:
         print("warning:", w)
     for e in errors:

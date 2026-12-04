@@ -1,0 +1,24 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op52.krn
+T:Ballade in F minor op.  52 (bars 72-80)
+C:Chopin, Fryderyk
+%%score { 1 | 2 }
+L:1/8
+M:6/8
+K:Fmin
+V:1 treble nm="BALLADE."
+V:2 bass 
+V:1
+ (D/>!<(![E,__B,_C]/_F/[__B,CE]/A/[CE_G]/)!<)! (_c/!<(![CDG]/G/[CDF]/B/[DFA]/)!<)! | %1
+ (d/!<(![D_FA]/A/[DE=G]/_c/[_FGB]/)!<)! (e/[E_GB]/B/!<(![E=F=A]/d/[GAc]/)!<)! | %2
+ (_g/[=Aef]/b/[ef=a]/d'/"_⚠"!>(![fac']/!8va(! f'/[ac'e']/_g'/!>)![c'e'f']/"_⚠"=g'/[c'e'f']/ | %3
+!<(! _g'/[c'e'f']/=g'/[c'e'f']/_g'/[c'e'f']/ =g'/[c'e'f']/!<)!!>(!_g'/[c'e'f']/=g'/[c'e'f']/!>)! | %4
+ =e'/"_leggiero."f'/f''/^f'/^f''/g'/ ^g'/!>(!=a'/=d''/c''/b'/=g'/ | %5
+ f'/=d'/e'/g'/f'/e'/!8va)!"^loco." c'/=a/b/=d'/c'/b/ | g/f/=d/e/g/f/ e/c/=A/"_⚠"B/d/!>)!c/ | %7
+ B/G/F/=D/E/G/ F/E/!>(!C/=A,/C/G,/ | F,2-)!>)!"^in tempo."!p!!>(! [F,=A,=D] [B,D]2 [A,D] | %9
+V:2
+ .[_G,,,_G,,]!ped! z/!ped-up! (_G,/_C/__B,/ .[A,,,A,,])!ped! z/!ped-up! (A,/D/C/ | %1
+ .[B,,,B,,])!ped! z/ (B,/E/!ped-up!D/) .[=C,,=C,]!ped! z/ (_C/F/!ped-up!E/) | %2
+ .[F,,,F,,] z/ c/f/e/ .F[K:treble] z/ (=a/.c/a/ | .F/=a/.c/a/.F/a/ .c/a/.F/a/.c/a/ | ._e) z2 z2 z | %5
+ z6 | z2 z[K:bass] z (C/=D/F/E/ | =D/B,/=A,/F,/G,/B,/ A,/G,/E,/C,/E,- | %8
+ E,/=D,/C,/B,,/F,,) [B,,F,]2 [F,,F,] | %9

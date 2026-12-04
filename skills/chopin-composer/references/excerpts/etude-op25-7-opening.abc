@@ -1,0 +1,20 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op25-7.krn
+T:Etude in C-sharp minor op. 25, no. 7 (bars 1-5)
+T:Lento.
+C:F. Chopin
+%%score { ( 1 2 ) | 3 }
+L:1/8
+M:3/4
+K:C#min
+V:1 treble 
+V:2 treble 
+V:3 bass 
+V:1
+"^⚠"!pp!!>(! z ([Gc][Gc][Gc][Gc][Gc]!>)! | e4 d>c | c2 ^B2 c2 | d2 G3) G | G2 c2 B2 | %5
+V:2
+[I:staff +1]{E,} E4 D>C |[I:staff -1] [EA][EA][EA][EA][EA][EA] | [DF][DF][DF][DF][DF][DF] | %3
+ [DF][DF][DF][DF]!<(![^B,F][B,F]!<)! | z C[CE][CE][CE][CE] | %5
+V:3
+ x6 | C7/2 D/4C/4 B,>A, | A,2- A,/G,/^^F,/G,/ B,/A,/^F,/D,/ | %3
+ ^B,,2 z (!>!^^F,,/G,,/{/=B,,} A,,/G,,/C,/D,/ | E,2) C,,2 G,>G, | %5

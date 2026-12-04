@@ -474,6 +474,43 @@ def measure(score) -> dict | None:
     }
 
 
+def skeletons(x: dict) -> dict[int, tuple[tuple, int]]:
+    """Beat-pitch skeleton of each 2-bar window (transposition-free) and its first pitch."""
+    mel, bars = x["mel"], x["bars"]
+    by_bar: dict[int, list] = {}
+    for e in mel:
+        by_bar.setdefault(e["bar"], []).append(e)
+    out = {}
+    for b in range(len(bars) - 1):
+        pts = []
+        for bb in (b, b + 1):
+            mo, bql, beat = bars[bb]
+            for k in range(int(round(bql / beat))):
+                bt = mo + k * beat
+                snd = [e for e in by_bar.get(bb, []) + by_bar.get(bb - 1, []) if e["t"] <= bt + EPS < e["end"] + EPS]
+                if not snd:
+                    pts = None
+                    break
+                pts.append(max(snd, key=lambda e: e["t"])["p"])
+            if pts is None:
+                break
+        if pts and len(set(pts)) >= 3:
+            out[b] = (tuple(p - pts[0] for p in pts), pts[0])
+    return out
+
+
+def return_bars(x: dict, transposed: bool = False) -> set[int]:
+    """Bars where a 2-bar melody skeleton comes back (only at a new pitch level if transposed)."""
+    seen: dict[tuple, tuple[int, int]] = {}
+    out = set()
+    for b, (sk, p0) in sorted(skeletons(x).items()):
+        if sk in seen and b - seen[sk][0] >= 2:
+            if not transposed or (p0 - seen[sk][1]) % 12:
+                out.update((b, b + 1))
+        seen.setdefault(sk, (b, p0))
+    return out
+
+
 def family(genre: str) -> str:
     return FAMILY.get((genre or "").strip().lower(), "all")
 

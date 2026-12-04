@@ -18,11 +18,15 @@ Each number is a median or a rate per 100 bars, unless the text gives a differen
 | `references/ballades.md` | Section maps of the four Ballades and a step procedure for a ballade-like piece |
 | `references/ballade-freedom-and-structure.md` | Ballade proportions, climax placement, section joins, phrase and tempo freedom, a recipe, ABC freedom markers, and a checklist |
 | `references/free-melody.md` | How Chopin makes a melody free: measures of 110 works, theme returns, bel canto line, annotated excerpts, two recipes, and the targets of the melody check |
+| `references/free-left-hand.md` | How Chopin makes the left hand free: figures, chromatic bass, inner lines, LH melody, the rule for a middle melody, ABC voices, recipes, and the targets of the left-hand check |
+| `references/harmonic-surprise.md` | How surprising Chopin's harmony is: a chord-change model, a device catalogue with bar numbers, the places of surprises, recipes, and the targets of the harmony check |
 | `references/annotated-excerpts.md` | Short Chopin excerpts in ABC, with notes |
 | `references/abc-piano.md` | ABC rules for two-staff piano music, and a list of decorations |
 | `references/existing-skills.md` | Other music-composition skills and tools, and the parts that this skill uses |
-| `scripts/check_abc.py` | Validator; it also writes MusicXML (and MIDI with abc2midi, for the fallback), and it warns when the melody is too even |
+| `scripts/check_abc.py` | Validator; it also writes MusicXML (and MIDI with abc2midi, for the fallback), and it warns when the melody is too even, the left hand is too static, or the harmony is too plain |
 | `scripts/melody_metrics.py` | Measures the freedom of the right-hand melody and holds the Chopin ranges |
+| `scripts/texture_metrics.py` | Measures the left hand and the middle voices and holds the Chopin ranges |
+| `scripts/harmony_metrics.py`, `scripts/harmony_model.json` | Measures the surprise of each chord change with a model trained on Chopin, and finds the named devices |
 | `scripts/add_pedal.py` | Fallback: adds sustain-pedal changes (CC64) to an abc2midi MIDI file |
 | `scripts/perform/perform.py` (repository root) | Performance renderer: writes an expressive MIDI file from the ABC |
 | `examples/` | Example pieces (`.abc` and `.mid` with the same base name) |
@@ -52,6 +56,8 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
    Put 35 to 50 applied dominants in 100 bars. V/V and V/III are the most frequent.
    Put 5 to 12 dim7 chords and 1 to 3 Neapolitan or augmented-sixth chords in 100 bars.
    End phrases with the cadence types in `references/harmony.md` (PAC 64%, HC 19%, IAC 17% in DCML mazurkas).
+   Then add 1 or 2 surprising changes in each 10 bars with recipes A and B in `references/harmonic-surprise.md`.
+   Put them at section joins, in the development and in the coda. Keep T2 and the approach to the climax clear.
 5. **Write the melody (right hand, voice 1).**
    Use mostly steps (54% steps; 29% leaps of a fourth or more).
    Make the climax note of a phrase in its second half. Then go down by step.
@@ -66,6 +72,11 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
    Select the figuration from the genre row (oom-pah bass and chords, wide broken chords, drone fifths, octaves).
    Put the bass note on beat 1. Keep the chord notes between C3 and C5. Keep the bass between A1 and G3.
    The left-hand mean pitch is near MIDI 54 (F#3). The right-hand mean is near MIDI 70 (B-flat 4).
+   Then make the left hand free with recipe A in `references/free-left-hand.md`:
+   - Change the figure at each phrase join. Do not repeat the LH notes of the bar before.
+   - Move the bass by a semitone in about 1 of 8 moves. Put a chromatic bass line in each transition.
+   - Move the top note of the LH chords by step. Give the LH the melody for 2 to 4 bars in a large form.
+   Add a middle melody only where the rule in `references/free-left-hand.md` allows it. Write it in its own voice (`V:3` alto or `V:4` tenor).
 7. **Add ornaments, dynamics and pedal.**
    Add grace notes (about 20 in 100 bars; 47 in nocturnes) and trills (polonaises: 11 in 100 bars).
    In nocturnes and ballades, add fioriture: tuplets of 5 or more notes, for example `(7:4:7`.
@@ -78,6 +89,7 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
    If you write `!ped!` and `!ped-up!`, the renderer uses them. abcjs (the site renderer) does not show these marks.
 8. **Write the ABC.**
    Use the rules in `references/abc-piano.md`: `V:1` treble, `V:2` bass, `%%score { 1 | 2 }`, `L:1/8`.
+   For a middle melody, add `V:4` (tenor) or `V:3` (alto) and use `%%score { (1 3) | (2 4) }`.
    Write the same number of bars in each voice. Put inline field changes (`[M:]`, `[K:]`, `[Q:]`) in both voices.
 9. **Validate and render.**
    Validate the ABC and write the MusicXML file:
@@ -88,6 +100,8 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
 
    If the script shows `ERROR`, correct the ABC and run the script again.
    If the script shows `melody too even`, do recipe A in `references/free-melody.md` for that measure. Then run the script again.
+   If the script shows `left hand too static`, do the recipes in `references/free-left-hand.md`.
+   If the script shows `harmony too plain` or `harmony too erratic`, do the recipes in `references/harmonic-surprise.md`.
    The script needs `music21`, `abc2midi` (package `abcmidi`), and `abc2xml.py` (run `scripts/fetch_tools.sh`, or set `ABC2XML`).
    abc2midi gives a bar-length warning for a bar with a fermata. This warning is satisfactory, because abc2midi makes the fermata note longer.
 
@@ -125,6 +139,9 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
 - [ ] The right hand has ornaments, and the reprise has more ornaments than the first statement.
 - [ ] The validator shows no `melody too even` warning, and the checklist in `references/free-melody.md` is complete.
 - [ ] Each return of a theme keeps the beat pitches but has new bar rhythms and more notes.
+- [ ] The validator shows no `left hand too static` warning, and the checklist in `references/free-left-hand.md` is complete.
+- [ ] A middle melody occurs only where the rule allows it, in its own voice, with `!>!` on each entry.
+- [ ] The validator shows no `harmony too plain` or `harmony too erratic` warning, and the checklist in `references/harmonic-surprise.md` is complete.
 - [ ] Dynamics and hairpins show the shape of each phrase. The climax of the piece has the loudest dynamic.
 - [ ] For a ballade, the checklist in `references/ballade-freedom-and-structure.md` is complete.
 - [ ] The `.mid` file comes from `scripts/perform/perform.py` and is newer than the `.abc` file.

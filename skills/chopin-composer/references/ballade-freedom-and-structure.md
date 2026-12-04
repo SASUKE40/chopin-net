@@ -365,6 +365,8 @@ Obey these rules:
 - [ ] Each join into a loud section has no rit. and no `||`. It has "stretto", "accel." or a direct start.
 - [ ] The range is in MIDI 33 to 96.
 - [ ] The melody passes the checklist in `free-melody.md`. Each theme return has new bar rhythms and more notes.
+- [ ] The left hand passes the checklist in `free-left-hand.md`. Middle melodies are only in T1 variations, the development, the T2 apotheosis and the coda.
+- [ ] The harmony passes the checklist in `harmonic-surprise.md`. Most surprising changes are at joins, in the development and in the coda.
 - [ ] One cadenza, fermata bar or recitative comes before the reprise or the coda.
 - [ ] The piece has at least two irregular groups (5, 7 or 9 notes), and all tuplets use `(p:q:r` with one digit for each number.
 - [ ] About 80% of the bars have no freedom marks. The free bars are mostly at joins.
