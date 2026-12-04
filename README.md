@@ -1,13 +1,26 @@
 # chopin-net
 
-Site: <http://edward40.com/chopin-net/>
+A website that shows and plays generated piano pieces in the style of Chopin.
 
-## Pieces
+Live site: <https://edward40.com/chopin-net/>
 
-Drop `.abc` and/or `.mid` files into `pieces/` (also picked up: `examples/`, `skills/*/examples/`, `skills/*/pieces/`). An `.abc` and `.mid` with the same base name are one piece; ABC is shown as sheet music, MIDI-only pieces get a piano-roll staff.
+## Layout
 
-The Pages workflow (`.github/workflows/pages.yml`) runs `node scripts/build-site.mjs`, which copies `site/` and every piece into `_site/` and writes `pieces/manifest.json`. To preview locally:
+- `pieces/`: the pieces, as ABC and MIDI files. See [pieces/README.md](pieces/README.md).
+- `site/`: the static web UI.
+- `scripts/`: the site build script. See [scripts/README.md](scripts/README.md).
+- `.github/workflows/pages.yml`: builds and publishes the site to GitHub Pages.
+- `AGENTS.md`: the rules for agents and contributors.
+
+## Add a piece
+
+1. Put an `.abc` file, a `.mid` file, or both in `pieces/`.
+2. Push to `main`. The Pages workflow publishes the site.
+
+## Preview the site
 
 ```sh
 node scripts/build-site.mjs && python3 -m http.server -d _site 8080
 ```
+
+Then open <http://localhost:8080>.
