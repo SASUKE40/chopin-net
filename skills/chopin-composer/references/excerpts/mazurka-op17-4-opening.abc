@@ -1,0 +1,20 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op17-4.krn
+T:Mazurka in A minor op.  17, no. 4 (bars 1-12)
+T:Lento ma non troppo.
+C:Chopin, Fryderyk
+%%score { 1 | 2 }
+L:1/8
+Q:1/4=152
+M:3/4
+K:Amin
+V:1 treble 
+V:2 bass 
+V:1
+"^M.M.  = 152."!pp! z6 | z6 | z6 | (3(DED) z2 z2 ||"^espressivo." (B>c d2 A2 |{/A} c4) (Bc | %6
+ de f2 g>)(d |"^ten." !>!e6) |!p! (^f2 ^d4) | (=f2 =d4) | (e<!>!B-) B4 | (c<!>!^G-) G4 | %12
+V:2
+ z2"_sotto voce." ([A,B,F]2 [A,CF]2 | [A,DF]2 [A,B,F]2 [A,CF]2 | [A,DF]2 [A,B,F]2 [A,CF]2) | %3
+ z2 [A,-CF-]4 || [A,DF]2 [A,DF]2 [A,DF]2 | [A,CF]2 [A,CF]2 [A,CF]2 | [G,CF]2 [G,B,F]2 [G,B,F]2 | %7
+ [G,B,E]2 [G,B,E]2 [G,B,E]2 | [^F,^A,E]2 [F,A,^D]2 [F,A,D]2 | [=F,=A,_E]2 [F,A,D]2 [F,A,D]2 | %10
+ [=E,^G,D]2 [E,G,D]2 [E,G,D]2 | [E,A,D]2 [E,B,D]2 [E,B,D]2 | %12

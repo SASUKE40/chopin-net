@@ -1,0 +1,26 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op10-3.krn
+T:Etude in E major op.  10, no. 3 (bars 1-5)
+T:Lento ma non troppo.
+C:Chopin, Fryderyk
+%%score { 1 | ( 2 3 4 ) }
+L:1/8
+M:2/4
+K:E
+V:1 treble 
+V:2 bass 
+V:3 bass 
+V:4 bass 
+V:1
+"^Legato"!<(! ED/!<)!E/ [DF]2- |"^⚠" (F/[I:staff +1][GB,]/ [GA,]/[FB,]/) !>![EG-G,B,G,B,]2 | %2
+"^⚠"[I:staff -1] (G/[I:staff +1]A/ A/G/) (!>![cB,,,]3/2 [B,,,B]/ | %3
+[I:staff -1] A/[I:staff +1]G/D/E/) !>!F2-"_⚠" |!<(![I:staff -1] (F/!<)!G/ !>!G/F/) !>!E2 | %5
+V:2
+ G,/B,/G,/B,/ A,/B,/A,/B,/ |!<(![I:staff -1] D[I:staff +1]!<)!!>(!D!>)! [xE,,]2 | %2
+!<(![I:staff -1] G,/[I:staff +1]!<)![EB,,]/B,,/!>(!!>)![EB,,]/!>(! [DB,,,]/[AB,,]/[B,,B,]/!>)![DB,,]/ | %3
+!>(![I:staff -1] B,/[I:staff +1]E/G,/!>)!B,/!<(! [xB,,,]2!<)! | %4
+ [A,C]/[B,D]/[A,C]/[B,D]/ G,/B,/G,/B,/ | %5
+V:3
+ E,,2 B,,,2 | B,,,/!>!B,,B,,/ E,,/!>!B,,B,,/ | x4 | E,,/B,,B,,/ B,,,/B,,B,,/ | B,,,2 E,,2 | %5
+V:4
+ E,,/!>!B,,B,,/ B,,,/!>!B,,B,,/ | x4 | x4 | x4 | B,,,/B,,B,,/ E,,/B,,B,,/ | %5

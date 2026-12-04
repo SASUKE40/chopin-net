@@ -1,0 +1,18 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op48-1.krn
+T:Nocturne in C minor op.  48, no. 1 (bars 1-4)
+T:Lento.
+C:Fr. Chopin
+%%score { 1 | 2 }
+L:1/8
+M:4/4
+K:Cmin
+V:1 treble 
+V:2 bass 
+V:1
+"^Lento." z2 g2 z2 a2 | z (g2 d- d/e/f/e/ d/e/f/g/ | c2 c>c d2 c>A | G2 G/{/B}A/G/D/ E/C/) z z2 | %4
+V:2
+"^mezza voce" .[C,,C,]2!ped! .[G,EG]2!ped-up! .[C,,C,]2!ped! .[A,EA]2!ped-up! | %1
+ .[=B,,,=B,,]2!ped! .[G,DFG]2!ped-up! .[C,,C,]2!ped! .[G,CEG]2!ped-up! | %2
+ .[A,,,A,,]2!ped! .[CEA]2!ped-up! .[F,,,F,,]2!ped! .[F,CD]2!ped-up! | %3
+ .[G,,,G,,]2!ped! .[F,=B,]2!ped-up! .[C,,,C,,]2 .[E,G,]2 | %4

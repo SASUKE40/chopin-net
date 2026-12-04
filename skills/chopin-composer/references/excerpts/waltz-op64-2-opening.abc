@@ -1,0 +1,19 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op64-2.krn
+T:Waltz in C-sharp minor op. 64, no. 2 (bars 1-8)
+T:Tempo giusto.
+C:Chopin, Fryderyk
+%%score { 1 | 2 }
+L:1/8
+M:3/4
+K:C#min
+V:1 treble nm="Nº. 2."
+V:2 bass 
+V:1
+ [Ge]6 | [^^Fd]6 | z ([FG]!<(!{/B}[FA]z/[FG]/ [Fd]2)!<)! | z ([FG]!<(!{/B}[FA]z/[FG]/!<)! [Ec]2) | %4
+ (([Ec]6 | [D^B]6)) | z [=DE]!<(!{/G}[DF]z/[DE]/!<)! [DB]2 | z [=DE]!<(!{/G}[CF]z/[CE]/ [CA]2!<)! | %8
+V:2
+ C,,2!ped! [G,CE]2 [G,CE]2!ped-up! | D,,2!ped! [D,^A,C]2 [D,A,C]2!ped-up! | %2
+ G,,2!ped! [D,G,^B,]2 [D,G,B,]2!ped-up! | C,2 [G,D]2 [G,C]2 | E,,2!ped! [E,A,]2 [E,A,]2!ped-up! | %5
+ E,,2!ped! [F,A,]2 [F,A,]2!ped-up! | E,,2!ped! G,2 [E,G,]2!ped-up! | %7
+ A,,2!ped! [E,A,]2 [^D,A,]2!ped-up! | %8

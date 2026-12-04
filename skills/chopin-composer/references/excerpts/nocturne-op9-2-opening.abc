@@ -1,0 +1,19 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op9-2.krn
+T:Nocturne in E-flat major op.  9, no. 2 (bars 1-4)
+T:Andante.
+C:Chopin, Fryderyk
+%%score { 1 | 2 }
+L:1/8
+M:12/8
+K:Eb
+V:1 treble 
+V:2 bass 
+V:1
+ g3-"_dolce." (gfg f3 e2) (B | g2"_⚠"!<(! c!<)! c'2 g b3 a2 g) | f3 (g2 d) e3 c3 | %3
+ (Bd')(c' b/a/g/a/)!f!(c/d/ e3) z2 B | %4
+V:2
+ .E,,!ped!([G,E][B,EG])!ped-up!"_⚠""^S" .C,!ped!([A,D]"^S"[C_DA])!ped-up! .E,,!ped!([G,E][B,EG])!ped-up! .D,,!ped!([G,E][B,EG])!ped-up! | %1
+ C,,!ped![G,=E][B,EG]!ped-up! C,!ped![G,E][CEB]!ped-up! F,,!ped![F,_D][B,DE]!ped-up! F,,!ped![F,C][A,CF]!ped-up! | %2
+ B,,!ped![F,D][B,DA]!ped-up! =B,,!ped![G,F][DFG]!ped-up! C,!ped![G,E][CEG]!ped-up! =A,,!ped![_G,E][CE_G]!ped-up! | %3
+ B,,!ped![F,E][B,EA]!ped-up! B,,,!ped![F,D][B,A]!ped-up! E,,[G,E][B,EG] E,[G,E][B,EG] | %4

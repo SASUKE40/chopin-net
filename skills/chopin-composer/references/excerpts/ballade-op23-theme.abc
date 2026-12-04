@@ -1,0 +1,32 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op23.krn
+T:Ballade in G minor op.  23 (bars 8-15)
+T:LARGO.
+C:Chopin, Fryderyk
+%%score { ( 1 2 4 ) | ( 3 5 ) }
+L:1/8
+M:6/4
+K:Gmin
+V:1 treble 
+V:2 treble 
+V:4 treble 
+V:3 bass 
+V:5 bass 
+V:1
+"^Moderato." B6 (z!>(! C!>)!D^FBA | G6) (d6 | c6) z!>(! C!>)!D^FBA | G4 x2 (=E4 x2 | %4
+ ^F4) x2 (z!>(! C!>)!D^FBA | G6) (g6 | f6) (EF Aedz/^c/ | ^c4) x2 d6 | %8
+V:2
+ x6 x C4 x | z2 (.[B,D]2 .[B,D]2) z2 (.[DG]2 .[DG]2) | z2 (.[CEG]2 .[CEG]2) x C4 x | %3
+ z2 (.[B,D]2 .[B,D]2) z2 (.[G,A,^C]2 .[G,A,C]2) | z2 (.[^F,A,D]2 .[F,A,D]2) x C4 x | %5
+ z2 (.[B,D]2 .[B,D]2) z2 (.[GB_d]2 .[GBd]2) | x6 E6 | z2 (.[EFA]2 .[EFA]2) z2 (.[DFB]2 .[DFB]2) | %8
+V:3
+[I:staff -1] x6!ped! x2 D3 x!ped-up! |[I:staff +1] z2 .G,,2 .G,,2 z2 .B,2 .B,2 | %2
+[I:staff -1] x6 x2 D3 x |[I:staff +1] z2 .G,,2 .G,,2 z2 .A,,2 .A,,2 |[I:staff -1] x6 x2 D3 x | %5
+[I:staff +1] z2 .G,,2 .G,,2 z2 .=E2 .E2 |[I:staff -1] z2 (.[Bc]2 .[Bc]2)!>(! x2!>)! A4 | %7
+[I:staff +1] z2 .B,,2 .B,,2 z2 .B,2 .B,2 | %8
+V:4
+ x6 x3 ^F2 x | x12 | x6 x3 ^F2 x | x12 | x6 x3 ^F2 x | x12 | %6
+[I:staff +1] z2 .F2 .F2 z2 (.F,,2 .F,,2) | x12 | %8
+V:5
+ z4 x2 .D,,2 z2 z2 | x12 | z2 .A,2 .A,2 z2 (.D,,2 .D,,2) | x12 | z2 .D,,2 .D,,2 z2 (.D,2 .D,2) | %5
+ x12 | x12 | x12 | %8

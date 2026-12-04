@@ -1,0 +1,170 @@
+[
+ {
+  "name": "nocturne-op9-2-opening",
+  "work_id": "op9-2",
+  "bars": [
+   1,
+   4
+  ],
+  "title": "Nocturne in E-flat major op.  9, no. 2",
+  "note": "Nocturne: 12/8 bass+chord LH, cantabile RH with turns and a 13-note fioritura later; I-IM7 colour, V7/ii.",
+  "source_file": "scores/nifc/op9-2.krn",
+  "abc": "references/excerpts/nocturne-op9-2-opening.abc"
+ },
+ {
+  "name": "nocturne-op27-2-opening",
+  "work_id": "op27-2",
+  "bars": [
+   1,
+   6
+  ],
+  "title": "Nocturne in D-flat major op.  27, no. 2",
+  "note": "Nocturne: wide broken-chord LH spanning a 10th+, sustained pedal, melody in thirds/sixths.",
+  "source_file": "scores/nifc/op27-2.krn",
+  "abc": "references/excerpts/nocturne-op27-2-opening.abc"
+ },
+ {
+  "name": "nocturne-op48-1-opening",
+  "work_id": "op48-1",
+  "bars": [
+   1,
+   4
+  ],
+  "title": "Nocturne in C minor op.  48, no. 1",
+  "note": "Nocturne (minor): chordal LH on off-beats under a declamatory melody.",
+  "source_file": "scores/nifc/op48-1.krn",
+  "abc": "references/excerpts/nocturne-op48-1-opening.abc"
+ },
+ {
+  "name": "mazurka-op7-1-opening",
+  "work_id": "op7-1",
+  "bars": [
+   1,
+   8
+  ],
+  "title": "Mazurka in B-flat major op.  7, no. 1",
+  "note": "Mazurka: dotted-eighth+sixteenth on beat 1, agogic/accent stress on beat 2-3, bass+chords LH, 2-bar units.",
+  "source_file": "scores/nifc/op7-1.krn",
+  "abc": "references/excerpts/mazurka-op7-1-opening.abc"
+ },
+ {
+  "name": "mazurka-op17-4-opening",
+  "work_id": "op17-4",
+  "bars": [
+   1,
+   12
+  ],
+  "title": "Mazurka in A minor op.  17, no. 4",
+  "note": "Mazurka: tonally ambiguous chromatic opening, descending chromatic inner voices, tonic arrives late.",
+  "source_file": "scores/nifc/op17-4.krn",
+  "abc": "references/excerpts/mazurka-op17-4-opening.abc"
+ },
+ {
+  "name": "mazurka-op68-3-opening",
+  "work_id": "op68-3",
+  "bars": [
+   1,
+   8
+  ],
+  "title": "Mazurka N.º 7.",
+  "note": "Mazurka: Lydian #4 colour, drone fifths in LH (folk pedal).",
+  "source_file": "scores/nifc/op68-3.krn",
+  "abc": "references/excerpts/mazurka-op68-3-opening.abc"
+ },
+ {
+  "name": "waltz-op64-2-opening",
+  "work_id": "op64-2",
+  "bars": [
+   1,
+   8
+  ],
+  "title": "Waltz in C-sharp minor op. 64, no. 2",
+  "note": "Waltz: oom-pah-pah LH, melody with appoggiaturas and chromatic neighbour notes.",
+  "source_file": "scores/nifc/op64-2.krn",
+  "abc": "references/excerpts/waltz-op64-2-opening.abc"
+ },
+ {
+  "name": "waltz-op69-2-opening",
+  "work_id": "op69-2",
+  "bars": [
+   1,
+   8
+  ],
+  "title": "Waltz in B minor op. 69, no. 2",
+  "note": "Waltz (minor): elegiac melody, V7/iv and Neapolitan-flavoured turns.",
+  "source_file": "scores/nifc/op69-2.krn",
+  "abc": "references/excerpts/waltz-op69-2-opening.abc"
+ },
+ {
+  "name": "polonaise-op40-1-opening",
+  "work_id": "op40-1",
+  "bars": [
+   1,
+   4
+  ],
+  "title": "Polonaise No. 1",
+  "note": "Polonaise: eighth+two-sixteenths on beat 1, full chords, octave bass, cadence on beat 2-3.",
+  "source_file": "scores/nifc/op40-1.krn",
+  "abc": "references/excerpts/polonaise-op40-1-opening.abc"
+ },
+ {
+  "name": "prelude-op28-4-opening",
+  "work_id": "op28-4",
+  "bars": [
+   1,
+   8
+  ],
+  "title": "Prelude in E minor op.  28, no. 4",
+  "note": "Prelude: chromatic voice-leading in repeated LH chords under a sustained two-note melody.",
+  "source_file": "scores/nifc/op28-4.krn",
+  "abc": "references/excerpts/prelude-op28-4-opening.abc"
+ },
+ {
+  "name": "prelude-op28-7-complete",
+  "work_id": "op28-7",
+  "bars": [
+   1,
+   16
+  ],
+  "title": "Prelude in A major op.  28, no. 7",
+  "note": "Prelude: 16-bar mazurka-rhythm miniature, two 8-bar phrases, V7-I with applied V/ii.",
+  "source_file": "scores/nifc/op28-7.krn",
+  "abc": "references/excerpts/prelude-op28-7-complete.abc"
+ },
+ {
+  "name": "prelude-op28-20-opening",
+  "work_id": "op28-20",
+  "bars": [
+   1,
+   4
+  ],
+  "title": "Prelude in C minor op.  28, no. 20",
+  "note": "Prelude: chorale in full chords, iv-V/V-V and chromatic bass descent.",
+  "source_file": "scores/nifc/op28-20.krn",
+  "abc": "references/excerpts/prelude-op28-20-opening.abc"
+ },
+ {
+  "name": "etude-op10-3-opening",
+  "work_id": "op10-3",
+  "bars": [
+   1,
+   5
+  ],
+  "title": "Etude in E major op.  10, no. 3",
+  "note": "Etude: cantabile top voice with inner-voice accompaniment in the same hand.",
+  "source_file": "scores/nifc/op10-3.krn",
+  "abc": "references/excerpts/etude-op10-3-opening.abc"
+ },
+ {
+  "name": "ballade-op23-theme",
+  "work_id": "op23",
+  "bars": [
+   8,
+   15
+  ],
+  "title": "Ballade in G minor op.  23",
+  "note": "Ballade: 6/4 waltz-like first theme with bass on beat 1 and chords on 3/6.",
+  "source_file": "scores/nifc/op23.krn",
+  "abc": "references/excerpts/ballade-op23-theme.abc"
+ }
+]

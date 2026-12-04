@@ -1,0 +1,22 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op28-20.krn
+T:Prelude in C minor op.  28, no. 20 (bars 1-4)
+T:Largo.
+C:Chopin, Fryderyk
+%%score { 1 | ( 2 3 ) }
+L:1/8
+M:4/4
+K:Cmin
+V:1 treble 
+V:2 bass 
+V:3 bass 
+V:1
+"^Largo."!ff! ([G,CEG]2 [A,CEA]2 [EG]>[DF] [E,G,CE]2) | %1
+ ([E,A,CE]2 [F,A,_DF]2 [CE]>[B,D] [C,E,A,C]2) |!<(! ([D,F,=B,D]2 [=E,G,_B,C=E]2 [A,CG]>F [G,CE]2 | %3
+ [D,^F,CD]2 [G,=B,DG]2 =B>A!<)! [=B,DG]2) | %4
+V:2
+ x4 [G,=B,]2 x2 | x4 [_D,E,G,]2 x2 | [G,,,G,,]2 [C,,,C,,]2 [F,,,F,,]2 [C,,C,]2 | %3
+[I:staff -1] x4 [CD^F]2 x2 | %4
+V:3
+ [C,,C,]2 [F,,,F,,]2 [G,,,G,,]2 [C,,G,,C,]2 | [A,,,A,,]2 [_D,,,_D,,]2 [E,,,E,,]2 [A,,,A,,]2 | x8 | %3
+ [D,,=A,,]2 [G,,,G,,]2 [D,,,D,,]2 [G,,,G,,]2 | %4

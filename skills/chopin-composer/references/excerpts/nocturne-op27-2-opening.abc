@@ -1,0 +1,19 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op27-2.krn
+T:Nocturne in D-flat major op.  27, no. 2 (bars 1-6)
+T:[quarter-dot] 50.
+C:Chopin, Fryderyk
+%%score { 1 | 2 }
+L:1/8
+Q:1/4=75
+M:6/8
+K:Db
+V:1 treble 
+V:2 bass 
+V:1
+"^Lento sostenuto"!p! z6 |"^dol." (f3 ed>F) | A3- (A!<(!df!<)! | b3- b/a/=e/f/c/d/ | (!>!=A6) | %5
+ B3) z/!<(! (c'/b/f/a/!<)!g/) | %6
+V:2
+ (D,,/!ped!F/A,/F/D/F,/) (D,/F/A,/F/D/F,/) | D,/F/A,/F/D/F,/ D,/F/A,/F/D/F,/ | %2
+ D,/F/A,/F/D/F,/ D,/F/A,/F/D/F,/ | D,/F/A,/F/D/F,/ D,/F/A,/F/D/F,/!ped-up! | %4
+ D,,/!ped!G/=A,/G/E/G,/ D,/G/A,/G/E/G,/!ped-up! | D,/!ped!G/B,/G/E/G,/ D,/G/B,/G/E/G,/!ped-up! | %6

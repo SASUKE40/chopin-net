@@ -1,0 +1,27 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op28-7.krn
+T:Prelude in A major op.  28, no. 7 (bars 1-16)
+T:No. 7.
+C:Chopin, Fryderyk
+%%score { 1 | ( 2 3 ) }
+L:1/8
+M:3/4
+K:A
+V:1 treble 
+V:2 bass 
+V:3 bass 
+V:1
+"^⚠" c>d [DGB]2 [DGB]2 | [DGB]4 ([df]2 | [^B^d]>[ce] [ca]2 [ca]2 | [ca]4) ([Ec]2 | %4
+ [C^A]>[D-B] [Fd]2 [F-d]2 | [Fd]4 ([D^G]2) | [DG]>[CA] [Cc]2 [Cc]2 | [Cc]4) (E2- | %8
+ c>d [DGB]2 [DGB]2 | [DGB]4) ([df]2 | x2 [ac']2 [ac']2) |"_⚠" [e^ac']4 [^Ac]2 | %12
+ [^Ac]>[Bd] [Bf]2 [=Af]2 | [Gf]4 ([DG]2 | [DB]>[CA]{/A-} [ca]2 [ca]2 | [Aca]4)"_Fine." z2 |] %16
+V:2
+ E,,2!ped! [E,E]2 [E,E]2 | [E,E]4!ped-up! z2 | A,,2!ped! [A,E]2 [A,E]2 | [A,E]4!ped-up! z2 | %4
+[I:staff -1] x2!ped! D4 | D4!ped-up! x2!ped! |[I:staff +1] A,,,2 [E,A,E]2 [E,A,E]2 | %7
+ [E,A,E]4!ped-up! z2 |[I:staff -1] [EG]2!ped! x4 |[I:staff +1] [E,E]4!ped-up! z2 | %10
+!<(![I:staff -1] [^Bd]>!ped![ce]- [ce]4!ped-up!!<)! |!ped! [^Ac]4!ped-up! x2 | %12
+!ped![I:staff +1] B,,,2 [F,D]2!ped-up! [F,B,D]2 |!ped! [E,B,D]4!ped-up! z2 | %14
+!ped!!ped-up![I:staff -1] x2 A4- |[I:staff +1] [A,E]4 z2 |] %16
+V:3
+ x6 | x6 | x6 | x6 | E,,2 [E,B,]2 [E,B,]2 | [E,B,]4 z2 | x6 | x6 | E,,2 [E,E]2 [E,E]2 | x6 | %10
+ A,,2 [A,EA]2 [A,EA]2 | [F,CEF]4 z2 | x6 | x6 | A,,,2 [E,A,E]2 [E,A,E]2 | x6 |] %16

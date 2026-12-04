@@ -1,0 +1,23 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op40-1.krn
+T:Polonaise No. 1 (bars 1-4)
+T:POLONAISE. No.1.
+C:Chopin, Fryderyk
+Z:Breitkopf & Härtel
+%%score { 1 | 2 }
+L:1/8
+Q:1/4=132
+M:3/4
+K:A
+V:1 treble 
+V:2 bass 
+V:1
+"^Allegro con brio."!f! [A,CA]z/[CE]/!<)! [CE]z/[CE]/ [DF]/[DG]/[DA]/[DB]/!<(! | %1
+ [Cc]>[CA] [CA] (3(G,/!>(!A,/B,/)!>)! .A,.E, | %2
+ [CAc]z/[CA]/!<(! [CA]z/[C^G]/ [CA]/[CAB]/[CAc]/!<)![CAd]/ | %3
+ [^DAf]>[EAe] [EAe] (3(G,/!>(!A,/B,/)!>)! .A,.E, | %4
+V:2
+ [A,,,E,,A,,]!ped!z/[A,,E,A,]/ [A,,E,A,]z/[A,,E,A,]/ [A,,E,B,]/!ped-up![A,,E,B,]/[A,,E,B,]/[A,,E,B,]/ | %1
+ [A,,E,A,]>!ped![A,,E,A,] [A,,E,A,]!ped-up! (3(G,,/A,,/B,,/) .A,,.E,, | %2
+ [A,,,A,,]!ped! z/ [A,,E,A,]/ [A,,E,A,]z/!ped-up![A,,E,A,]/ [A,,E,A,]/!ped![A,,E,A,]/[A,,E,A,]/[A,,E,A,]/!ped-up! | %3
+ [A,,^D,F,^B,]>!ped![E,A,C]!ped-up! [E,A,C] (3(G,,/A,,/B,,/) .A,,.E,, | %4

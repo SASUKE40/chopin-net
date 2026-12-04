@@ -1,0 +1,19 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op28-4.krn
+T:Prelude in E minor op.  28, no. 4 (bars 1-8)
+T:Largo.
+C:Chopin, Fryderyk
+%%score { 1 | 2 }
+L:1/8
+M:2/2
+K:Emin
+V:1 treble nm="N|o. 4."
+V:2 bass 
+V:1
+ B6 c2 | B6 c2 | B6 c2 | B6 _B2 | A6 =B2 | A6 B2 | A6 B>A | A6 !>!^G2- | %8
+V:2
+ [G,B,E][G,B,E][G,B,E][G,B,E] [G,B,E][G,B,E][G,B,E][G,B,E] | %1
+ [F,A,E][F,A,E][F,A,E][F,A,E] [F,A,_E][F,A,E][F,A,E][F,A,E] | %2
+ [=F,A,_E][F,A,E][F,A,E][F,A,E] [F,A,D][F,A,D][F,^G,D][F,G,D] | %3
+"^⚠" !/![E,^G,D]4 [E,=G,D][E,G,D][E,G,^C][E,G,C] |"^⚠" !/![E,G,=C]4 [E,F,C][E,F,C][E,F,C][E,F,C] | %5
+"^⚠" !/![E,F,C]4"^⚠" !/![^D,F,C]4 |"^⚠" !/![=D,F,C]4"^⚠" !/![D,F,C]4 | !/![D,=F,C]4 !/![D,F,B,]4 | %8

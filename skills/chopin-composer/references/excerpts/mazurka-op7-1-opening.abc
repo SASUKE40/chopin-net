@@ -1,0 +1,21 @@
+X:1
+%%source NIFC Chopin First Editions, CC BY 4.0: op7-1.krn
+T:Mazurka in B-flat major op.  7, no. 1 (bars 1-8)
+T:Vivace
+C:Chopin, Fryderyk
+%%score { 1 | 2 }
+L:1/8
+Q:1/4=150
+M:3/4
+K:Bb
+V:1 treble 
+V:2 bass 
+V:1
+"^M.M.   = 50."!f! (Fz/F/ G2 A2 |"^⚠"!<(! Bz/c/ d2 e!<)!f |!ff! gz/a/) !trill(!Tb2!>(! a!>)!g | %3
+"_scherz."!p!{/f} !wedge!b!>(!z/(b/!>)! d4) |{/e} !wedge!g!>(!z/(g/!>)! A4) | %5
+{/B} !wedge!d!>(!z/(d/!>)! =E4) | Fz/!<(!(A/ce!<)!g>)f |{/f} d'!>(!z/c'/!>)!Pb(g f2) | %8
+V:2
+ .F,,2!ped! [F,CE]2 [F,CE]2!ped-up! | .B,,2!ped! [F,B,D]2 .B,,2!ped-up! | %2
+ [E,,E,]2!ped! !arpeggio![G,B,EG]2 z2!ped-up! | .B,,2!ped! [F,B,D]2!ped-up! [F,B,D]2 | %4
+ .F,,2!ped! [F,CE]2!ped-up! [F,CE]2 | .B,,2!ped! [F,B,D]2!ped-up! [F,B,D]2 | %6
+ .F,,2!ped! [F,E]2 [F,A,E]2!ped-up! | .B,,2!ped! [F,B,D]2 [F,B,D]2!ped-up! | %8
