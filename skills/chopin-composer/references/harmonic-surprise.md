@@ -26,17 +26,17 @@ Thus, use the numbers as a guide, not as a proof.
 
 | Measure | Lyrical p10 / p50 / p90 | Ballades p50 | C minor before | C minor after |
 | --- | --- | --- | --- | --- |
-| Mean surprise of a chord change (bits) | 4.90 / 6.13 / 6.65 | 6.09 | 5.34 | 5.83 |
-| Surprising changes, per 10 bars | 1.08 / 2.01 / 3.88 | 1.73 | **0.89** | 1.37 |
-| Longest span without a surprising change (bars) | 10.5 / 18.5 / 51.5 | 31 | 42 | 26 |
-| Share of chromatic chords | 0.35 / 0.44 / 0.54 | 0.41 | **0.32** | 0.37 |
-| Key changes, per 10 bars | 0.58 / 1.27 / 1.63 | 1.42 | 1.37 | 1.53 |
-| dim7 chords, per 10 bars | 0.00 / 0.49 / 1.69 | 0.97 | 0.24 | 0.40 |
+| Mean surprise of a chord change (bits) | 4.90 / 6.13 / 6.65 | 6.09 | 5.34 | 5.79 |
+| Surprising changes, per 10 bars | 1.08 / 2.01 / 3.88 | 1.73 | **0.89** | 1.13 |
+| Longest span without a surprising change (bars) | 10.5 / 18.5 / 51.5 | 31 | 42 | 21 |
+| Share of chromatic chords | 0.35 / 0.44 / 0.54 | 0.41 | **0.32** | 0.36 |
+| Key changes, per 10 bars | 0.58 / 1.27 / 1.63 | 1.42 | 1.37 | 1.45 |
+| dim7 chords, per 10 bars | 0.00 / 0.49 / 1.69 | 0.97 | 0.24 | 0.16 |
 | Neapolitan chords, per 10 bars | 0.00 / 0.22 / 0.62 | 0.05 | 0.24 | 0.48 |
-| dim7 chains, per 10 bars | 0.00 / 0.00 / 0.22 | 0.10 | 0.00 | 0.16 |
+| dim7 chains, per 10 bars | 0.00 / 0.00 / 0.22 | 0.10 | 0.00 | 0.00 |
 | Deceptive cadences, per 10 bars | 0.00 / 0.00 / 0.34 | 0.10 | 0.08 | 0.08 |
 
-"Before" is `pieces/ballade-in-c-minor.abc` with the free melody and the old left hand. "After" is the version with the new left hand and the revised harmony.
+"Before" is `pieces/ballade-in-c-minor.abc` with the free melody and the old left hand. "After" is the version with the new left hand, the revised harmony and fewer surprises before the climax.
 A value in **bold** is outside the Chopin range on the "too plain" side.
 
 Surprising changes, per 10 bars, median for each genre: Ballade 1.73, Nocturne 2.29, Impromptu 2.16, Scherzo 1.99, Mazurka 1.66, Prelude 1.76, Etude 2.17.
@@ -105,7 +105,7 @@ The coda (1.91) and the introduction (2.00) also have many. See the section tabl
 - **Deceptive bass at a join.** End a section on V7 of the new key. Start the next section on VI (for example C7, then a D-flat chord in F minor). The melody can stay the same; only the bass changes.
 - **Neapolitan sixth before a cadence.** Put bII6 (a D-flat chord over F, in C minor) on the second half of the bar before V. Keep the melody on F or A-flat.
 - **Applied dominant in a melody pause.** Change iv or ii into V/V (for example a D major chord over A natural in C minor). Let a middle voice move down by semitones (A-flat, G, F-sharp).
-- **dim7 chain in the development.** Follow one dim7 chord with a different dim7 chord (B-D-F-A-flat, then F-sharp-A-C-E-flat). Move the bass by a semitone (G, A-flat, F-sharp).
+- **dim7 chain in the development.** Follow one dim7 chord with a different dim7 chord (B-D-F-A-flat, then F-sharp-A-C-E-flat). Move the bass by a semitone (G, A-flat, F-sharp). In the 8 bars before the climax, keep a dominant pedal below the chain.
 - **Chromatic-mediant shift at the apotheosis end.** Go from I to bVI (E major to C major) without a pivot chord.
 - **Tritone substitute in the coda.** After V, go to a major seventh chord on bII (G, then D-flat major seventh) before the final cadence.
 - **Theme return on VI.** Start the reprise on a VI chord with viio7 above it, not on the tonic. The tonic comes 2 to 4 bars later.
@@ -126,12 +126,15 @@ The coda (1.91) and the introduction (2.00) also have many. See the section tabl
 | 23-27 | Bass C, C-sharp, D, E-flat, E natural | rising chromatic bass |
 | 28 | D-flat chord after C7 | bII after V7/iv, surprising change |
 | 45 | D-flat bass after the C7 of bar 44, at the start of the development | deceptive bass at a join |
-| 55-56 | B dim7 over A-flat, then F-sharp dim7 over F-sharp | dim7 chain |
+| 49 | B-flat bass under the G minor sequence | stepwise bass, no surprise in the stretto |
+| 54-57 | G pedal under B dim7 (G7 with a flat ninth), then D-sharp dim7 over F-sharp | clear dominant before the climax |
 | 69 | Reprise on A-flat (VI) with B dim7 | theme return on VI |
+| 96 | D-flat chord over the G pedal, under the LH recitative | Neapolitan colour in the pause join |
 | 109 | D-flat bass after G | tritone substitute in the coda (the model does not flag it) |
+| 113, 122 | D-flat bass after C; D-flat chord before the last V | Neapolitan in the coda |
 
-After the change, the surprising changes are at bars 9, 17, 27, 28, 37, 45, 47, 48, 49, 51, 56, 69, 74, 91 and 117.
-The share near key changes is 0.94. The share in the 8 bars before the highest melody note is 0.35, which is higher than in Chopin (0.05). The highest note is at the end of the development stretto, so the development surprises (bars 49-56) count there. In a new piece, keep the last 8 bars before the highest note on a clear dominant.
+After the change, the surprising changes are at bars 9, 17, 27, 28, 37, 45, 51, 57, 69, 74, 91, 96, 117 and 122.
+The highest melody note is at bar 56, at the end of the development stretto. In the first revision, 6 of 17 surprises (0.35) were in bars 48-56. Now 1 of 14 (0.07) is there, at bar 51; Chopin has 0.05. We moved the surprises to the pause join (bar 96) and the coda (bar 122). The stretto keeps its rhythm, dynamics and dim7 arpeggios, but now has a G pedal below. In a new piece, keep the last 8 bars before the highest note on a clear dominant.
 
 ## Targets of the harmony check
 
