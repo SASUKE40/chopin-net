@@ -60,7 +60,6 @@ main {
   gap: clamp(14px, 2.5vw, 24px);
 }
 
-body.detail .grid { display: none; }
 
 .card {
   position: relative;
@@ -124,6 +123,8 @@ body.detail .grid { display: none; }
 
 /* ---------- detail ---------- */
 
+/* Hidden views keep their layout (no display: none), so abcjs can measure the SVG. */
+body.detail .grid,
 body:not(.detail) .stage,
 .stage > .piece:not(.current) {
   position: absolute;

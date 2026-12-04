@@ -33,8 +33,8 @@ function pauseOthers(except) {
   for (const e of entries.values()) if (e.player && e.player !== except) e.player.pause();
 }
 
-// The card heading already names the piece, so drop header text fields
-// (title, composer, rhythm, origin, notes...) that abcjs would engrave above the staff.
+// The card heading shows the title. Remove the header text fields that abcjs
+// puts above the staff (title, composer, rhythm, notes and other fields).
 function withoutHeaderText(abc, { dropTempo = false } = {}) {
   const lines = abc.split(/\r?\n/);
   const k = lines.findIndex((l) => /^K:/.test(l));
@@ -56,7 +56,7 @@ function gridCard(piece) {
   return { node, thumb: node.querySelector(".thumb"), button: node.querySelector(".play") };
 }
 
-// Renders the whole tune narrowly, then crops the SVG to its first system.
+// Render the full tune in a narrow width. Then crop the SVG to the first system.
 function abcThumbnail(thumb, abcText) {
   const target = document.createElement("div");
   thumb.replaceChildren(target);
@@ -207,11 +207,12 @@ class BasePlayer {
   }
 }
 
-class AbcPlayer extends BasePlayer {
-  constructor(entry, ui) {
-    super(entry, ui);
+class AbcScore {
+  constructor(ui, abcText, isVisible) {
+    this.ui = ui;
+    this.isVisible = isVisible;
     const layout = scoreLayout(ui.score.clientWidth || stage.clientWidth || window.innerWidth);
-    [this.visual] = ABCJS.renderAbc(ui.score, withoutHeaderText(entry.abcText), {
+    [this.visual] = ABCJS.renderAbc(ui.score, withoutHeaderText(abcText), {
       add_classes: true,
       responsive: "resize",
       staffwidth: layout.staffwidth,
@@ -219,22 +220,21 @@ class AbcPlayer extends BasePlayer {
       paddingleft: 0,
       paddingright: 0,
     });
-    this.baseBpm = Math.round(this.visual.getBpm()) || 100;
-    this.synth = new ABCJS.synth.SynthController();
-    this.synth.setTune(this.visual, false, { soundFontUrl: PIANO_SOUNDFONT, program: 0 });
     this.svg = ui.score.querySelector("svg");
     this.lit = [];
     this.cursor = null;
+  }
 
-    const self = this;
-    this.synth.cursorControl = {
-      beatSubdivisions: 4,
-      onStart() { self.ensureCursor(); },
-      onBeat(beat, total) { setProgress(ui, total ? beat / total : 0); },
-      onEvent(ev) { self.highlight(ev); },
-      onFinished() { self.clearHighlight(); self.updateState(); setProgress(ui, 0); },
-    };
-    bindControls(ui, this);
+  bpm() {
+    return Math.round(this.visual.getBpm()) || 100;
+  }
+
+  // abcjs adds midiPitches to the timing events only after setUpAudio().
+  noteEvents() {
+    this.visual.setUpAudio();
+    return new ABCJS.TimingCallbacks(this.visual, {}).noteTimings.filter(
+      (e) => e.type === "event" && e.elements?.length && e.midiPitches?.length,
+    );
   }
 
   ensureCursor() {
@@ -246,6 +246,7 @@ class AbcPlayer extends BasePlayer {
 
   highlight(ev) {
     if (ev.measureStart && ev.left === null) return;
+    this.ensureCursor();
     for (const n of this.lit) n.classList.remove("abcjs-highlight");
     this.lit = (ev.elements || []).flat();
     for (const n of this.lit) n.classList.add("abcjs-highlight");
@@ -256,7 +257,7 @@ class AbcPlayer extends BasePlayer {
       this.cursor.setAttribute("y2", ev.top + ev.height);
     }
     const first = this.lit[0];
-    if (first && this.visible()) {
+    if (first && this.isVisible()) {
       const r = first.getBoundingClientRect();
       const top = this.ui.node.querySelector(".controls").getBoundingClientRect().bottom;
       if (r.top < top || r.bottom > window.innerHeight) {
@@ -265,10 +266,29 @@ class AbcPlayer extends BasePlayer {
     }
   }
 
-  clearHighlight() {
+  clear() {
     for (const n of this.lit) n.classList.remove("abcjs-highlight");
     this.lit = [];
     if (this.cursor) for (const a of ["x1", "x2", "y1", "y2"]) this.cursor.setAttribute(a, 0);
+  }
+}
+
+class AbcPlayer extends BasePlayer {
+  constructor(entry, ui) {
+    super(entry, ui);
+    this.score = new AbcScore(ui, entry.abcText, () => this.visible());
+    this.baseBpm = this.score.bpm();
+    this.synth = new ABCJS.synth.SynthController();
+    this.synth.setTune(this.score.visual, false, { soundFontUrl: PIANO_SOUNDFONT, program: 0 });
+
+    const self = this;
+    this.synth.cursorControl = {
+      beatSubdivisions: 4,
+      onBeat(beat, total) { setProgress(ui, total ? beat / total : 0); },
+      onEvent(ev) { self.score.highlight(ev); },
+      onFinished() { self.score.clear(); self.updateState(); setProgress(ui, 0); },
+    };
+    bindControls(ui, this);
   }
 
   updateState() {
@@ -310,7 +330,6 @@ class AbcPlayer extends BasePlayer {
     this.mark("loading", true);
     try {
       await this.synth.setWarp(warp);
-      this.ensureCursor();
     } finally {
       this.mark("loading", false);
       this.updateState();
@@ -330,34 +349,118 @@ function loadMidiBundle() {
   return midiBundle;
 }
 
+// Find the MIDI onset time (in seconds) for each score event. Then the highlight
+// follows the rubato of the performance. The match uses the pitch and the order
+// of the events. If an event has no match, interpolate its time from the
+// matched events before and after it.
+function alignScoreToMidi(events, notes) {
+  const sorted = [...notes].sort((a, b) => a.startTime - b.startTime);
+  const clusters = [];
+  for (const n of sorted) {
+    const last = clusters[clusters.length - 1];
+    if (last && n.startTime - last.time < 0.06) last.pitches.add(n.pitch);
+    else clusters.push({ time: n.startTime, pitches: new Set([n.pitch]) });
+  }
+  const times = new Array(events.length).fill(null);
+  let c = 0;
+  events.forEach((ev, i) => {
+    const pitches = ev.midiPitches.map((p) => p.pitch);
+    for (let k = c; k < Math.min(clusters.length, c + 8); k++) {
+      if (pitches.some((p) => clusters[k].pitches.has(p))) {
+        times[i] = clusters[k].time;
+        c = k + 1;
+        return;
+      }
+    }
+  });
+  const anchors = times.flatMap((t, i) => (t === null ? [] : [i]));
+  const totalMs = events.length ? events[events.length - 1].milliseconds || 1 : 1;
+  const totalS = sorted.length ? sorted[sorted.length - 1].startTime : 0;
+  return events.map((ev, i) => {
+    if (times[i] !== null) return { ev, time: times[i] };
+    if (!anchors.length) return { ev, time: (ev.milliseconds / totalMs) * totalS };
+    const prev = [...anchors].reverse().find((a) => a < i);
+    const next = anchors.find((a) => a > i);
+    const msOf = (j) => events[j].milliseconds;
+    if (prev === undefined) return { ev, time: Math.max(0, times[next] - (msOf(next) - ev.milliseconds) / 1000) };
+    if (next === undefined) return { ev, time: times[prev] + (ev.milliseconds - msOf(prev)) / 1000 };
+    const f = (ev.milliseconds - msOf(prev)) / (msOf(next) - msOf(prev) || 1);
+    return { ev, time: times[prev] + f * (times[next] - times[prev]) };
+  });
+}
+
+// Play the .mid file of the piece with the Salamander piano and the sustain
+// pedal (CC64). If the piece has an ABC score, show the score and highlight it
+// in MIDI time. If not, show a staff that is made from the MIDI.
 class MidiPlayer extends BasePlayer {
   constructor(entry, ui) {
     super(entry, ui);
     this.original = null;
+    this.warp = 100;
+    this.timeline = [];
+    this.litIndex = -1;
     this.player = document.createElement("midi-player");
     this.player.setAttribute("sound-font", MIDI_SOUNDFONT);
-    this.visualizer = document.createElement("midi-visualizer");
-    this.visualizer.setAttribute("type", "staff");
-    ui.score.append(this.visualizer, this.player);
-    this.player.addVisualizer(this.visualizer);
-    this.ready = new Promise((resolve) => this.player.addEventListener("load", resolve, { once: true }));
-    this.ready.then(() => {
-      this.original = this.player.noteSequence;
-      const qpm = this.original.tempos?.[0]?.qpm;
-      if (qpm) this.baseBpm = Math.round(qpm);
-      this.visualizer.noteSequence = this.original;
-      this.showTempo();
-    });
+    if (entry.abcText) {
+      this.score = new AbcScore(ui, entry.abcText, () => this.visible());
+      this.baseBpm = this.score.bpm();
+      ui.score.append(this.player);
+    } else {
+      this.visualizer = document.createElement("midi-visualizer");
+      this.visualizer.setAttribute("type", "staff");
+      ui.score.append(this.visualizer, this.player);
+      this.player.addVisualizer(this.visualizer);
+    }
     this.player.addEventListener("start", () => { this.updateState(); this.tick(); });
     this.player.addEventListener("stop", (e) => {
       this.updateState();
       if (e.detail?.finished) {
         this.player.currentTime = 0;
         setProgress(ui, 0);
+        this.score?.clear();
+        this.litIndex = -1;
       }
     });
-    this.player.src = entry.piece.midi;
+    this.player.addEventListener("note", (e) => this.follow(e.detail.note));
+    this.ready = this.init(entry.piece.midi);
     bindControls(ui, this);
+  }
+
+  nextLoad() {
+    return new Promise((resolve) => this.player.addEventListener("load", resolve, { once: true }));
+  }
+
+  async init(url) {
+    const loaded = this.nextLoad();
+    this.player.src = url;
+    await loaded;
+    const sustained = window.core.sequences.applySustainControlChanges(this.player.noteSequence);
+    this.original = sustained;
+    const reloaded = this.nextLoad();
+    this.player.noteSequence = sustained;
+    await reloaded;
+    if (this.score) {
+      this.timeline = alignScoreToMidi(this.score.noteEvents(), sustained.notes);
+    } else {
+      const qpm = sustained.tempos?.[0]?.qpm;
+      if (qpm) this.baseBpm = Math.round(qpm);
+      this.visualizer.noteSequence = sustained;
+    }
+    this.showTempo();
+  }
+
+  follow(note) {
+    if (!this.score || !this.timeline.length) return;
+    const t = (note.startTime * this.warp) / 100 + 0.02;
+    let lo = 0, hi = this.timeline.length - 1, idx = -1;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      if (this.timeline[mid].time <= t) { idx = mid; lo = mid + 1; } else hi = mid - 1;
+    }
+    if (idx >= 0 && idx !== this.litIndex) {
+      this.litIndex = idx;
+      this.score.highlight(this.timeline[idx].ev);
+    }
   }
 
   tick() {
@@ -374,8 +477,11 @@ class MidiPlayer extends BasePlayer {
     if (this.player.playing) return this.pause();
     pauseOthers(this);
     this.mark("loading", true);
-    await this.ready;
-    this.mark("loading", false);
+    try {
+      await this.ready;
+    } finally {
+      this.mark("loading", false);
+    }
     this.player.start();
   }
 
@@ -392,6 +498,7 @@ class MidiPlayer extends BasePlayer {
     const f = Math.max(0, Math.min(1, fraction));
     setProgress(this.ui, f);
     if (this.player.duration) this.player.currentTime = f * this.player.duration;
+    this.litIndex = -1;
   }
 
   async setTempo(warp) {
@@ -405,33 +512,44 @@ class MidiPlayer extends BasePlayer {
       n.startTime *= scale;
       n.endTime *= scale;
     }
+    for (const cc of ns.controlChanges || []) cc.time *= scale;
     for (const t of ns.tempos || []) {
       t.time *= scale;
       t.qpm /= scale;
     }
     ns.totalTime *= scale;
-    this.ready = new Promise((resolve) => this.player.addEventListener("load", resolve, { once: true }));
+    this.warp = warp;
+    this.ready = this.nextLoad();
     this.player.noteSequence = ns;
     await this.ready;
-    this.visualizer.noteSequence = ns;
+    if (this.visualizer) this.visualizer.noteSequence = ns;
     this.seek(pos);
-    if (wasPlaying) this.player.start();
+    if (wasPlaying) {
+      // After the old player stops, Tone.Transport stays "started" for a short time.
+      await new Promise((r) => setTimeout(r, 250));
+      this.player.start();
+    }
   }
 }
 
-// Detail views are built on first use (opening the piece or quick play from its
-// card) and kept in the stage, laid out but hidden, so abcjs can measure them.
+function loadAbcText(entry) {
+  entry.abcLoading ??= entry.piece.abc
+    ? fetch(entry.piece.abc).then((r) => r.text()).then((t) => (entry.abcText = t))
+    : Promise.resolve(null);
+  return entry.abcLoading;
+}
+
+// Make a detail view only when it is necessary: when you open the piece or
+// click Play on its card. The stage is hidden but keeps its layout, so abcjs
+// can measure the SVG.
 async function ensurePlayer(entry) {
   if (entry.player) return entry.player;
   entry.building ??= (async () => {
+    await loadAbcText(entry);
+    if (entry.piece.midi) await loadMidiBundle();
     const ui = detailView(entry.piece);
     stage.appendChild(ui.node);
-    if (entry.piece.abc) {
-      entry.player = new AbcPlayer(entry, ui);
-    } else {
-      await loadMidiBundle();
-      entry.player = new MidiPlayer(entry, ui);
-    }
+    entry.player = entry.piece.midi ? new MidiPlayer(entry, ui) : new AbcPlayer(entry, ui);
     entry.ui = ui;
     return entry.player;
   })();
@@ -466,13 +584,12 @@ async function route() {
 
 async function main() {
   const { pieces } = await fetch("pieces/manifest.json", { cache: "no-cache" }).then((r) => r.json());
-  const needsMidi = pieces.some((p) => !p.abc && p.midi);
-  if (needsMidi) loadMidiBundle();
+  if (pieces.some((p) => p.midi)) loadMidiBundle();
 
   for (const piece of pieces) {
     const card = gridCard(piece);
     grid.appendChild(card.node);
-    const entry = { piece, card, player: null, ui: null, abcText: null };
+    const entry = { piece, card, player: null, ui: null, abcText: null, abcLoading: null };
     entries.set(piece.id, entry);
     card.button.addEventListener("click", async () => {
       const player = await ensurePlayer(entry);
@@ -486,8 +603,7 @@ async function main() {
   for (const entry of entries.values()) {
     const { piece, card } = entry;
     if (piece.abc) {
-      entry.abcText = await fetch(piece.abc).then((r) => r.text());
-      abcThumbnail(card.thumb, entry.abcText);
+      abcThumbnail(card.thumb, await loadAbcText(entry));
     } else if (piece.midi) {
       loadMidiBundle().then(() => midiThumbnail(card.thumb, piece.midi)).catch(() => {});
     }
