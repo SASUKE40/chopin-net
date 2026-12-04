@@ -39,7 +39,10 @@ function withoutHeaderText(abc, { dropTempo = false } = {}) {
   const lines = abc.split(/\r?\n/);
   const k = lines.findIndex((l) => /^K:/.test(l));
   const fields = dropTempo ? /^[TCRAOSNZHBDGFQ]:/ : /^[TCRAOSNZHBDGF]:/;
-  return lines.filter((l, i) => i > k || !fields.test(l)).join("\n");
+  return lines
+    .filter((l, i) => i > k || !fields.test(l))
+    .map((l) => (/^V:|\[V:/.test(l) ? l.replace(/\s+(?:name|nm|subname|snm)\s*=\s*("[^"]*"|[^\s\]]+)/g, "") : l))
+    .join("\n");
 }
 
 /* ---------- grid ---------- */
@@ -173,11 +176,23 @@ function bindControls(ui, player) {
   player.showTempo();
 }
 
+// The zoom is the CSS width of one abcjs unit. Phones use a smaller zoom, so
+// that two measures fit on one line and the notes stay large enough to read.
 function scoreLayout(width) {
-  if (width < 520) return { staffwidth: Math.max(280, width - 24), measures: 2 };
-  if (width < 760) return { staffwidth: width - 40, measures: 3 };
-  return { staffwidth: Math.min(860, width - 56), measures: 4 };
+  if (width < 520) return { zoom: 0.78, measures: 2 };
+  if (width < 760) return { zoom: 0.9, measures: 3 };
+  return { zoom: 1, measures: 4 };
 }
+
+function contentWidth(el) {
+  const cs = getComputedStyle(el);
+  return Math.floor(el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight));
+}
+
+const debounce = (fn, ms) => {
+  let t;
+  return () => { clearTimeout(t); t = setTimeout(fn, ms); };
+};
 
 class BasePlayer {
   constructor(entry, ui) {
@@ -202,6 +217,22 @@ class BasePlayer {
     return current === this.entry;
   }
 
+  // If the score width changed (resize or rotation), render the score again.
+  // During playback, wait until playback stops.
+  relayout() {
+    if (!this.score?.needsRender()) return;
+    if (this.isPlaying()) {
+      this.pendingLayout = true;
+      return;
+    }
+    this.pendingLayout = false;
+    this.applyLayout();
+  }
+
+  afterStop() {
+    if (this.pendingLayout) setTimeout(() => this.relayout());
+  }
+
   showTempo() {
     this.ui.tempoOut.value = String(Math.round((this.baseBpm * Number(this.ui.tempo.value)) / 100));
   }
@@ -210,19 +241,39 @@ class BasePlayer {
 class AbcScore {
   constructor(ui, abcText, isVisible) {
     this.ui = ui;
+    this.abc = withoutHeaderText(abcText);
     this.isVisible = isVisible;
-    const layout = scoreLayout(ui.score.clientWidth || stage.clientWidth || window.innerWidth);
-    [this.visual] = ABCJS.renderAbc(ui.score, withoutHeaderText(abcText), {
+    this.render();
+  }
+
+  // Each line of music is a separate small SVG. On phones, one very tall SVG
+  // for a long piece can show as blank.
+  render() {
+    const width = contentWidth(this.ui.score) || contentWidth(stage) || window.innerWidth;
+    const { zoom, measures } = scoreLayout(width);
+    this.width = width;
+    this.lit = [];
+    this.cursor = null;
+    [this.visual] = ABCJS.renderAbc(this.ui.score, this.abc, {
       add_classes: true,
-      responsive: "resize",
-      staffwidth: layout.staffwidth,
-      wrap: { minSpacing: 1.6, maxSpacing: 2.6, preferredMeasuresPerLine: layout.measures },
+      oneSvgPerLine: true,
+      staffwidth: Math.round(width / zoom),
+      wrap: { minSpacing: 1.6, maxSpacing: 2.6, preferredMeasuresPerLine: measures },
       paddingleft: 0,
       paddingright: 0,
     });
-    this.svg = ui.score.querySelector("svg");
-    this.lit = [];
-    this.cursor = null;
+    for (const svg of this.ui.score.querySelectorAll("svg")) {
+      const vb = svg.viewBox.baseVal;
+      svg.removeAttribute("width");
+      svg.removeAttribute("height");
+      if (vb?.width) svg.style.aspectRatio = `${vb.width} / ${vb.height}`;
+      svg.parentElement.style.height = "";
+    }
+  }
+
+  needsRender() {
+    const width = contentWidth(this.ui.score);
+    return width > 0 && Math.abs(width - this.width) > 4;
   }
 
   bpm() {
@@ -237,20 +288,18 @@ class AbcScore {
     );
   }
 
-  ensureCursor() {
-    if (this.cursor || !this.svg) return;
-    this.cursor = document.createElementNS("http://www.w3.org/2000/svg", "line");
-    this.cursor.setAttribute("class", "abcjs-cursor");
-    this.svg.appendChild(this.cursor);
-  }
-
   highlight(ev) {
     if (ev.measureStart && ev.left === null) return;
-    this.ensureCursor();
     for (const n of this.lit) n.classList.remove("abcjs-highlight");
     this.lit = (ev.elements || []).flat();
     for (const n of this.lit) n.classList.add("abcjs-highlight");
-    if (this.cursor) {
+    const svg = this.lit[0]?.closest("svg");
+    if (svg) {
+      if (!this.cursor) {
+        this.cursor = document.createElementNS("http://www.w3.org/2000/svg", "line");
+        this.cursor.setAttribute("class", "abcjs-cursor");
+      }
+      if (this.cursor.parentNode !== svg) svg.appendChild(this.cursor);
       this.cursor.setAttribute("x1", ev.left - 2);
       this.cursor.setAttribute("x2", ev.left - 2);
       this.cursor.setAttribute("y1", ev.top);
@@ -278,21 +327,37 @@ class AbcPlayer extends BasePlayer {
     super(entry, ui);
     this.score = new AbcScore(ui, entry.abcText, () => this.visible());
     this.baseBpm = this.score.bpm();
-    this.synth = new ABCJS.synth.SynthController();
-    this.synth.setTune(this.score.visual, false, { soundFontUrl: PIANO_SOUNDFONT, program: 0 });
+    this.makeSynth(100, 0);
+    bindControls(ui, this);
+  }
 
+  makeSynth(warp, percent) {
+    const ui = this.ui;
     const self = this;
+    this.synth = new ABCJS.synth.SynthController();
+    this.synth.warp = warp;
+    this.synth.setTune(this.score.visual, false, { soundFontUrl: PIANO_SOUNDFONT, program: 0 });
+    this.synth.percent = percent;
     this.synth.cursorControl = {
       beatSubdivisions: 4,
       onBeat(beat, total) { setProgress(ui, total ? beat / total : 0); },
       onEvent(ev) { self.score.highlight(ev); },
       onFinished() { self.score.clear(); self.updateState(); setProgress(ui, 0); },
     };
-    bindControls(ui, this);
+  }
+
+  isPlaying() {
+    return this.synth.isStarted;
+  }
+
+  applyLayout() {
+    this.score.render();
+    this.makeSynth(this.synth.warp, this.synth.percent || 0);
   }
 
   updateState() {
     this.setPlayingState(this.synth.isStarted);
+    if (!this.synth.isStarted) this.afterStop();
   }
 
   async toggle() {
@@ -469,8 +534,19 @@ class MidiPlayer extends BasePlayer {
     requestAnimationFrame(() => this.tick());
   }
 
+  isPlaying() {
+    return !!this.player.playing;
+  }
+
+  applyLayout() {
+    this.score.render();
+    this.litIndex = -1;
+    if (this.original) this.timeline = alignScoreToMidi(this.score.noteEvents(), this.original.notes);
+  }
+
   updateState() {
     this.setPlayingState(!!this.player.playing);
+    if (!this.player.playing) this.afterStop();
   }
 
   async toggle() {
@@ -597,7 +673,23 @@ async function main() {
     });
   }
 
+  // iOS Safari starts Web Audio only from a user gesture. The MIDI player
+  // starts later (after an await), so resume the Tone.js context on each tap
+  // until it runs. Tone.start() does nothing if WebKit reports "interrupted".
+  const unlockAudio = () => {
+    const raw = window.Tone?.getContext().rawContext;
+    if (raw && raw.state !== "running") raw.resume().catch(() => {});
+  };
+  document.addEventListener("touchend", unlockAudio, { capture: true, passive: true });
+  document.addEventListener("click", unlockAudio, { capture: true });
+
   window.addEventListener("hashchange", route);
+  window.addEventListener(
+    "resize",
+    debounce(() => {
+      for (const e of entries.values()) e.player?.relayout();
+    }, 200),
+  );
   route();
 
   for (const entry of entries.values()) {
