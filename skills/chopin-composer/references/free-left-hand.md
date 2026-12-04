@@ -129,19 +129,19 @@ Write a middle melody in its own voice. Then the score shows it clearly, and the
 %%score { (1 3) | (2 4) }
 V:1 clef=treble      % melody
 V:2 clef=bass        % bass and chords
-V:3 clef=treble      % alto: a middle melody in the RH (optional)
-V:4 clef=bass        % tenor: a middle melody in the LH
+V:3 clef=treble perform=mid   % alto: a middle melody in the RH (optional)
+V:4 clef=bass perform=mid     % tenor: a middle melody in the LH
 ```
 
 - Write the same number of bars in each voice. Use the invisible rest `x6` (6/8) where the voice has no notes.
 - Repeat each inline `[K:]` and `[M:]` change in each voice.
-- Put `!>!` on the first note of each entry of the middle voice.
+- Put `perform=mid` on the `V:` line of the middle voice. Do not put `!>!` on its entries; the renderer makes each entry louder.
+- Do not write the word `middle` or `role=middle` on a `V:` line. abcjs reads `middle` as a clef property and stops with an error.
 - Do not cross the voices. The tenor must stay above the bass and below the RH; the alto must stay below the melody.
 
-`scripts/perform/perform.py` gives a middle voice the role "inner".
-It plays it louder than the chords only because of the `!>!` marks and the bass and chord positions.
-In `pieces/ballade-in-c-minor.abc`, the tenor is 2.5 velocity steps above the chords (mean of the bars). It is above them in 93% of bars, and 8.2 steps below the melody.
-A request for a "middle" role in the renderer is open. Until then, keep the `!>!` marks.
+`scripts/perform/perform.py` gives a voice with `perform=mid` the role "middle" (see "Middle voices" in `scripts/perform/README.md`).
+It plays the middle voice between the melody and the chords of the same hand, and makes each entry louder by 2.
+In `pieces/ballade-in-c-minor.abc`, the tenor has no `!>!` marks. It is 5.7 velocity steps above the chords and 5.1 steps below the melody (mean of the bars). This order is true in all 27 bars with a tenor.
 
 ## Annotated examples from our Ballade in C minor
 
@@ -161,7 +161,7 @@ In bar 17 the tenor goes down A-flat, G, F-sharp, and the bass goes to A natural
 
 ```
 V:1  g3- g/f/ =e/f/ a/g/ | f2- f/e/ d3/2 ^c/ d | {d}e2 f/g/ c'3- | c'/=b/ d'/c'/ =b/a/ g2 z |
-V:4  !>!G,3 B,3          | A,2 A,/G,/ ^F,3     | B,2 A,/G,/ A,3   | F,2 G, A,=B, D           |
+V:4  G,3 B,3             | A,2 A,/G,/ ^F,3     | B,2 A,/G,/ A,3   | F,2 G, A,=B, D           |
 V:2  C,,G,,=E, =E,,G,,C, | F,,C,F, =A,,D,^F,   | G,,E,B,, A,,E,C, | G,,D,=B,, G,,=B,,D,      |
 ```
 
@@ -176,7 +176,7 @@ C,,G,,E, C,,G,E | ^C,,G,,=E, ^C,,B,=E | D,,A,,F, D,,CF | E,,B,,E, E,,B,E | [=E,,
 
 ```
 V:1  z [Cc] [Ff]3 [=E=e] | [Aa]3/2 [Gg]/ [Ff] [=E=e]2 [Gg] | z [Dd] [Gg]3 [^F^f]   | [Bb]2- [Bb]/[=A=a]/ [Gg] [^F^f] [=A=a] |
-V:4  x6                  | z !>!C, F,3 =E,                 | B,3/2 =A,/ G, ^F,2 =A, | z !>!D, G,3 ^F,                      |
+V:4  x6                  | z C, F,3 =E,                    | B,3/2 =A,/ G, ^F,2 =A, | z D, G,3 ^F,                         |
 ```
 
 **Pause before the coda, bars 95-98: the LH takes the melody.** The RH plays one soft chord in each bar. The LH answers in the rests.
@@ -202,7 +202,7 @@ V:2  G,,3 =B,,/C,/ D,/E,/ D,/C,/ | [G,,E,]3 F,/E,/ D,/C,/ =B,, | [G,,D,]3 ^F,,/G
 
 1. Find the places where the rule allows a middle melody (T1 variation, development, T2 apotheosis, coda).
 2. Write a line by step against the melody: it moves when the melody holds a note.
-3. Put it in its own voice (`V:4` tenor or `V:3` alto) with `!>!` on its first note.
+3. Put it in its own voice (`V:4` tenor or `V:3` alto) with `perform=mid` on the `V:` line.
 4. Make the bass and chords simpler under it: remove the chord note that doubles it.
 5. End it at the next cadence.
 
@@ -227,7 +227,7 @@ V:2  G,,3 =B,,/C,/ D,/E,/ D,/C,/ | [G,,E,]3 F,/E,/ D,/C,/ =B,, | [G,,D,]3 ^F,,/G
 - [ ] The LH figure changes at each phrase join and in each section.
 - [ ] Each transition and each climax approach has a chromatic bass line.
 - [ ] The LH top line moves by step in most bars.
-- [ ] A middle melody occurs only in the places of the rule, in its own voice, with `!>!` on each entry.
+- [ ] A middle melody occurs only in the places of the rule, in its own voice, with `perform=mid` on its `V:` line.
 - [ ] No middle melody occurs in the first statement of T2 or in the reprise.
 - [ ] The LH takes the melody for 2 to 4 bars at least once in a large form.
 - [ ] The MIDI from `perform.py` plays the middle voice louder than the chords and softer than the melody.

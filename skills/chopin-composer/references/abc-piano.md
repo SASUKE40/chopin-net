@@ -100,6 +100,19 @@ If one hand has a melody and an accompaniment, use a chord for each beat.
 If the durations are different, use a third voice with `%%score { 1 | ( 2 3 ) }`, or use `&` in a bar.
 Keep this to a minimum. A simple two-voice file is easier to validate.
 
+A middle melody (an alto or tenor line) is a voice of its own. Mark it with `perform=mid` on its `V:` line:
+
+```abc
+%%score { 1 | (2 4) }
+V:2 clef=bass
+V:4 clef=bass perform=mid
+```
+
+- `perform.py` plays this voice softer than the melody and louder than the chords. Do not add `!>!` to its entries.
+- Use `perform=accomp` to make a voice an accompaniment.
+- Do not write the word `middle` or `role=middle` on a `V:` line. abcjs reads `middle` as a clef property and stops with an error. abc2midi also gives an error.
+- Rules for the line: `references/free-left-hand.md`.
+
 ## Conversion
 
 ```sh

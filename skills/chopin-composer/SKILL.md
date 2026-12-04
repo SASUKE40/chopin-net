@@ -89,7 +89,8 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
    If you write `!ped!` and `!ped-up!`, the renderer uses them. abcjs (the site renderer) does not show these marks.
 8. **Write the ABC.**
    Use the rules in `references/abc-piano.md`: `V:1` treble, `V:2` bass, `%%score { 1 | 2 }`, `L:1/8`.
-   For a middle melody, add `V:4` (tenor) or `V:3` (alto) and use `%%score { (1 3) | (2 4) }`.
+   For a middle melody, add `V:4 clef=bass perform=mid` (tenor) or `V:3 clef=treble perform=mid` (alto) and use `%%score { (1 3) | (2 4) }`.
+   Do not write `middle` or `role=middle` on a `V:` line, because abcjs stops with an error.
    Write the same number of bars in each voice. Put inline field changes (`[M:]`, `[K:]`, `[Q:]`) in both voices.
 9. **Validate and render.**
    Validate the ABC and write the MusicXML file:
@@ -140,7 +141,7 @@ Write a plan for steps 1 to 4 in an ABC `%` comment block before you write notes
 - [ ] The validator shows no `melody too even` warning, and the checklist in `references/free-melody.md` is complete.
 - [ ] Each return of a theme keeps the beat pitches but has new bar rhythms and more notes.
 - [ ] The validator shows no `left hand too static` warning, and the checklist in `references/free-left-hand.md` is complete.
-- [ ] A middle melody occurs only where the rule allows it, in its own voice, with `!>!` on each entry.
+- [ ] A middle melody occurs only where the rule allows it, in its own voice, with `perform=mid` on its `V:` line.
 - [ ] The validator shows no `harmony too plain` or `harmony too erratic` warning, and the checklist in `references/harmonic-surprise.md` is complete.
 - [ ] Dynamics and hairpins show the shape of each phrase. The climax of the piece has the loudest dynamic.
 - [ ] For a ballade, the checklist in `references/ballade-freedom-and-structure.md` is complete.

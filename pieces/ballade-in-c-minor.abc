@@ -10,7 +10,7 @@ Q:3/8=50
 K:Cm
 V:1 clef=treble name="Piano"
 V:2 clef=bass
-V:4 clef=bass
+V:4 clef=bass perform=mid
 % Plan (bar numbers, shares of 124 bars). Model: Op. 52 (introduction on V, variation reprise,
 % pause before the coda), with the Op. 23 off-beat LH in T1 and the Op. 23 stop-and-go coda.
 %   1-7     Introduction, Andante, sotto voce: bell chords on V (G), 7 bars, fermata (pause join)
@@ -148,7 +148,7 @@ x6 | x6 | x6 ||
 % T1: late entries, held notes, a fioritura in bar 7 of the phrase
 x6 | x6 | x6 | x6 |
 x6 | x6 | x6 | x6 |
-!>!G,3 B,3 | A,2 A,/G,/ ^F,3 | B,2 A,/G,/ A,3 | F,2 G, A,=B, D |
+G,3 B,3 | A,2 A,/G,/ ^F,3 | B,2 A,/G,/ A,3 | F,2 G, A,=B, D |
 C3- C/=B,/ C/B,/ A, | A,2 F, D3 | C3 z3 ||
 % transition
 x6 | x6 | x6 | x6 |
@@ -159,15 +159,15 @@ x6 | x6 | x6 | x6 |
 x6 | x6 | x6 | x6 | x6 |
 x6 |
 % development
-x6 | z !>!C, F,3 =E, | B,3/2 =A,/ G, ^F,2 =A, | z !>!D, G,3 ^F, |
+x6 | z C, F,3 =E, | B,3/2 =A,/ G, ^F,2 =A, | z D, G,3 ^F, |
 x6 | x6 |
 x6 | x6 |
 x6 | x6 | x6 |
 x6 |
 x6 | x6 |
 % T2 apotheosis: the T2 line in octaves, with new rhythms
-[K:E] !>!B,3- B,/A,/ G,2 | A,2 G, E,3 | F,3/2 G,/ A, B,2 A, | G,3 B,3 |
-!>!C3 B,2 A, | A,2 G, F,3 | E,3 D,2 F, | E,3 G,3 |
+[K:E] B,3- B,/A,/ G,2 | A,2 G, E,3 | F,3/2 G,/ A, B,2 A, | G,3 B,3 |
+C3 B,2 A, | A,2 G, F,3 | E,3 D,2 F, | E,3 G,3 |
 =G,3 =G,3 |
 [M:9/8][K:Cm] x9 ||
 % T1 reprise: the same skeleton, new ornaments in each bar
@@ -184,8 +184,8 @@ x6 ||
 % pause before the coda
 x6 | x6 | x6 | x6 |
 % coda
-!>!G,3 C3- | C2 =B,/C/ A,3 | G,2 A,/G,/ F,3 | E,6 |
-!>!E,3 F,2 E, | _D,3 C,2 _D, | E,3 ^F,2 G, | G,3 F,3 |
+G,3 C3- | C2 =B,/C/ A,3 | G,2 A,/G,/ F,3 | E,6 |
+E,3 F,2 E, | _D,3 C,2 _D, | E,3 ^F,2 G, | G,3 F,3 |
 x6 | x6 | x6 | x6 |
 x6 | x6 | x6 | x6 |
 x6 | x6 | x6 | x6 |
