@@ -26,6 +26,9 @@ V:2 clef=bass
 %          bass, fff, riten. and accel. before the chromatic octave run, final i-V-i
 % Freedom: tempo words and fermatas are at joins and in the coda. The melody is free over a strict
 % bass (late starts, ties, dotted pairs, turns, fioriture), and each return has new bar rhythms.
+% Harmony: C#dim7 over the tonic at 22, A/C# at 36, F#dim7 bass at 44 (F-F#-G), full dim7 over
+% the A pedal at 49, B7-E7 and iv in the apotheosis, E-flat chords in the coda (75, 86, 88).
+% Bars 76-84 before the climax have no surprise.
 V:1
 "^Largo"!f! _E2 G2 _B2 d2 | _e2 g2 _b3 a | !>(!g2 _e2 c2 A2!>)! | !arpeggio![EG_B^c]4 !fermata![EGA^c]4 |
 % T1: late starts, held notes and a fioritura in bar 7 of the second phrase
@@ -56,35 +59,35 @@ A/ z/ {^c}d3/2 ^c/ (5:4:5d/f/e/d/^c/ d | f2- f/g/ a/_b/ (3:2:3c'/_b/a/ _b/d'/ | 
 [M:2/2][Q:1/2=104] "^Presto con fuoco"!f! A d f a d' a f d | _B d g _b d'3 _b | A ^c e g a g e ^c | d f a d' f'2- f'/e'/ d'/a/ |
 _e g _b _e' g' _e' _b g | _B d f ^g _b3 ^g | A ^c e a ^c' a e ^c | !ff![dd']2 [Aa]2 [Ff]2 [Dd]2 |
 [fad']2 [g_b^c']2 [^fad']2 [=f_ad']2 | [dg_b]2 [dfa]2 [^ceg]2 [^cea]2 | "^riten."!fff![dfad']4 [d'f'a'd'']4 | z2 [A^ceg]2 z2 [A^cea]2 |
-[dfad']2 z2 [^ce=ga]2 z2 | "^accel."d'/^c'/=c'/=b/ _b/=a/_a/=g/ ^f/=f/=e/_e/ =d/^c/=c/=B/ | [dfad']2 z2 [^ce=ga]2 z2 | !fermata![dfad']8 |]
+[_e=g_bd']2 z2 [^ce=ga]2 z2 | "^accel."d'/^c'/=c'/=b/ _b/=a/_a/=g/ ^f/=f/=e/_e/ =d/^c/=c/=B/ | [dfad']2 z2 [_e=g_b_d']2 z2 | !fermata![dfad']8 |]
 V:2
 [_E,,_E,]2 [G,,G,]2 [_B,,_B,]2 [D,D]2 | [_E,_E]2 [G,G]2 [_B,_B]3 [A,A] | [G,G]2 [_E,_E]2 [C,C]2 [A,,A,]2 | [A,,A,]4 !fermata![A,,E,]4 |
 % T1
 [M:6/8] D,[F,A,][F,A,] D,[F,A,][F,A,] | D,[F,A,][F,A,] A,,[E,G,][E,G,] | A,,[E,G,][E,G,] A,,[^C,G,][^C,G,] | D,[F,A,][F,A,] A,,[^C,E,][^C,E,] |
 D,[F,A,][F,A,] D,[F,A,][F,A,] | D,[F,A,][F,A,] G,,[_B,D][_B,D] | G,,[_B,D][_B,D] A,,[E,G,][E,G,] | D,[F,A,][F,A,] A,,[E,G,][E,G,] |
-D,[F,A,][F,A,] F,,[A,D][A,D] | _B,,[F,_B,][F,_B,] G,,[_B,D][_B,D] | E,,[G,_B,][G,_B,] A,,[E,G,][E,G,] | A,,[E,^C][E,^C] A,,[E,^C][E,^C] |
+D,[F,A,][F,A,] ^F,,[A,C][A,C] | _B,,[F,_B,][F,_B,] G,,[_B,D][_B,D] | E,,[G,_B,][G,_B,] A,,[E,G,][E,G,] | A,,[E,^C][E,^C] A,,[E,^C][E,^C] |
 D,[F,A,][F,A,] D,[F,A,][F,A,] | D,[F,A,][F,A,] G,,[_B,D][_B,D] | G,,[_B,D][_B,D] ^C,[E,G,_B,][E,G,_B,] | D,[F,A,][F,A,] [D,,D,]3 ||
 % transition
-D,[F,A,][F,A,] D,[F,A,][F,A,] | ^C,[E,G,A,][E,G,A,] ^C,[E,G,A,][E,G,A,] | =C,[D,^F,A,][D,^F,A,] =C,[D,^F,A,][D,^F,A,] | =B,,[D,G,][D,G,] =B,,[D,F,G,][D,F,G,] |
+D,[F,A,][F,A,] D,[F,A,][F,A,] | ^C,[E,G,_B,][E,G,_B,] ^C,[E,G,_B,][E,G,_B,] | =C,[D,^F,A,][D,^F,A,] =C,[D,^F,A,][D,^F,A,] | =B,,[D,G,][D,G,] =B,,[D,F,G,][D,F,G,] |
 _B,,[C,E,G,][C,E,G,] _B,,[C,E,G,][C,E,G,] | A,,[C,F,][C,F,] A,,[C,F,][C,F,] | C,[G,_B,E][G,_B,E] C,[G,_B,E][G,_B,E] | C,3 C,,3 ||
 % T2
 F,, C, A, C A, C, | C, G, _B, E _B, G, | D, A, D F D A, | _B,, F, D C, G, _B, |
-F,, C, A, C A, C, | C, G, _B, E _B, G, | _B,, F, D F D F, | C, A, C C, G, _B, |
-F,, C, A, C A, C, | D, A, D F D A, | G,, D, _B, C, G, _B, | F,, C, A, D, ^F, C |
-G,, D, _B, D _B, D, | F,, C, A, F,, _E, A, | _B,, F, D C, G, E | F,, C, A, F,3 ||
+F,, C, A, C A, C, | C, G, _B, E _B, G, | _B,, F, D F D F, | ^C, A, E C, G, _B, |
+F,, C, A, C A, C, | D, A, D =B,, F, G, | G,, D, _B, C, G, _B, | F,, C, A, D, ^F, C |
+G,, D, _B, D _B, D, | F,, C, A, F,, _E, A, | _B,, F, D C, G, E | F,, C, A, ^F,, C, _E, ||
 % development
 G,, D, _B, D _B, D, | G,, D, _B, D _B, D, | A,, E, A, C A, E, | A,, E, A, C A, E, |
-A,,[^C,G,_B,][^C,G,_B,] A,,[^C,G,_B,][^C,G,_B,] | A,,[^C,G,_B,][^C,G,_B,] A,,[^C,G,_B,][^C,G,_B,] | A,,[E,G,_B,][E,G,_B,] A,,[E,G,_B,][E,G,_B,] | A,,[E,G,_B,][E,G,_B,] A,,[E,G,^C][E,G,^C] |
+A,,[^C,E,G,_B,][^C,E,G,_B,] A,,[^C,E,G,_B,][^C,E,G,_B,] | A,,[^C,G,_B,][^C,G,_B,] A,,[^C,G,_B,][^C,G,_B,] | A,,[E,G,_B,][E,G,_B,] A,,[E,G,_B,][E,G,_B,] | A,,[E,G,_B,][E,G,_B,] A,,[E,G,^C][E,G,^C] |
 E,,[E,^G,D][E,^G,D] E,,[E,^G,D][E,^G,D] | D,,[D,F,A,][D,F,A,] D,,[D,F,A,][D,F,A,] | ^D,,[^F,A,C][^F,A,C] ^D,,[^F,A,C][^F,A,C] | E,,[E,^G,D][E,^G,D] E,,3 |
 % T2 apotheosis
-[K:A] [A,,,A,,][E,A,C][E,A,C] [A,,,A,,][E,A,C][E,A,C] | [E,,E,][G,B,D][G,B,D] [E,,E,][G,B,D][G,B,D] | [F,,F,][A,CF][A,CF] [F,,F,][A,CF][A,CF] | [D,,D,][F,A,D][F,A,D] [E,,E,][G,B,D][G,B,D] |
-[A,,,A,,][E,A,C][E,A,C] [A,,,A,,][E,A,C][E,A,C] | [E,,E,][G,B,D][G,B,D] [E,,E,][G,B,D][G,B,D] | [D,,D,][F,A,D][F,A,D] [D,,D,][F,A,D][F,A,D] | [E,,E,][A,CE][A,CE] [E,,E,][G,B,D][G,B,D] |
+[K:A] [A,,,A,,][E,A,C][E,A,C] [A,,,A,,][E,A,C][E,A,C] | [B,,,B,,][^D,^F,A,][^D,^F,A,] [E,,E,][G,B,D][G,B,D] | [F,,F,][A,CF][A,CF] [A,,A,][E,=G,C][E,=G,C] | [D,,D,][=F,A,D][=F,A,D] [E,,E,][G,B,D][G,B,D] |
+[A,,,A,,][E,A,C][E,A,C] [^D,,^D,][^F,A,B,][^F,A,B,] | [E,,E,][G,B,D][G,B,D] [E,,E,][G,B,D][G,B,D] | [D,,D,][F,A,D][F,A,D] [D,,D,][F,A,D][F,A,D] | [E,,E,][A,CE][A,CE] [E,,E,][G,B,D][G,B,D] |
 [M:9/8] [A,,,A,,]3 [A,,E,=G,]3 !fermata![A,,E,=G,]3 ||
 % reprise
 [K:Dm][M:6/8] D,[F,A,][F,A,] D,[F,A,][F,A,] | D,[F,A,][F,A,] A,,[E,G,][E,G,] | A,,[E,G,][E,G,] A,,[^C,G,][^C,G,] | D,[F,A,][F,A,] A,,[^C,E,][^C,E,] |
 D,[F,A,][F,A,] D,[F,A,][F,A,] | D,[F,A,][F,A,] G,,[_B,D][_B,D] | G,,[_B,D][_B,D] ^C,[E,G,_B,][E,G,_B,] | D,[F,A,][F,A,] [D,,D,]3 ||
 % coda
-[M:2/2] D,,2 [F,A,D]2 D,2 [F,A,D]2 | G,,2 [G,_B,D]2 D,2 [G,_B,D]2 | A,,2 [E,G,^C]2 E,2 [E,G,^C]2 | D,2 [F,A,D]2 A,,2 [F,A,D]2 |
+[M:2/2] D,,2 [F,A,D]2 D,2 [F,A,D]2 | G,,2 [G,_B,D]2 _E,2 [G,_B,D]2 | A,,2 [E,G,^C]2 E,2 [E,G,^C]2 | D,2 [F,A,D]2 A,,2 [F,A,D]2 |
 _E,,2 [_E,G,_B,]2 _B,,2 [_E,G,_B,]2 | _B,,2 [D,F,^G,]2 _B,,2 [D,F,^G,]2 | A,,2 [E,A,^C]2 A,,2 [E,A,^C]2 | [D,,D,]2 [F,A,D]2 [D,,D,]2 [F,A,D]2 |
 [D,,D,]2 [^C,,^C,]2 [=C,,=C,]2 [=B,,,=B,,]2 | [_B,,,_B,,]2 [A,,,A,,]2 [A,,,A,,]2 [A,,,A,,]2 | [D,,,D,,]4 [D,,A,,D,]4 | [A,,,A,,]2 z2 [A,,,A,,]2 z2 |
-z2 [D,,D,]2 z2 [A,,,A,,]2 | d/^c/=c/=B/ _B/=A/_A/=G/ ^F/=F/=E/_E/ =D/^C/=C/=B,/ | [D,,D,]2 z2 [A,,,A,,]2 z2 | !fermata![D,,,D,,]8 |]
+z2 [_E,,_E,]2 z2 [A,,,A,,]2 | d/^c/=c/=B/ _B/=A/_A/=G/ ^F/=F/=E/_E/ =D/^C/=C/=B,/ | [D,,D,]2 z2 [_E,,_E,]2 z2 | !fermata![D,,,D,,]8 |]
